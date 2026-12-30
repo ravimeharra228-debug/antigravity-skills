@@ -8,9 +8,9 @@ A personal collection of open-source Agent Skills for Google Antigravity, kept i
 
 | Source | Skills | License | Folder |
 | --- | --- | --- | --- |
-| [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) | 308 folders | MIT | `skills/antigravity-skills/` |
+| [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) | 307 | MIT | `skills/antigravity-skills/` |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,793 | per skill, all permissive (see below) | `skills/agentic-awesome-skills/` |
-| **Total** | **4,101** | | |
+| **Total** | **4,100** | | |
 
 Every skill sits in its own folder with its `SKILL.md` and whatever files it came with. Nothing inside a skill folder was edited, renamed or added to.
 
@@ -18,7 +18,7 @@ Every skill sits in its own folder with its `SKILL.md` and whatever files it cam
 
 ### rmyndharis/antigravity-skills (MIT)
 
-The whole `skills/` folder was copied as it is. The upstream README counts 307 skills; the folder holds 308 entries, one of which (`uv-package-manager`) has no `SKILL.md`.
+The whole `skills/` folder was copied as it is: 307 skill folders, each with its `SKILL.md`.
 
 License text, unchanged: [`licenses/rmyndharis-antigravity-skills-LICENSE`](licenses/rmyndharis-antigravity-skills-LICENSE)
 

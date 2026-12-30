@@ -2,9 +2,8 @@
 
 Source: https://github.com/rmyndharis/antigravity-skills (MIT). Copied unchanged from its `skills/` folder.
 
-Total: 308 folders
+Total: 307 skills
 
-- **.npmignore** — (no SKILL.md in this folder)
 - **accessibility-compliance-accessibility-audit** — Audit applications for WCAG compliance, inclusive design, and assistive technology compatibility, then identify barriers and provide remediation guidance. Use when running an accessibility audit or fixing accessibility…
 - **agent-orchestration-improve-agent** — Systematic improvement of existing agents through performance analysis, prompt engineering, and continuous iteration.
 - **agent-orchestration-multi-agent-optimize** — Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orchestration. Use when improving agent performance, throughput, or reliability.
