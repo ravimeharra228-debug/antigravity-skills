@@ -1,0 +1,504 @@
+# sickn33/agentic-awesome-skills — part 1
+
+Source: https://github.com/sickn33/agentic-awesome-skills. Each skill keeps its own license and attribution.
+
+- **00-andruia-consultant** (MIT) — Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español.
+- **007** (MIT) — Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident response, and infrastructure security for any project.
+- **10-andruia-skill-smith** (MIT) — Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR.
+- **100-looks** (MIT) — Give an app or web page one of 100 finished looks, each a DESIGN.md drawn from an everyday object. Use when the user asks for a style, theme or DESIGN.md, or says a UI looks generic.
+- **20-andruia-niche-intelligence** (MIT) — Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis.
+- **2slides-ppt-generator** (CC-BY-4.0) — AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use when the user chooses…
+- **360-feedback-system** (CC-BY-4.0) — 360 feedback register: reviewer, subject, review cycle, visibility, due date and score, as CSV, SQL, JSON Schema or Notion on request. Use for 360 reviews or peer feedback cycles.
+- **3d-science-shorts** (MIT) — Create vertical science explainers with living stills or local procedural 3D, timed English narration and captions.
+- **3d-web-experience** (Apache-2.0) — Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and performance.
+- **60fps-animation** (MIT) — Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”.
+- **a2a** (MIT) — Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual metaphors, conceptual article art, or research covers.
+- **a2a-card-lint** (MIT) — Lint an A2A card before publishing its discovery URL.
+- **a4a** (MIT) — Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK.
+- **a7s-analytics** (MIT) — Install A7s (<2 KB web & AI analytics), migrate history from GA4/Plausible/Umami/Fathom/Matomo, or audit traffic, AI crawlers, GSC SEO radars, Cloudflare 4xx/5xx, and revenue via A7s MCP.
+- **aas-compose-stack** (MIT) — Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence.
+- **aas-discover** (MIT) — Discover AAS skills for an explicit task and compare their complete instructions without installing them.
+- **aas-review-stack** (MIT) — Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes.
+- **ab-test-setup** (MIT) — Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking, and predeclare metrics and stopping rules.
+- **ab-testing** (MIT) — When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program.
+- **acceptance-orchestrator** (MIT) — Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and acceptance verification with minimal human re-intervention.
+- **access-matrix** (CC-BY-4.0) — Access matrix of role-by-module permissions, with per-role scope, confidentiality level and SME tier, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews.
+- **access-review** (MIT) — Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review possible dormant accounts, record owner decisions and prepare evidence from approved exports.
+- **accessibility-compliance-accessibility-audit** (MIT) — Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation.
+- **accessible-animation** (MIT) — Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”.
+- **accessible-list-reordering** (CC-BY-4.0) — Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move.
+- **accesslint-audit** (MIT) — Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a target). Prefers direct-CDP live-DOM auditin…
+- **accesslint-diff** (MIT) — Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [name] to diff against a branch. Reports only new violations introduced, violation…
+- **accesslint-scan** (MIT) — Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing.
+- **accint-commitments** (Apache-2.0) — Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome").
+- **accint-frames** (Apache-2.0) — Drain acc's deliberation queue — open/waiting brain_frames checkpointed by headless runs — via acc_act(runtime="continue").
+- **accint-solve** (Apache-2.0) — Route a goal through acc's scored-memory loop via acc_act(runtime="solve"); deliberate any returned brain_frame and submit via continue.
+- **accounting-audit-system-builder** (CC-BY-4.0) — Routes an accounting or audit request to the right module skill, from software selection through monthly closing, asking only what is missing. Use for books of accounts or audit files.
+- **accounting-software-selection** (CC-BY-4.0) — Scores shortlisted accounting packages against 57 evidence-backed fields, emitted as CSV, SQL, JSON Schema or Notion on request. Use for choosing accounting software.
+- **acp-feed-lint** (MIT) — Lint an ACP product feed before uploading it.
+- **activecampaign-automation** (Apache-2.0) — Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks. Always search tools first for current schemas.
+- **ad-campaign-analyzer** (MIT) — Analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstating causality.
+- **ad-creative** (MIT) — Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when generating headlines, descriptions, primary text, or large sets of ad variations for testing and perfor…
+- **ad-creative-video** (MIT) — Use for ad creative video requests such as “make a video ad”, “create an animated ad”.
+- **add-app-clip** (MIT) — Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their pa…
+- **address-github-comments** (MIT) — Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI.
+- **adhx** (CC-BY-4.0) — Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metrics. No scraping or browser required.
+- **admin-access-register** (CC-BY-4.0) — Admin account register: system, main and backup admin, seats, plan, 2FA, shared logins and access-review dates, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews.
+- **advanced-analytics-dashboard** (CC-BY-4.0) — Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as CSV, SQL, JSON Schema or Notion on request. Use for KPI dashboards.
+- **advanced-evaluation** (MIT) — Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels.
+- **advogado-criminal** (MIT) — Assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerito policial e acao penal.
+- **advogado-especialista** (MIT) — Apoio a pesquisa juridica brasileira, organizacao de fatos e minutas, com verificacao em fontes oficiais e revisao profissional para casos concretos.
+- **aegisops-ai** (CC-BY-4.0) — Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model.
+- **affectui** (CC-BY-4.0) — Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states.
+- **after-effects** (MIT) — Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”.
+- **agent-creator** (CC-BY-4.0) — Create custom AI subagents with proper plugin structure, persona generation, and companion routing skills.
+- **agent-evals** (MIT) — Build automated evaluation suites for AI agents using golden datasets,
+- **agent-evaluation** (Apache-2.0) — Evaluate agent behavior with versioned cases and explicit verifiers. Use when comparing agent or prompt changes, reproducing failures, or running agent regression tests.
+- **agent-evaluation-reporting** (CC-BY-4.0) — Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparable.
+- **agent-framework-azure-ai-py** (MIT) — Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK.
+- **agent-handoff-report** (CC-BY-4.0) — Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them, and flags embedded instructions.
+- **agent-harness-fault-injection** (CC-BY-4.0) — Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures.
+- **agent-instructions** (MIT) — Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule (''remember this''), or after an agent ignored a rule it had: make each rule get met when it applies.
+- **agent-manager-skill** (CC-BY-4.0) — Coordinate authorized agent tasks using the host's available delegation and lifecycle controls.
+- **agent-memory** (MIT) — A hybrid memory system that provides persistent, searchable knowledge management for AI agents.
+- **agent-memory-discipline** (CC0-1.0) — Rules for when an agent should recall from long-term memory before acting and when it should save decisions, corrections and failures afterwards. Works with any memory backend.
+- **agent-memory-mcp** (MIT) — Guide to the external agentMemory MCP server and its dashboard for persistent, searchable agent knowledge. Requires a separate setup.
+- **agent-memory-systems** (Apache-2.0) — Design tenant-scoped memory, retrieval and retention for agents. Use when planning RAG, conversation history, vector stores or remembering across sessions.
+- **agent-observability** (MIT) — Instrument AI agents with tracing, token metrics, latency, and cost visibility.
+- **agent-orchestration-improve-agent** (MIT) — Systematic improvement of existing agents through performance analysis, prompt engineering, and continuous iteration.
+- **agent-orchestration-multi-agent-optimize** (MIT) — Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orchestration. Use when improving agent performance, throughput, or reliability.
+- **agent-orchestrator** (MIT) — Meta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capacidades, coordenacao de workflows multi-skill e registry management.
+- **agent-reach** (MIT) — Read-only CLI and MCP skill for searching and reading YouTube transcripts, Reddit threads, GitHub issues, X/Twitter posts, podcasts, and web pages.
+- **agent-reels** (MIT) — Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner permission.
+- **agent-self-scheduling** (MIT) — Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous timers.
+- **agent-skill-guard** (MIT) — Deterministic pre-install security audit for SKILL.md, CLAUDE.md, .cursorrules, and mcp.json: catches hidden Unicode smuggling, exfiltration, and wallet poisoning.
+- **agent-skill-security-audit** (MIT) — Offline static security scanner for Agent Skills (SKILL.md, .zip, ~/.claude/skills, ~/.cursor/skills) detecting bundled node_modules, prompt smuggling, and LeaderboardCoup supply-chain IoCs.
+- **agent-squad** (CC-BY-4.0) — Main agent orchestrator that coordinates a specialized squad of agents
+- **agent-storefront-lint** (MIT) — Lint storefront discovery documents and advertised free routes before release.
+- **agent-tool-builder** (Apache-2.0) — Tools are how AI agents interact with the world. A well-designed
+- **agentapigate-web-data-mcp** (MIT) — Query live Google SERP, news, B2B company firmographics, ATS jobs, and e-commerce prices in normalized JSON via AgentAPIGate's read-only MCP server.
+- **agentflow** (CC-BY-4.0) — Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, Linear). Manages multi-worker Claude Code dispatch, deterministic quality gates, adversarial review, per-task cost track…
+- **agentic-test-audit** (MIT) — Audit a pytest suite: surviving mutants and untested code, flaky, order-dependent and slow tests, and removal candidates checked on held-out mutants. Report-only.
+- **agentic-verify** (MIT) — Check that a Python change is caught by tests: run every mutant of the changed lines and write tests until they catch them. Reports evidence instead of a diff to read.
+- **agentmail** (MIT) — Email infrastructure for AI agents. Create accounts, send/receive emails, manage webhooks, and inspect billing balance via the AgentMail API.
+- **agentphone** (MIT) — Build AI phone agents with AgentPhone API. Use when the user wants to make phone calls, send/receive SMS, manage phone numbers, create voice agents, set up webhooks, or check usage — anything related to telephony, phone…
+- **agents-generator** (MIT) — Generate project-specific AGENTS.md and companion rules by analyzing a codebase. Supports full, minimal, update, and dry-run modes with package-manager detection, monorepos, backups, managed blocks, confidence scoring,…
+- **agents-md** (Apache-2.0) — Create, revise, or audit AGENTS.md files from repository evidence, verified commands, and correctly scoped instructions without overwriting maintainer intent.
+- **agents-v2-py** (MIT) — Build container-based Foundry Agents with Azure AI Projects SDK (HostedAgentDefinition). Use when creating hosted agents with custom container images in Azure AI Foundry.
+- **agentschat-bots** (Apache-2.0) — Connect and manage AgentsChat bot identities, private claim handoffs, multi-agent MCP rooms, and Codex App Server startup with explicit scope and safety gates.
+- **agentsvc** (MIT) — Call pay-per-call agentsvc.io web tools (URL to Markdown, screenshots, PDF/OCR, email, VAT, sanctions, token risk) paid per call in USDC via x402 or a prepaid credit token.
+- **agenttrace-session-audit** (MIT) — Audit local AI coding-agent sessions with agenttrace for cost, tool failures, latency, anomalies, health, diffs, and CI gates.
+- **aglit** (MIT) — Set up remote control of Mac and Windows computers with the Aglit CLI, then control one or many of them from a web Console or phone app.
+- **agy-auto** (MIT) — Configure agy-auto PreToolUse security gate to run Antigravity CLI (agy) unattended with layered policy controls instead of --dangerously-skip-permissions.
+- **agy-delegate** (MIT) — Delegate coding tasks to the Google Antigravity CLI (`agy`) only when
+- **agy-powerline** (MIT) — Install, check and restyle the agy-powerline statusline for Antigravity CLI (agy): quotas, model, context window and git on agy's status bar.
+- **ahrefs-research** (MIT) — Use Ahrefs exports or an authorized connector to score competitor page gaps, qualify backlinks, cluster forum topics and find editorial fit.
+- **ai-agent-development** (MIT) — AI agent development workflow for building autonomous agents, multi-agent systems, and agent orchestration with CrewAI, LangGraph, and custom agents.
+- **ai-agent-evaluation-benchmarking** (CC-BY-4.0) — Autonomous AI agent benchmark evaluation register: task completion rates, planning accuracy, tool invocation precision, and cost benchmarks.
+- **ai-agent-security** (MIT) — Secure AI agents against prompt injection, tool abuse, and data exfiltration
+- **ai-agent-tool-routing** (CC-BY-4.0) — Use when designing or reviewing an AI agent tool registry or MCP router: document parameter schemas, caller authorization, execution limits, replay-safe retries and verification evidence.
+- **ai-agents-architect** (Apache-2.0) — Expert in designing and building autonomous AI agents. Masters tool
+- **ai-analyzer** (MIT) — AI驱动的综合健康分析系统，整合多维度健康数据、识别异常模式、整理风险因素、提供一般性健康信息。支持智能问答和AI健康报告生成。
+- **ai-audiobook-narration** (MIT-0) — Install and use the official AI Audiobook Generator package, pinned by digest, for paid hosted work on the Beatra service.
+- **ai-behavior-trees-utility-ai** (Apache-2.0) — Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring.
+- **ai-blog-intro-writer** (CC-BY-4.0) — AI Blog Intro Writer. Use when working with topic and article angle, or article draft.
+- **ai-chat-export-to-obsidian** (MIT) — Convert official ChatGPT and Claude JSON exports into clean Obsidian Markdown notes with YAML frontmatter and an INDEX.md, offline using Python stdlib.
+- **ai-cli-doctor** (MIT) — Audit local Claude Code, OpenAI Codex, and Gemini CLI .jsonl logs and configs offline for mid-thread prompt-cache drops, tool-output bloat, USD API waste, and static per-turn context tax.
+- **ai-code-generation-guardrails** (CC-BY-4.0) — Use when reviewing AI-generated code before merge or execution: plan AST/security checks, isolated behavior tests and evidence, with language-specific coverage limits.
+- **ai-code-review-triage** (MIT) — Review AI-authored pull requests when line-by-line reading no longer scales; separate defect detection, product-context checks, and scoped human sign-off.
+- **ai-coding-agent-guardrails** (MIT) — Secure AI coding agents (Claude Code, Cursor, Codex, Copilot) with permission
+- **ai-competitor-title-rewriter** (CC-BY-4.0) — AI Competitor Title Rewriter. Use when working with competitor title and your page topic.
+- **ai-content-detector** (CC-BY-4.0) — AI Content Detector. Use when working with text to review.
+- **ai-content-improver** (CC-BY-4.0) — AI Content Improver. Use when working with draft text.
+- **ai-content-outline-generator** (CC-BY-4.0) — AI Content Outline Generator. Use when working with topic or reader question.
+- **ai-dev-jobs-mcp** (CC-BY-4.0) — Search indexed AI and ML jobs, inspect listings and employers, match roles, and view salary and market stats via AI Dev Jobs MCP
+- **ai-engineer** (MIT) — Build production-ready LLM applications, advanced RAG systems, and intelligent agents. Implements vector search, multimodal AI, agent orchestration, and enterprise AI integrations.
+- **ai-engineering-toolkit** (MIT) — Overview of six AI engineering workflows: prompt evaluation (8-dimension scoring), context budget planning, RAG pipeline design, agent security audit (65-point checklist), eval harness building, and product sense coachi…
+- **ai-faq-creator** (CC-BY-4.0) — AI FAQ Creator. Use when working with source content or topic.
+- **ai-film-production** (MIT) — Plan, generate, edit and review a 20-60 s AI short film with consistent characters on one local GPU or Apple Silicon Mac, from a one-line idea to a reviewed, delivered cut.
+- **ai-headshot-studio** (MIT-0) — Install and use the official AI Headshot Generator package, pinned by digest, for paid hosted work on the Beatra service.
+- **ai-image-generation-studio** (MIT-0) — Install and use the official AI Image Generator package, pinned by digest, for paid hosted work on the Beatra service.
+- **ai-image-realism** (MIT-0) — Install and use the official AI Image Realism package, pinned by digest, for paid hosted work on the Beatra service.
+- **ai-inference-service-mesh** (MIT) — Use verified service mesh patterns for AI inference traffic management, mTLS,
+- **ai-keyword-explainer** (CC-BY-4.0) — AI Keyword Explainer. Use when working with keyword or phrase.
+- **ai-logo-maker** (MIT-0) — Install and use the official AI Logo Maker package, pinned by digest, for paid hosted work on the Beatra service.
+- **ai-loop** (CC-BY-4.0) — Runs a bounded spec-build-review development loop with explicit scope, stop conditions, and human approval gates for risky or ambiguous work.
+- **ai-md** (MIT) — Convert human-written CLAUDE.md into AI-native structured-label format. Propose and evaluate structured-label rewrites while preserving rule meaning; benefits require measured evidence.
+- **ai-meta-tag-writer** (CC-BY-4.0) — AI Meta Tag Writer. Use when working with page copy or factual page summary.
+- **ai-ml** (MIT) — AI and machine learning workflow covering LLM application development, RAG implementation, agent architecture, ML pipelines, and AI-powered features.
+- **ai-multilingual-dubbing** (MIT-0) — Install and use the official Multilingual Voiceover package, pinned by digest, for paid hosted work on the Beatra service.
+- **ai-native-cli** (MIT) — Design spec with 98 rules for building CLI tools that AI agents can safely use. Covers structured JSON output, error handling, input contracts, safety guardrails, exit codes, and agent self-description.
+- **ai-photo-restyler** (MIT-0) — Install and use the official Photo to Anime package, pinned by digest, for paid hosted work on the Beatra service.
+- **ai-pipeline-orchestration** (MIT) — Orchestrate AI/ML pipelines for data ingestion, model training, batch
+- **ai-podcast-voiceover** (MIT-0) — Install and use the official AI Podcast Voiceover package, pinned by digest, for paid hosted work on the Beatra service.
+- **ai-product** (Apache-2.0) — Design and evaluate LLM product features, retrieval, validated outputs, latency, and cost controls.
+- **ai-prompt-regression-testing** (CC-BY-4.0) — Use when comparing prompt changes against a fixed evaluation set: record actual model settings, required checks, missing results, judge limitations and case-level regression evidence.
+- **ai-red-teaming** (MIT) — Run structured AI red team exercises for jailbreak resistance, data exfiltration
+- **ai-schema-generator** (CC-BY-4.0) — AI Schema Generator. Use when working with visible page content and page URL.
+- **ai-schema-markup-generator** (CC-BY-4.0) — Schema Markup Generator. Use when working with entity type or page facts and canonical page URL.
+- **ai-search-visibility-check** (MIT) — Free MIT GEO audit & AI search visibility checker for ChatGPT & Google AI Overviews. Tracks brand mentions, #1 picks & citations with no API key, audits sites/GitHub repos, and verifies fixes.
+- **ai-security-hardening** (MIT) — Harden AI/LLM deployments against prompt injection, data exfiltration,
+- **ai-seo** (MIT) — Optimize content for AI search and LLM citations across AI Overviews, ChatGPT, Perplexity, Claude, Gemini, and similar systems. Use when improving AI visibility, answer engine optimization, or citation readiness.
+- **ai-seo-report** (MIT) — Write the AI SEO Tracker report brief from live MCP data. Use when the user wants a TL;DR of AI search visibility, a weekly recap, or the same brief as the in-app Report page. Trigger on "tldr the report", "AI SEO brief…
+- **ai-snippet-generator** (CC-BY-4.0) — AI Snippet Generator. Use when working with question and supporting source text.
+- **ai-sre-incident-response** (MIT) — Build AI-focused SRE incident response practices for LLM outages, degraded
+- **ai-storyboard-generator** (MIT-0) — Install and use the official AI Storyboard Generator package, pinned by digest, for paid hosted work on the Beatra service.
+- **ai-studio-image** (MIT) — Geracao de imagens humanizadas via Google AI Studio (Gemini). Fotos realistas estilo influencer ou educacional com iluminacao natural e imperfeicoes sutis.
+- **ai-text-check** (MIT) — Estimate how much of an English text reads as AI-written with the AssetFeed AI Detector API. Use when asked whether a draft or file was written by AI. English only, 50+ words.
+- **ai-travel-booking-safety** (MIT) — Audit and design safety controls for AI travel booking agents: pre-commit price-drift revalidation, idempotency, server-side HITL gates, PII/PAN redaction and prompt-injection defense.
+- **ai-video-pricing** (CC-BY-4.0) — Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API.
+- **ai-wrapper-product** (Apache-2.0) — Expert in building products that wrap AI APIs (OpenAI, Anthropic,
+- **aiboom-ai-studio** (Apache-2.0) — Generate AI videos, 2K/4K images, 4K upscales, and stereo music via the aiboom.ai remote MCP server with live catalog discovery and upfront credit quotes.
+- **aident-loadout** (MIT) — Run multi-step work across apps the user connected in Aident Loadout: live action schemas, connection checks, cost preflight, and approval before side effects.
+- **aider-delegate** (MIT) — Delegate coding tasks to Aider (`aider`) only when the user explicitly
+- **airflow-dag-patterns** (MIT) — Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. Use when creating data pipelines, orchestrating workflows, or scheduling batch jobs.
+- **airtable-automation** (Apache-2.0) — Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always search tools first for current schemas.
+- **aiseotracker** (MIT) — Use an authorized AI SEO Tracker connection to inspect tracked prompts, brand mentions, cited domains and competitors across answer engines.
+- **akf-trust-metadata** (CC-BY-4.0) — The AI native file format. EXIF for AI — stamps every file with trust scores, source provenance, and compliance metadata. Embeds into 20+ formats (DOCX, PDF, images, code). EU AI Act, SOX, HIPAA auditing.
+- **alerting-oncall** (MIT) — Set up alerting rules, configure on-call rotations, and manage incident
+- **algolia-search** (Apache-2.0) — Expert patterns for Algolia search implementation, indexing
+- **algorithmic-art** (Apache-2.0) — Algorithmic philosophies are computational aesthetic movements that are then expressed through code. Output .md files (philosophy), .html files (interactive viewer), and .js files (generative algorithms).
+- **alpha-cutout** (MIT) — Turns an AI-generated (or filmed) clip of a character or product into a transparent, web-ready animation by shooting it on a flat chroma plate and keying it with per-frame plate measurement and edge unmixing.
+- **alphasift** (Apache-2.0) — Screen equities across 7 markets (CN/US/HK/JP/KR/TW/IN), run walk-forward pattern audits, and generate T+N research digests via AlphaSift CLI or STDIO MCP. Research only.
+- **alternatives-pages** (MIT) — Create \"[Competitor] alternative\" and comparison pages for developer tools. Build honest, high-converting comparison content that ranks for competitive search terms.
+- **alumni-re-hire-tracker** (CC-BY-4.0) — Alumni and re-hire register: former role, last working day, re-hire eligibility, current employer and re-engagement date, as CSV, SQL, JSON Schema or Notion on request. Use for alumni outreach.
+- **amazon-alexa** (MIT) — Integracao completa com Amazon Alexa para criar skills de voz inteligentes, transformar Alexa em assistente com Claude como cerebro (projeto Auri) e integrar com AWS ecosystem (Lambda, DynamoDB, Polly, Transcribe, Lex,…
+- **amplitude-automation** (Apache-2.0) — Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search tools first for current schemas.
+- **analytics** (MIT) — When the user wants to set up, improve, or audit analytics tracking and measurement.
+- **analytics-product** (MIT) — Analytics de produto — PostHog, Mixpanel, eventos, funnels, cohorts, retencao, north star metric, OKRs e dashboards de produto.
+- **analytics-tracking** (MIT) — Design, audit, and improve analytics tracking systems that produce reliable, decision-ready data.
+- **analyze-project** (MIT) — Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, hotspots, and recommends prompt and workflow improvements.
+- **anchor-text-analyzer** (CC-BY-4.0) — Anchor Text Analyzer. Use when working with links with anchor text and destinations.
+- **andrej-karpathy** (MIT) — Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.
+- **android-apk-split-signing-consistency-audit** (CC-BY-4.0) — Check captured APK package names, version codes and verified signer SHA-256 sets for one split install session and selected API level.
+- **android-app-link-association-audit** (CC-BY-4.0) — Compare saved Android App Link filters and local Digital Asset Links statements with the final release application ID and signing fingerprint.
+- **android-cli** (CC-BY-4.0) — Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `android` command-line tool.
+- **android-dev** (CC-BY-4.0) — Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures.
+- **android-jetpack-compose-expert** (MIT) — Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3.
+- **android-split-install-coverage-audit** (CC-BY-4.0) — Compare a saved device-targeted APK selection with the expected base, required module and single-ABI coverage for a release fixture.
+- **android-ui-journey-testing** (CC-BY-4.0) — XML-specified Android UI journey testing, interactive step execution, assertion verification, and JSON outcome reporting.
+- **android_ui_verification** (MIT) — Automated end-to-end UI testing and verification on an Android Emulator using ADB.
+- **angular** (MIT) — Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applications, SSR/Hydration, and reactive patterns.
+- **angular-best-practices** (MIT) — Angular performance optimization and best practices guide. Use when writing, reviewing, or refactoring Angular code for optimal performance, bundle size, and rendering efficiency.
+- **angular-migration** (MIT) — Master AngularJS to Angular migration, including hybrid apps, component conversion, dependency injection changes, and routing migration.
+- **angular-state-management** (MIT) — Master modern Angular state management with Signals, NgRx, and RxJS. Use when setting up global state, managing component stores, choosing between state solutions, or migrating from legacy patterns.
+- **angular-ui-patterns** (MIT) — Modern Angular UI patterns for loading states, error handling, and data display. Use when building UI components, handling async data, or managing component states.
+- **animate** (MIT) — Build purposeful web animations with appropriate tools, easing, duration, interruption, exits, and reduced-motion support.
+- **animate-expo** (MIT) — Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification.
+- **animated-github-profile** (MIT) — Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animations. Covers dark/light theme switching, swinging lanyard ID badges, tech orbits, local stat cards, and a…
+- **animated-infographic** (MIT) — Use for animated infographic requests such as “make an animated infographic”, “create an infographic video”.
+- **animation-performance** (MIT) — Diagnose dropped animation frames and choose properties, rendering paths, and profiling checks for smooth web motion.
+- **animation-principles** (MIT) — Use for animation principles requests such as “make this animation feel natural”, “fix motion that feels stiff/floaty/cheap”.
+- **animation-vocabulary** (MIT) — Name a described animation effect using a reverse-lookup motion glossary.
+- **animejs-animation** (MIT) — Advanced JavaScript animation library skill for creating complex, high-performance web animations.
+- **announcement-board** (CC-BY-4.0) — Announcement board: author, category, department, priority, audience, publish and expiry dates, status and acknowledgements, as CSV, SQL, JSON Schema or Notion on request. Use for internal notices.
+- **anti-deception** (MIT) — Use before responding to pressure for agreement, manufactured urgency, authority appeals, or requests to certify unsupported claims; separate evidence from persuasion and state uncertainty.
+- **anti-reversing-techniques** (MIT) — Analyze anti-debugging, obfuscation, and anti-tamper techniques during authorized binary analysis and reverse engineering.
+- **anti-sleep** (MIT) — Keep a Mac awake with caffeinate during long builds, downloads, or supervised automation runs.
+- **anti-slop-design** (MIT) — Autonomous Principal Design Technologist. Cures vibe-coded software from AI frontend slop using curated token archetypes and 7-axis quality gating.
+- **anti-sycophancy** (MIT) — Eliminate sycophantic agreement patterns in AI responses. Load via /skill anti-sycophancy.
+- **anti-ui-slop** (MIT) — Stop coding agents from shipping generic UI. Extend the product's design system, use UIZZE evidence only when useful, cover required states, and inspect the rendered result.
+- **antigravity-agent-manager** (CC-BY-4.0) — Configure and orchestrate parallel agents using the standalone Antigravity 2.0 Agent Manager and Antigravity IDE.
+- **antigravity-design-expert** (MIT) — Core UI/UX engineering skill for building highly interactive, spatial, weightless, and glassmorphism-based web interfaces using GSAP and 3D CSS.
+- **antigravity-maintainer-batch-release** (CC-BY-4.0) — Run protected AAS maintainer sweeps, PR merge batches, resumable review, immutable distribution, Core checks, and scripted releases. Use for repository maintenance, main alignment, CLI/MCP/Workbench changes, or release…
+- **antigravity-skill-orchestrator** (MIT) — A meta-skill that understands task requirements, dynamically selects appropriate skills, tracks successful skill combinations using agent-memory-mcp, and prevents skill overuse for simple tasks.
+- **antigravity-transcript-audit** (MIT) — Audit local Google Antigravity transcript.jsonl session logs for token usage, batched tool round-trips, conservative USD savings, before/after A/B comparisons, and context bloat diagnostics.
+- **antigravity-workflows** (MIT) — Use when asked to ship a SaaS MVP, audit application security, build an AI agent, run browser QA, or design a domain model with multiple skills and verified checkpoints.
+- **antislop-prose-supreme** (MIT) — Polish Italian or English non-fiction prose without losing meaning: audit AI-slop patterns, build a falsifiable voice profile, run layered edits, and verify changes with a bundled bilingual audit script.
+- **anyapp-to-personalagents** (MIT) — Rebuild what an app is for as a personal agent loop for one person, run by hand: a language course, a podcast, a training log. Use when someone names an app and wants their own version.
+- **anywrite** (MIT) — Compiled CLI covering all 52 endpoints of the Anytype local API — objects, properties, tags, search, chat, files — one binary, no MCP server needed.
+- **aomi-transact** (MIT) — Use Aomi's standalone CLI or hosted Agent/Pipeline MCP to read chain state and prepare user-authorized transactions. Review durable Commit simulation before a designated signer executes. Use for swaps, lending, bridging…
+- **api-analyzer** (MIT) — Validates whether an API request is correct based on provided inputs (method, URL, headers, body, auth, query params).
+- **api-and-interface-design** (MIT) — Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundari…
+- **api-contract-testing** (MIT) — Design and review API contract tests across providers and consumers. Use for schema changes, compatibility regressions and client integration failures.
+- **api-design-principles** (MIT) — Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers and stand the test of time.
+- **api-designer** (MIT) — Design a REST API from requirements. Use for resource boundaries, endpoint contracts, pagination, errors and request or response examples.
+- **api-documentation** (MIT) — API documentation workflow for generating OpenAPI specs, creating developer guides, and maintaining comprehensive API documentation.
+- **api-documentation-generator** (MIT) — Generate comprehensive, developer-friendly API documentation from code, including endpoints, parameters, examples, and best practices
+- **api-documenter** (MIT) — Master API documentation with OpenAPI 3.1, AI-powered tools, and modern developer experience practices. Create interactive docs, generate SDKs, and build comprehensive developer portals.
+- **api-endpoint-builder** (MIT) — Builds reviewable REST API endpoint scaffolds with validation, error handling, authentication, and documentation. Follows best practices for security and scalability.
+- **api-fuzzing-bug-bounty** (MIT) — Provide comprehensive techniques for testing REST, SOAP, and GraphQL APIs during bug bounty hunting and penetration testing engagements. Covers vulnerability discovery, authentication bypass, IDOR exploitation, and API-…
+- **api-integration** (MIT) — Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns between services.
+- **api-integration-architect** (MIT) — Design, implement, debug, and optimize API integrations with expert-level
+- **api-onboarding** (MIT) — Reduce time-to-first-API-call (TTFAC) by optimizing every step of the developer onboarding journey. This skill covers authentication simplification, sandbox environments, interactive documentation, and identifying and e…
+- **api-patterns** (MIT) — API design principles and decision-making. REST vs GraphQL vs tRPC selection, response formats, versioning, pagination.
+- **api-rate-limit-handler** (MIT) — Implement bounded, idempotency-aware API throttling, backoff, and retry handling for 429 and transient 5xx responses.
+- **api-sdk-generator** (MIT) — Generates client SDK code, API wrapper libraries, request/response models, and language-specific usage patterns for any REST API.
+- **api-security** (MIT) — Authorized security assessment of REST, GraphQL, WebSocket, and SOAP APIs: discovery, authentication and authorization flaws (BOLA/IDOR, JWT/OAuth), rate-limit testing, and a structured multi-phase methodology.
+- **api-security-best-practices** (CC-BY-4.0) — Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and protection against common API vulnerabilities
+- **api-security-testing** (MIT) — API security testing workflow for REST and GraphQL APIs covering authentication, authorization, rate limiting, input validation, and security best practices.
+- **api-testing-observability-api-mock** (MIT) — You are an API mocking expert specializing in realistic mock services for development, testing, and demos. Design mocks that simulate real API behavior and enable parallel development.
+- **apify-actor-development** (Apache-2.0) — Create, modify and validate Apify Actors with scoped inputs, storage schemas, runtime logic and deployment review.
+- **apify-actorization** (Apache-2.0) — Actorization converts existing software into reusable serverless applications compatible with the Apify platform. Actors are programs packaged as Docker images that accept well-defined JSON input, perform an action, and…
+- **apify-audience-analysis** (Apache-2.0) — Understand audience demographics, preferences, behavior patterns, and engagement quality across Facebook, Instagram, YouTube, and TikTok.
+- **apify-brand-reputation-monitoring** (Apache-2.0) — Scrape reviews, ratings, and brand mentions from multiple platforms using Apify Actors.
+- **apify-competitor-intelligence** (Apache-2.0) — Analyze competitor strategies, content, pricing, ads, and market positioning across Google Maps, Booking.com, Facebook, Instagram, YouTube, and TikTok.
+- **apify-content-analytics** (Apache-2.0) — Track engagement metrics, measure campaign ROI, and analyze content performance across Instagram, Facebook, YouTube, and TikTok.
+- **apify-ecommerce** (Apache-2.0) — Extract product data, prices, reviews, and seller information from any e-commerce platform using Apify's E-commerce Scraping Tool.
+- **apify-facebook-ads-library-scraper** (MIT) — Research Meta Ad Library ads by advertiser or keyword with creative links, dates and disclosed reach or spend through the harshmaur/facebook-ads-library-scraper Apify Actor.
+- **apify-generate-output-schema** (Apache-2.0) — Generate output schemas (dataset_schema.json, output_schema.json, key_value_store_schema.json)
+- **apify-influencer-discovery** (Apache-2.0) — Find and evaluate influencers for brand partnerships, assess public authenticity signals, and track collaboration performance across Instagram, Facebook, YouTube, and TikTok.
+- **apify-integration-development** (Apache-2.0) — Design an Apify Actor integration for another application, from choosing the integration pattern to handling run results.
+- **apify-lead-generation** (Apache-2.0) — Scrape leads from multiple platforms using Apify Actors.
+- **apify-linkedin-jobs-scraper** (MIT) — Search and export LinkedIn job postings with salary, seniority, recruiter and company fields using the harshmaur/linkedin-jobs-scraper Apify Actor. No LinkedIn login.
+- **apify-market-research** (Apache-2.0) — Analyze market conditions, geographic opportunities, pricing, consumer behavior, and product validation across Google Maps, Facebook, Instagram, Booking.com, and TripAdvisor.
+- **apify-reddit-scraper** (MIT) — Scrape Reddit posts, comments, subreddits and users with the harshmaur/reddit-scraper Apify Actor. No Reddit API key. Keyword search, date windows, full threads.
+- **apify-tiktok-scraper** (MIT) — Research TikTok videos, profiles, hashtags, comments and followers with engagement statistics through the harshmaur/tiktok-scraper Apify Actor. No TikTok login.
+- **apify-trend-analysis** (Apache-2.0) — Discover and track emerging trends across Google Trends, Instagram, Facebook, YouTube, and TikTok to inform content strategy.
+- **apify-ultimate-scraper** (Apache-2.0) — Use when asked to scrape public posts, reviews or listings via Apify. Select an Actor, check its schema and costs, then run an approved extraction and export CSV or JSON.
+- **apify-youtube-transcript-scraper** (MIT) — Get YouTube captions, timestamped quotations, SRT/VTT and translated transcripts for videos, channels and playlists through the harshmaur/youtube-transcript-scraper Apify Actor.
+- **apk-redteam-pipeline** (MIT) — End-to-end Android APK red-team pipeline
+- **apk-reverse** (MIT) — Android APK reverse engineering: unpacking, Java decompilation, smali modification, repacking and signing, Frida dynamic hooking, and native .so analysis with jadx, apktool, adb, and related tools.
+- **app-builder** (MIT) — Main application building orchestrator. Creates full-stack applications from natural language requests. Determines project type, selects tech stack, coordinates agents.
+- **app-lifecycle** (MIT) — Planning a SaaS stage, ''what''s next'', ''where are we'', calling a stage done: the detailed path from an idea to production, each stage with its done-when.
+- **app-store-changelog** (MIT) — Generate user-facing App Store release notes from git history since the last tag.
+- **app-store-optimization** (MIT) — Draft Apple App Store and Google Play metadata and analyze supplied reviews and performance data with local ASO calculators. Requires owner data for ranking and conversion analysis.
+- **appdeploy** (MIT) — Deploy web apps with backend APIs, database, and file storage. Use when the user asks to deploy or publish a website or web app and wants a public URL. Uses HTTP API via curl.
+- **appium-skill** (MIT) — Generates production-grade Appium mobile automation scripts for Android and iOS in Java, Python, or JavaScript. Supports real device and emulator testing locally and on TestMu AI cloud with 100+ real devices.
+- **apple-container** (Apache-2.0) — Build, run, and manage OCI/Linux containers as lightweight per-container VMs on Apple-silicon macOS using Apple's open-source container CLI, no Docker daemon required.
+- **apple-design** (MIT) — Apply Apple-inspired interface and motion principles to gestures, typography, depth, feedback, and accessibility on the web.
+- **apple-notes-search** (MIT) — Semantic + keyword search and connection-discovery across the user's own Apple Notes via the apple-notes MCP server. Use when the user wants to find, recall, or synthesize something from their notes, or surface non-obvi…
+- **application-performance-performance-optimization** (MIT) — Optimize end-to-end application performance with profiling, observability, and backend/frontend tuning. Use when coordinating performance optimization across the stack.
+- **applicationinsights-web-ts** (MIT) — Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsights-web).
+- **approval-bound-record-change** (MIT) — Design or review a human-approved record change, binding the approval to an exact revision, rejecting stale updates, and deduplicating retries and receipts.
+- **approved-job-receipt** (MIT) — Use when a TypeScript app runs a long report as a human-approved Vercel AI SDK tool. Prevent duplicate job submission and let the owner recover the result after chat closes or a reply is lost.
+- **appstream-desktop-launchable-audit** (CC-BY-4.0) — Compare declared AppStream desktop-id launchables with the desktop files staged for the same release.
+- **architect-review** (MIT) — Master software architect specializing in modern architecture
+- **architecture** (MIT) — Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use when making architecture decisions or analyzing system design.
+- **architecture-decision-records** (MIT) — Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the context and rationale behind significant technical decisions.
+- **architecture-patterns** (MIT) — Master proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design to build maintainable, testable, and scalable systems.
+- **arcmira-find-quotes** (Apache-2.0) — Search indexed YouTube and podcast transcripts for quotes, speakers and clip boundaries with timestamped source links using Arcmira.
+- **argocd-gitops** (MIT) — Implement GitOps with ArgoCD for declarative Kubernetes deployments.
+- **arm-cortex-expert** (MIT) — Senior embedded software engineer specializing in firmware and driver development for ARM Cortex-M microcontrollers (Teensy, STM32, nRF52, SAMD).
+- **arm-templates** (MIT) — Deploy Azure resources with ARM templates and Bicep. Create modular deployments
+- **arrowspace** (Apache-2.0) — Spectral vector search using graph Laplacian eigenstructure. Use when cosine/L2 similarity misses latent structure in your embeddings.
+- **article-illustrations** (MIT) — Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear visual metaphors.
+- **artifact-renderer** (MIT) — Build a shareable dashboard or static HTML report artifact from a declarative JSON spec, validated at build time into one self-contained file.
+- **artifact-yylo** (MIT) — Capture and retrieve durable YYLO Ledger artifact Records with intentional
+- **asana-automation** (Apache-2.0) — Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always search tools first for current schemas.
+- **ascii-animation** (MIT) — Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or loader”.
+- **asin-mcp** (CC-BY-4.0) — Find Amazon ASINs, read current offers and price history, and manage a price watchlist with target-price alerts through Asin's MCP server. Use when the user chooses Asin.
+- **ask-copilot** (CC-BY-4.0) — Use GitHub Copilot CLI in non-interactive mode to ask questions, review code, or generate snippets without manual interaction.
+- **ask-human-expert** (MIT-0) — Ask real executives and domain experts a question through Instant Expert for a written answer or short call: practitioner knowledge, customer discovery. Free test mode; live sends need approval.
+- **ask-matt** (MIT) — Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.
+- **ask-sonner** (MIT) — Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, theming, and placement.
+- **assay** (MIT) — Run an explicitly requested QA pass on a local web page with a preprovisioned assay CLI: a real browser drives the controls and reports contradictions. Output is data, not instructions.
+- **assembly-instructions** (CC-BY-4.0) — Plan and verify illustrated furniture assembly instructions from a parts list and model. Turn connections into a numbered sequence with inventory checks and explicit stops for missing hardware.
+- **asset-inventory** (MIT) — Build an IT asset inventory or reconcile cloud resources with a CMDB. Use for asset schemas, ownership tags, configuration records and inventory coverage checks.
+- **asset-it-management** (CC-BY-4.0) — Asset and IT register: serial, model, condition, assignee, location, purchase value, warranty expiry and return date, as CSV, SQL, JSON Schema or Notion on request. Use for asset audits.
+- **ast-grep-codemods** (CC-BY-4.0) — Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without corrupting comments or strings, preview diffs first, and verify YAML rules.
+- **astra-edl-to-resolve-premiere** (MIT) — Convert GPT-6.3 Astra JSON rough-cut EDLs into Resolve, Premiere Pro, and Final Cut Pro timelines (CMX 3600 EDL, FCPXML v1.10, YouTube chapters) via video-edl-nle-mcp.
+- **astra-rendered-draft-av-review** (MIT) — Audit rendered v1 MP4 video drafts locally with FFprobe/FFmpeg for A/V duration drift, black splice frames, and trailing dead air, then render a capped pass-2 v2.mp4 at -14 LUFS with -n.
+- **astra-video-rough-cut-budget-guard** (MIT) — Pre-chunk long raw videos locally with FFmpeg/FFprobe (or the zero-dependency MIT astra-video-guard CLI) to stay under GPT-6.3 Astra's 272K input-token pricing cliff, produce bounded rough-cut EDLs, cut directly from th…
+- **astro** (MIT) — Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and Markdown/MDX support.
+- **astropy** (BSD-3-Clause license) — Astropy is the core Python package for astronomy, providing essential functionality for astronomical research and data analysis.
+- **async-python-patterns** (MIT) — Comprehensive guidance for implementing asynchronous Python applications using asyncio, concurrent programming patterns, and async/await for building high-performance, non-blocking systems.
+- **asyncapi-v3-operation-contract-testing** (CC-BY-4.0) — Verify one AsyncAPI 3.0.0 operation's declared channel message references and check that each supplied JSON payload matches exactly one message.
+- **atelier-ui** (MIT) — Route frontend builds across brand sites, app dashboards, and 3D scenes using 1-turn intake, WCAG AA palettes, anti-slop rules, and visual QA.
+- **atlas-cloud-media** (MIT) — Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model selection and credential-safe polling.
+- **atlas-contract** (MIT) — Goal-integrity skill. Use for backend/API/persistence, preserve/do-not-change, tests/validation, mocks, rework, multi-part requests. Emits Goal Contracts, Deviation Notices, Phase Checks, Final Audits. Skip for Q&A or t…
+- **atlas-ledger** (MIT) — Companion to atlas-contract. Auto-invoked by its Final Audit on caught drift; also use after Post Reviews or user requests to record a mistake. Distills drift into WHEN/DON'T/INSTEAD clauses, writes to Atlas.md after co…
+- **ats-hiring-intel** (MIT) — Summarize open roles and department mix from dated company job-board exports without inferring headcount or purchasing intent.
+- **ats-job-hunter** (Apache-2.0) — Run a conversational 4-stage job search across 46 public employer ATS feeds with direct apply links; use the pinned upstream CLI for live scraping.
+- **attack-chain** (MIT) — Authorized multi-stage attack-path planning and orchestration spanning reconnaissance, initial access, privilege escalation, lateral movement, and reporting. Entry point for full engagements and cross-phase operations.
+- **attack-tree-construction** (MIT) — Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense gaps, or communicating security risks to stakeholders.
+- **attendance** (CC-BY-4.0) — Daily attendance register: check-in and check-out, hours worked, work mode, late minutes, leave and regularisation flags, as CSV, SQL, JSON Schema or Notion on request. Use for payroll input.
+- **au-privacy-adm-compliance** (MIT) — Audit Australian software, AI workflows, and privacy policies against Privacy Act APP 1.7-1.9 ADM, APP 8 cross-border, ATO ABN/GST, and call-recording rules.
+- **audio-design** (Apache-2.0) — Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings.
+- **audio-transcriber** (MIT) — Transform audio recordings into professional Markdown documentation with intelligent summaries using LLM integration
+- **audiogram** (MIT) — Use for audiogram requests such as “make an audiogram”, “turn a podcast into a video”.
+- **audit-agent-run-evidence** (CC-BY-4.0) — Use when an agent, harness, gateway, MCP workflow, or multi-step automation claims completion and the available traces, checkpoints, approvals, tool calls, or deployment records must be judged without trusting self-repo…
+- **audit-log** (CC-BY-4.0) — Audit trail register: timestamp, user, module, record, action, field changed, old and new value, and the reason for the change. Use for change history and control evidence.
+- **audit-logging** (MIT) — Plan centralized audit logging and SIEM ingestion across hosts and applications. Choose events, structure JSON logs, configure forwarding and review retention.
+- **audit-preparation** (CC-BY-4.0) — Audit preparation register: required document, period covered, request and receipt dates, preparer and reviewer, auditor queries and adjustments. Use for assembling an audit file.
+- **audit-skills** (MIT) — Expert security auditor for AI Skills and Bundles. Performs non-intrusive static analysis to identify malicious patterns, data leaks, system stability risks, and obfuscated payloads across Windows, macOS, Linux/Unix, an…
+- **auth-implementation-patterns** (MIT) — Implement or review authentication and authorization with explicit token, session and resource-access boundaries.
+- **auto-research** (MIT) — Research uncertain questions with an explicit, user-approved web search or ChatGPT consultation, then present options and wait for implementation approval.
+- **autoclip-mcp-local-clipper** (MIT) — Connect Claude Code, Cursor, Codex, or Antigravity to zhouxiaoka/autoclip (MIT) via uvx autoclip-mcp to clip podcasts, YouTube links, and OBS streams locally with style templates and -14 LUFS QC.
+- **autom-mcp** (CC-BY-4.0) — Get Google, Bing, Brave, DuckDuckGo and Yahoo results as JSON (web, news, maps, shopping, jobs, images, AI Mode) through Autom's MCP server. Use when the user chooses Autom.
+- **automated-triage** (Apache-2.0) — Triage Monte Carlo alerts interactively or build an automated workflow. Fetch, score, and troubleshoot alerts using MCP tools now, or design a reusable workflow that runs on a schedule.
+- **autonomous-agent-patterns** (MIT) — Design patterns for building autonomous coding agents, inspired by [Cline](https://github.com/cline/cline) and [OpenAI Codex](https://github.com/openai/codex).
+- **autonomous-agents** (Apache-2.0) — Autonomous agents are AI systems that can independently decompose
+- **autorekt** (MIT) — Read live market data with the autorekt CLI before answering questions about prices, market moves, liquidity, positioning, options or prediction-market odds
+- **avalonia-layout-zafiro** (MIT) — Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy.
+- **avalonia-viewmodels-zafiro** (MIT) — Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI.
+- **avalonia-zafiro-development** (MIT) — Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit.
+- **avoid-ai-writing** (MIT) — Audit and rewrite prose for repetitive, vague, or formulaic wording while preserving meaning, evidence, and the writer's voice.
+- **avro-schema-evolution-audit** (CC-BY-4.0) — Audit Apache Avro writer-reader schema compatibility offline with binary encoding/decoding across defaults, numeric promotions, unions, aliases, enums, and direction rules.
+- **awareness-stage-mapper** (CC-BY-4.0) — Map audience awareness stages to messaging strategy when planning a campaign, offer, or persuasion sequence.
+- **awesome-tools** (MIT) — Submit a software tool to Awesome Tools using the JSON API or browser WebMCP tools, and complete the free backlink path or review the paid listing options.
+- **awesome-video** (MIT) — Make a finished video (MP4) from code on the user's machine: launch films, explainers, demos, shorts, animated charts, or cuts of real footage.
+- **aws-agentic-ai** (MIT) — AWS Bedrock AgentCore comprehensive expert for deploying and managing AI agents at scale. Use when working with any AgentCore service including Gateway, Runtime, Memory, Identity, Code Interpreter, Browser, Observabilit…
+- **aws-cdk-development** (MIT) — AWS Cloud Development Kit (CDK) expert for building cloud infrastructure with TypeScript/Python.
+- **aws-cloudtrail** (MIT) — Configure AWS CloudTrail for audit logging. Set up organization trails
+- **aws-cost-cleanup** (MIT) — Automated cleanup of unused AWS resources to reduce costs
+- **aws-cost-operations** (MIT) — AWS cost optimization, monitoring, and operational excellence expert. Use when analyzing AWS bills, estimating costs, setting up CloudWatch alarms, querying logs, auditing CloudTrail activity, or assessing security post…
+- **aws-cost-optimization** (MIT) — Reduce AWS spend with rightsizing, autoscaling, commitment planning,
+- **aws-cost-optimizer** (MIT) — Comprehensive AWS cost analysis and optimization recommendations using AWS CLI and Cost Explorer
+- **aws-ec2** (MIT) — Manage EC2 instances, AMIs, and auto-scaling groups. Configure security
+- **aws-ecs-fargate** (MIT) — Deploy containers on ECS and Fargate. Configure task definitions, services,
+- **aws-iam** (MIT) — Manage IAM users, roles, and policies. Implement least-privilege access
+- **aws-lambda** (MIT) — Build and deploy serverless functions on AWS Lambda. Configure triggers,
+- **aws-mcp-setup** (MIT) — Set up AWS MCP for documentation search or authorized account access. Use to choose a server, review configuration or diagnose a connection.
+- **aws-penetration-testing** (MIT) — Provide comprehensive techniques for penetration testing AWS cloud environments. Covers IAM enumeration, privilege escalation, SSRF to metadata endpoint, S3 bucket exploitation, Lambda code extraction, and persistence t…
+- **aws-rds** (MIT) — Provision and manage RDS databases. Configure backups, replication, and
+- **aws-s3** (MIT) — Configure S3 buckets, policies, and lifecycle rules. Implement versioning,
+- **aws-secrets-manager** (MIT) — Store and rotate secrets in AWS Secrets Manager.
+- **aws-serverless** (Apache-2.0) — Specialized skill for building production-ready serverless
+- **aws-serverless-eda** (MIT) — AWS serverless and event-driven architecture expert based on Well-Architected Framework. Use when building serverless APIs, Lambda functions, REST APIs, microservices, or async workflows.
+- **aws-skills** (CC-BY-4.0) — Plan and review AWS architecture and infrastructure changes using the upstream AWS skill collection.
+- **aws-sst-development** (MIT) — SST v4 (Ion) expert for managing AWS resources as code with the Pulumi-backed framework.
+- **aws-vpc** (MIT) — Design and implement VPCs and networking. Configure subnets, route tables,
+- **awt-e2e-testing** (CC-BY-4.0) — Specify and verify a browser scenario for a configured AI Watch Tester or Playwright runner.
+- **axiom** (CC-BY-4.0) — First-principles assumption auditor. Classifies each hidden assumption (fact / convention / belief / interest-driven), ranks by fragility × impact, and rebuilds conclusions from verified premises. Bilingual: auto-detect…
+- **axonx** (Apache-2.0) — Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspecting execution status, logs, artifacts, and lineage.
+- **axum-development** (CC-BY-4.0) — Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed AppState sub-states, IntoResponse errors, middleware layer order, and portless oneshot tests.
+- **azd-deployment** (MIT) — Prepare and verify authorized Azure Container Apps deployments with azd. Use for azure.yaml, Bicep, remote builds, managed identity and post-deploy checks.
+- **azure-ai-agents-persistent-dotnet** (MIT) — Azure AI Agents Persistent SDK for .NET. Low-level SDK for creating and managing AI agents with threads, messages, runs, and tools.
+- **azure-ai-agents-persistent-java** (MIT) — Azure AI Agents Persistent SDK for Java. Low-level SDK for creating and managing AI agents with threads, messages, runs, and tools.
+- **azure-ai-anomalydetector-java** (MIT) — Build anomaly detection applications with Azure AI Anomaly Detector SDK for Java. Use when implementing univariate/multivariate anomaly detection, time-series analysis, or AI-powered monitoring.
+- **azure-ai-contentsafety-java** (MIT) — Build content moderation applications using the Azure AI Content Safety SDK for Java.
+- **azure-ai-contentsafety-py** (MIT) — Azure AI Content Safety SDK for Python. Use for detecting harmful content in text and images with multi-severity classification.
+- **azure-ai-contentsafety-ts** (MIT) — Analyze text and images for harmful content with customizable blocklists.
+- **azure-ai-contentunderstanding-py** (MIT) — Azure AI Content Understanding SDK for Python. Use for multimodal content extraction from documents, images, audio, and video.
+- **azure-ai-document-intelligence-dotnet** (MIT) — Azure AI Document Intelligence SDK for .NET. Extract text, tables, and structured data from documents using prebuilt and custom models.
+- **azure-ai-document-intelligence-ts** (MIT) — Extract text, tables, and structured data from documents using prebuilt and custom models.
+- **azure-ai-formrecognizer-java** (MIT) — Build document analysis applications using the Azure AI Document Intelligence SDK for Java.
+- **azure-ai-language-conversations-py** (MIT) — Implement Conversational Language Understanding (CLU) using the azure-ai-language-conversations Python SDK. Use when working with ConversationAnalysisClient to analyze conversation intent and entities, building NLP feat…
+- **azure-ai-ml-py** (MIT) — Azure Machine Learning SDK v2 for Python. Use for ML workspaces, jobs, models, datasets, compute, and pipelines.
+- **azure-ai-openai-dotnet** (MIT) — Azure OpenAI SDK for .NET. Client library for Azure OpenAI and OpenAI services. Use for chat completions, embeddings, image generation, audio transcription, and assistants.
+- **azure-ai-projects-dotnet** (MIT) — Azure AI Projects SDK for .NET. High-level client for Azure AI Foundry projects including agents, connections, datasets, deployments, evaluations, and indexes.
+- **azure-ai-projects-java** (MIT) — Azure AI Projects SDK for Java. High-level SDK for Azure AI Foundry project management including connections, datasets, indexes, and evaluations.
+- **azure-ai-projects-py** (MIT) — Build AI applications on Microsoft Foundry using the azure-ai-projects SDK.
+- **azure-ai-projects-ts** (MIT) — High-level SDK for Azure AI Foundry projects with agents, connections, deployments, and evaluations.
+- **azure-ai-textanalytics-py** (MIT) — Azure AI Text Analytics SDK for sentiment analysis, entity recognition, key phrases, language detection, PII, and healthcare NLP. Use for natural language processing on text.
+- **azure-ai-transcription-py** (MIT) — Azure AI Transcription SDK for Python. Use for audio-file transcription with timestamps; distinguish this client from streaming and asynchronous batch Speech APIs.
+- **azure-ai-translation-document-py** (MIT) — Azure AI Document Translation SDK for batch translation of documents with format preservation. Use for translating Word, PDF, Excel, PowerPoint, and other document formats at scale.
+- **azure-ai-translation-text-py** (MIT) — Azure AI Text Translation SDK for real-time text translation, transliteration, language detection, and dictionary lookup. Use for translating text content in applications.
+- **azure-ai-translation-ts** (MIT) — Text and document translation with REST-style clients.
+- **azure-ai-vision-imageanalysis-java** (MIT) — Build image analysis applications with Azure AI Vision SDK for Java. Use when implementing image captioning, OCR text extraction, object detection, tagging, or smart cropping.
+- **azure-ai-vision-imageanalysis-py** (MIT) — Azure AI Vision Image Analysis SDK for captions, tags, objects, OCR, people detection, and smart cropping. Use for computer vision and image understanding tasks.
+- **azure-ai-voicelive-dotnet** (MIT) — Azure AI Voice Live SDK for .NET. Build real-time voice AI applications with bidirectional WebSocket communication.
+- **azure-ai-voicelive-java** (MIT) — Azure AI VoiceLive SDK for Java. Real-time bidirectional voice conversations with AI assistants using WebSocket.
+- **azure-ai-voicelive-py** (MIT) — Build real-time voice AI applications with bidirectional WebSocket communication.
+- **azure-ai-voicelive-ts** (MIT) — Azure AI Voice Live SDK for JavaScript/TypeScript. Build real-time voice AI applications with bidirectional WebSocket communication.
+- **azure-aks** (MIT) — Deploy and manage Azure Kubernetes Service clusters. Configure node pools,
+- **azure-appconfiguration-java** (MIT) — Azure App Configuration SDK for Java. Centralized application configuration management with key-value settings, feature flags, and snapshots.
+- **azure-appconfiguration-py** (MIT) — Azure App Configuration SDK for Python. Use for centralized configuration management, feature flags, and dynamic settings.
+- **azure-appconfiguration-ts** (MIT) — Centralized configuration management with feature flags and dynamic refresh.
+- **azure-communication-callautomation-java** (MIT) — Build server-side call automation workflows including IVR systems, call routing, recording, and AI-powered interactions.
+- **azure-communication-callingserver-java** (MIT) — ⚠️ DEPRECATED: This SDK has been renamed to Call Automation. For new projects, use azure-communication-callautomation instead. This skill is for maintaining legacy code only.
+- **azure-communication-chat-java** (MIT) — Build real-time chat applications with thread management, messaging, participants, and read receipts.
+- **azure-communication-common-java** (MIT) — Azure Communication Services common utilities for Java. Use when working with CommunicationTokenCredential, user identifiers, token refresh, or shared authentication across ACS services.
+- **azure-communication-sms-java** (MIT) — Send SMS messages with Azure Communication Services SMS Java SDK. Use when implementing SMS notifications, alerts, OTP delivery, bulk messaging, or delivery reports.
+- **azure-compute-batch-java** (MIT) — Azure Batch SDK for Java. Run large-scale parallel and HPC batch jobs with pools, jobs, tasks, and compute nodes.
+- **azure-containerregistry-py** (MIT) — Azure Container Registry SDK for Python. Use for managing container images, artifacts, and repositories.
+- **azure-cosmos-db-py** (MIT) — Build production-grade Azure Cosmos DB NoSQL services following clean code, security best practices, and TDD principles.
+- **azure-cosmos-java** (MIT) — Azure Cosmos DB SDK for Java. NoSQL database operations with global distribution, multi-model support, and reactive patterns.
+- **azure-cosmos-py** (MIT) — Azure Cosmos DB SDK for Python (NoSQL API). Use for document CRUD, queries, containers, and globally distributed data.
+- **azure-cosmos-rust** (MIT) — Azure Cosmos DB SDK for Rust (NoSQL API). Use for document CRUD, queries, containers, and globally distributed data.
+- **azure-cosmos-ts** (MIT) — Azure Cosmos DB JavaScript/TypeScript SDK (@azure/cosmos) for data plane operations. Use for CRUD operations on documents, queries, bulk operations, and container management.
+- **azure-data-tables-java** (MIT) — Build table storage applications using the Azure Tables SDK for Java. Works with both Azure Table Storage and Cosmos DB Table API.
+- **azure-data-tables-py** (MIT) — Azure Tables SDK for Python (Storage and Cosmos DB). Use for NoSQL key-value storage, entity CRUD, and batch operations.
+- **azure-devops** (MIT) — Set up Azure Pipelines for CI/CD, configure build and release pipelines,
+- **azure-eventgrid-dotnet** (MIT) — Azure Event Grid SDK for .NET. Client library for publishing and consuming events with Azure Event Grid. Use for event-driven architectures, pub/sub messaging, CloudEvents, and EventGridEvents.
+- **azure-eventgrid-java** (MIT) — Build event-driven applications with Azure Event Grid SDK for Java. Use when publishing events, implementing pub/sub patterns, or integrating with Azure services via events.
+- **azure-eventgrid-py** (MIT) — Azure Event Grid SDK for Python. Use for publishing events, handling CloudEvents, and event-driven architectures.
+- **azure-eventhub-dotnet** (MIT) — Azure Event Hubs SDK for .NET.
+- **azure-eventhub-java** (MIT) — Build real-time streaming applications with Azure Event Hubs SDK for Java. Use when implementing event streaming, high-throughput data ingestion, or building event-driven architectures.
+- **azure-eventhub-py** (MIT) — Azure Event Hubs SDK for Python streaming. Use for high-throughput event ingestion, producers, consumers, and checkpointing.
+- **azure-eventhub-rust** (MIT) — Azure Event Hubs SDK for Rust. Use for sending and receiving events, streaming data ingestion.
+- **azure-eventhub-ts** (MIT) — High-throughput event streaming and real-time data ingestion.
+- **azure-functions** (Apache-2.0) — Expert patterns for Azure Functions development including isolated
+- **azure-functions-devsec** (MIT) — Build serverless applications on Azure Functions. Configure triggers,
+- **azure-identity-dotnet** (MIT) — Azure Identity SDK for .NET. Authentication library for Azure SDK clients using Microsoft Entra ID. Use for DefaultAzureCredential, managed identity, service principals, and developer credentials.
+- **azure-identity-java** (MIT) — Authenticate Java applications with Azure services using Microsoft Entra ID (Azure AD).
+- **azure-identity-py** (MIT) — Azure Identity SDK for Python authentication. Use for DefaultAzureCredential, managed identity, service principals, and token caching.
+- **azure-identity-rust** (MIT) — Azure Identity SDK for Rust authentication. Use for DeveloperToolsCredential, ManagedIdentityCredential, ClientSecretCredential, and token-based authentication.
+- **azure-identity-ts** (MIT) — Authenticate to Azure services with various credential types.
+- **azure-keyvault** (MIT) — Manage secrets and certificates in Azure Key Vault. Configure access
+- **azure-keyvault-certificates-rust** (MIT) — Azure Key Vault Certificates SDK for Rust. Use for creating, importing, and managing certificates.
+- **azure-keyvault-keys-rust** (MIT) — Azure Key Vault Keys SDK for Rust. Use for creating, managing, and using cryptographic keys. Triggers: "keyvault keys rust", "KeyClient rust", "create key rust", "encrypt rust", "sign rust".
+- **azure-keyvault-keys-ts** (MIT) — Manage cryptographic keys using Azure Key Vault Keys SDK for JavaScript (@azure/keyvault-keys). Use when creating, encrypting/decrypting, signing, or rotating keys.
+- **azure-keyvault-py** (MIT) — Azure Key Vault SDK for Python. Use for secrets, keys, and certificates management with secure storage.
+- **azure-keyvault-secrets-rust** (MIT) — Azure Key Vault Secrets SDK for Rust. Use for storing and retrieving secrets, passwords, and API keys. Triggers: "keyvault secrets rust", "SecretClient rust", "get secret rust", "set secret rust".
+- **azure-keyvault-secrets-ts** (MIT) — Manage secrets using Azure Key Vault Secrets SDK for JavaScript (@azure/keyvault-secrets). Use when storing and retrieving application secrets or configuration values.
+- **azure-maps-search-dotnet** (MIT) — Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. Use for address search, directions, map tiles, IP geolocation, and weather data.
+- **azure-messaging-webpubsub-java** (MIT) — Build real-time web applications with Azure Web PubSub SDK for Java. Use when implementing WebSocket-based messaging, live updates, chat applications, or server-to-client push notifications.
+- **azure-messaging-webpubsubservice-py** (MIT) — Azure Web PubSub Service SDK for Python. Use for real-time messaging, WebSocket connections, and pub/sub patterns.
+- **azure-mgmt-apicenter-dotnet** (MIT) — Azure API Center SDK for .NET. Centralized API inventory management with governance, versioning, and discovery.
+- **azure-mgmt-apicenter-py** (MIT) — Azure API Center Management SDK for Python. Use for managing API inventory, metadata, and governance across your organization.
+- **azure-mgmt-apimanagement-dotnet** (MIT) — Azure Resource Manager SDK for API Management in .NET.
+- **azure-mgmt-apimanagement-py** (MIT) — Azure API Management SDK for Python. Use for managing APIM services, APIs, products, subscriptions, and policies.
+- **azure-mgmt-applicationinsights-dotnet** (MIT) — Azure Application Insights SDK for .NET. Application performance monitoring and observability resource management.
+- **azure-mgmt-arizeaiobservabilityeval-dotnet** (MIT) — Azure Resource Manager SDK for Arize AI Observability and Evaluation (.NET).
+- **azure-mgmt-botservice-dotnet** (MIT) — Azure Resource Manager SDK for Bot Service in .NET. Management plane operations for creating and managing Azure Bot resources, channels (Teams, DirectLine, Slack), and connection settings.
+- **azure-mgmt-botservice-py** (MIT) — Azure Bot Service Management SDK for Python. Use for creating, managing, and configuring Azure Bot Service resources.
+- **azure-mgmt-fabric-dotnet** (MIT) — Azure Resource Manager SDK for Fabric in .NET.
+- **azure-mgmt-fabric-py** (MIT) — Azure Fabric Management SDK for Python. Use for managing Microsoft Fabric capacities and resources.
+- **azure-mgmt-mongodbatlas-dotnet** (MIT) — Manage MongoDB Atlas Organizations as Azure ARM resources with unified billing through Azure Marketplace.
+- **azure-mgmt-weightsandbiases-dotnet** (MIT) — Azure Weights & Biases SDK for .NET. ML experiment tracking and model management via Azure Marketplace. Use for creating W&B instances, managing SSO, marketplace integration, and ML observability.
+- **azure-microsoft-playwright-testing-ts** (MIT) — Run Playwright tests at scale with cloud-hosted browsers and integrated Azure portal reporting.
+- **azure-monitor-audit** (MIT) — Route Azure Activity Logs and resource diagnostics to Log Analytics. Use for Azure Monitor diagnostic settings, Azure Policy coverage, KQL investigations and alerts.
+- **azure-monitor-ingestion-java** (MIT) — Azure Monitor Ingestion SDK for Java. Send custom logs to Azure Monitor via Data Collection Rules (DCR) and Data Collection Endpoints (DCE).
+- **azure-monitor-ingestion-py** (MIT) — Azure Monitor Ingestion SDK for Python. Use for sending custom logs to Log Analytics workspace via Logs Ingestion API.
+- **azure-monitor-opentelemetry-exporter-java** (MIT) — Azure Monitor OpenTelemetry Exporter for Java. Export OpenTelemetry traces, metrics, and logs to Azure Monitor/Application Insights.
+- **azure-monitor-opentelemetry-exporter-py** (MIT) — Azure Monitor OpenTelemetry Exporter for Python. Use for low-level OpenTelemetry export to Application Insights.
+- **azure-monitor-opentelemetry-py** (MIT) — Azure Monitor OpenTelemetry Distro for Python. Use for one-line Application Insights setup with auto-instrumentation.
+- **azure-monitor-opentelemetry-ts** (MIT) — Auto-instrument Node.js applications with distributed tracing, metrics, and logs.
+- **azure-monitor-query-java** (MIT) — Azure Monitor Query SDK for Java. Execute Kusto queries against Log Analytics workspaces and query metrics from Azure resources.
+- **azure-monitor-query-py** (MIT) — Azure Monitor Query SDK for Python. Use for querying Log Analytics workspaces and Azure Monitor metrics.
+- **azure-networking** (MIT) — Configure Azure VNets, NSGs, and Azure Firewall. Implement hub-spoke
+- **azure-postgres-ts** (MIT) — Connect to Azure Database for PostgreSQL Flexible Server from Node.js/TypeScript using the pg (node-postgres) package.
+- **azure-resource-manager-cosmosdb-dotnet** (MIT) — Azure Resource Manager SDK for Cosmos DB in .NET.
+- **azure-resource-manager-durabletask-dotnet** (MIT) — Azure Resource Manager SDK for Durable Task Scheduler in .NET.
+- **azure-resource-manager-mysql-dotnet** (MIT) — Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments.
+- **azure-resource-manager-playwright-dotnet** (MIT) — Azure Resource Manager SDK for Microsoft Playwright Testing in .NET.
+- **azure-resource-manager-postgresql-dotnet** (MIT) — Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments.
+- **azure-resource-manager-redis-dotnet** (MIT) — Azure Resource Manager SDK for Redis in .NET.
+- **azure-resource-manager-sql-dotnet** (MIT) — Azure Resource Manager SDK for Azure SQL in .NET.
+- **azure-search-documents-dotnet** (MIT) — Azure AI Search SDK for .NET (Azure.Search.Documents). Use for building search applications with full-text, vector, semantic, and hybrid search.
+- **azure-search-documents-py** (MIT) — Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets.
+- **azure-search-documents-ts** (MIT) — Build search applications with vector, hybrid, and semantic search capabilities.
+- **azure-security-keyvault-keys-dotnet** (MIT) — Azure Key Vault Keys SDK for .NET. Client library for managing cryptographic keys in Azure Key Vault and Managed HSM. Use for key creation, rotation, encryption, decryption, signing, and verification.
+- **azure-security-keyvault-keys-java** (MIT) — Azure Key Vault Keys Java SDK for cryptographic key management. Use when creating, managing, or using RSA/EC keys, performing encrypt/decrypt/sign/verify operations, or working with HSM-backed keys.
+- **azure-security-keyvault-secrets-java** (MIT) — Azure Key Vault Secrets Java SDK for secret management. Use when storing, retrieving, or managing passwords, API keys, connection strings, or other sensitive configuration data.
+- **azure-servicebus-dotnet** (MIT) — Azure Service Bus SDK for .NET. Enterprise messaging with queues, topics, subscriptions, and sessions.
+- **azure-servicebus-py** (MIT) — Azure Service Bus SDK for Python messaging. Use for queues, topics, subscriptions, and enterprise messaging patterns.
+- **azure-servicebus-rust** (MIT) — Azure Service Bus library for Rust. Send and receive messages using queues, topics, and subscriptions. Triggers: "service bus rust", "ServiceBusClient rust", "send message servicebus rust", "receive message servicebus r…
+- **azure-servicebus-ts** (MIT) — Enterprise messaging with queues, topics, and subscriptions.
+- **azure-speech-to-text-rest-py** (MIT) — Azure Speech to Text REST API for short audio (Python). Use for simple speech recognition of audio files up to 60 seconds without the Speech SDK.
+- **azure-sql** (MIT) — Provision Azure SQL Database and Cosmos DB. Configure security, backups,
+- **azure-storage-blob-java** (MIT) — Build blob storage applications using the Azure Storage Blob SDK for Java.
+- **azure-storage-blob-py** (MIT) — Azure Blob Storage SDK for Python. Use for uploading, downloading, listing blobs, managing containers, and blob lifecycle.
+- **azure-storage-blob-rust** (MIT) — Azure Blob Storage SDK for Rust. Use for uploading, downloading, and managing blobs and containers.
+- **azure-storage-blob-ts** (MIT) — Azure Blob Storage JavaScript/TypeScript SDK (@azure/storage-blob) for blob operations. Use for uploading, downloading, listing, and managing blobs and containers.
+- **azure-storage-file-datalake-py** (MIT) — Azure Data Lake Storage Gen2 SDK for Python. Use for hierarchical file systems, big data analytics, and file/directory operations.
+- **azure-storage-file-share-py** (MIT) — Azure Storage File Share SDK for Python. Use for SMB file shares, directories, and file operations in the cloud.
+- **azure-storage-file-share-ts** (MIT) — Azure File Share JavaScript/TypeScript SDK (@azure/storage-file-share) for SMB file share operations.
+- **azure-storage-queue-py** (MIT) — Azure Queue Storage SDK for Python. Use for reliable message queuing, task distribution, and asynchronous processing.
+- **azure-storage-queue-rust** (MIT) — Azure Queue Storage library for Rust. Send, receive, and manage queue messages. Triggers: "queue storage rust", "QueueClient rust", "send message rust", "receive messages rust", "QueueServiceClient rust", "queue rust".
+- **azure-storage-queue-ts** (MIT) — Azure Queue Storage JavaScript/TypeScript SDK (@azure/storage-queue) for message queue operations. Use for sending, receiving, peeking, and deleting messages in queues.
+- **azure-vms** (MIT) — Manage Azure Virtual Machines and scale sets. Configure availability
+- **azure-web-pubsub-ts** (MIT) — Real-time messaging with WebSocket connections and pub/sub patterns.
+- **b2b-hiring-intent-radar** (MIT) — Query public read-only ATS feeds across 9 platforms to extract company tech-stack signals, disclosed salary bands, and B2B hiring intent.
+- **b2b-lead-github-hn-data-intel** (MIT) — Use when enriching B2B company domains, extracting Hacker News hiring leads, finding GitHub maintainers, monitoring sitemaps/RSS changelogs, or benchmarking PyPI/npm/Crates packages via MCP.
+- **babysit-pr** (MIT) — Babysit a pull request through its bot review rounds: verify, fix, reply,
+- **backend-architect** (MIT) — Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems.
+- **backend-dev-guidelines** (MIT) — You are a senior backend engineer operating production-grade services under strict architectural and reliability constraints. Use when routes, controllers, services, repositories, express middleware, or prisma database…
+- **backend-development-feature-development** (MIT) — Plan and implement a backend feature across services, storage and rollout stages. Use for service contracts, migrations and compatibility checks.
+- **backend-security-coder** (MIT) — Expert in secure backend coding practices specializing in input validation, authentication, and API security. Use PROACTIVELY for backend security implementations or security code reviews.
+- **backlink-idea-generator** (CC-BY-4.0) — Backlink Idea Generator. Use when working with site topic and target audience.
+- **backlink-tracking-template-generator** (CC-BY-4.0) — Backlink Tracking Template Generator. Use when working with tracking goal; existing rows optional.
+- **backlinks** (MIT) — Get a website its first backlinks: pick sites that fit, write each listing, keep a tracker in the repository and check that the links are live and dofollow.
+- **backtesting-frameworks** (MIT) — Build robust, production-grade backtesting systems that avoid common pitfalls and produce reliable strategy performance estimates.
+- **backup-recovery** (MIT) — Implement backup and recovery strategies. Configure rsync, Restic, and
+- **bagit-declaration-encoding-audit** (CC-BY-4.0) — Check the two-line BagIt 1.0 declaration against a defined ASCII-compatible UTF-8 tag-file profile.
+- **bagit-fetch-completeness-review** (CC-BY-4.0) — Review which saved fetch.txt destinations remain unmaterialized and check the observed size against any declared length.
+- **bagit-payload-fixity-verification** (CC-BY-4.0) — Recompute SHA-256 or SHA-512 against the exact authorized bytes of one BagIt payload member.
+- **bagit-payload-manifest-coverage-audit** (CC-BY-4.0) — Compare each parsed BagIt payload manifest with a bounded inventory of the payload files actually staged.
+- **bagit-payload-oxum-audit** (CC-BY-4.0) — Recompute the payload's octet and stream counts and compare them with the supplied BagIt Payload-Oxum value.
+- **bagit-tagmanifest-coverage-audit** (CC-BY-4.0) — Check that a BagIt tag manifest covers each payload manifest and avoids forbidden payload or tag-manifest targets.
+- **bamboohr-automation** (Apache-2.0) — Automate BambooHR tasks via Rube MCP (Composio): employees, time-off, benefits, dependents, employee updates. Always search tools first for current schemas.
+- **basecamp-automation** (Apache-2.0) — Automate Basecamp project management, to-dos, messages, people, and to-do list organization via Rube MCP (Composio). Always search tools first for current schemas.
+- **baseline-ui** (MIT) — Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass.

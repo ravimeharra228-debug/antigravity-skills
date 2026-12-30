@@ -1,0 +1,504 @@
+# sickn33/agentic-awesome-skills — part 2
+
+Source: https://github.com/sickn33/agentic-awesome-skills. Each skill keeps its own license and attribution.
+
+- **bash-defensive-patterns** (MIT) — Master defensive Bash programming techniques for production-grade scripts. Use when writing robust shell scripts, CI/CD pipelines, or system utilities requiring fault tolerance and safety.
+- **bash-linux** (MIT) — Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working on macOS or Linux systems.
+- **bash-pro** (MIT) — Master of defensive Bash scripting for production automation, CI/CD
+- **bash-scripting** (MIT) — Bash scripting workflow for creating production-ready shell scripts with defensive patterns, error handling, and testing.
+- **bats-testing-patterns** (MIT) — Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell scripts, CI/CD pipelines, or requiring test-driven development of shell utilities.
+- **battle-training-compete** (CC-BY-4.0) — Enter a bot in the battle.training arena: write a JavaScript controller, test it locally, upload it via REST or MCP, and iterate from ladder results and replays.
+- **bazel-build-optimization** (MIT) — Optimize Bazel builds for large-scale monorepos. Use when configuring Bazel, implementing remote execution, or optimizing build performance for enterprise codebases.
+- **bb-methodology** (MIT) — Use at the START of any bug bounty hunting session, when switching targets,
+- **bdi-mental-states** (MIT) — This skill should be used when the user asks to "model agent mental states", "implement BDI architecture", "create belief-desire-intention models", "transform RDF to beliefs", "build cognitive agent", or mentions BDI on…
+- **bdistill-behavioral-xray** (MIT) — X-ray any AI model's behavioral patterns — refusal boundaries, hallucination tendencies, reasoning style, formatting defaults. No API key needed.
+- **bdistill-knowledge-extraction** (MIT) — Extract structured domain knowledge from AI models in-session or from local open-source models via Ollama. No API key needed.
+- **be-delusional** (MIT) — Rewrite a prompt around a measurable stretch goal, a hard constraint and a verification plan when the user asks to push a target 10x or 100x.
+- **beachhead-segment** (MIT) — Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals.
+- **beat-sync-editing** (MIT) — Use for beat sync editing requests such as “cut to the beat”, “fix the pacing”.
+- **beatra** (MIT-0) — Install and use the official AI Media Generator package, pinned by digest, for paid hosted work on the Beatra service.
+- **beatra-ai-video-studio** (MIT-0) — Install and use the official Beatra AI Video Studio package, pinned by digest, for paid text-to-video, image-to-video, and video edit or extend jobs on the hosted Beatra service.
+- **bebee-jobs-salaries** (MIT) — Query read-only salary benchmarks, city purchasing power, skill premiums, take-home models, and job links across 99 countries via beBee remote MCP
+- **before-you-build** (MIT) — Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals.
+- **behavioral-modes** (MIT) — AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type.
+- **better-accessibility** (MIT) — Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.
+- **better-colors** (MIT) — Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.
+- **better-interface** (MIT) — Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and returns one ranked report.
+- **better-layout** (MIT) — Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored.
+- **better-typography** (MIT) — Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.
+- **better-ui** (MIT) — Polishes surfaces, icons and motion with exact values for border radius, optical alignment, shadows, icon states and animation.
+- **better-writing** (MIT) — Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next.
+- **bevy-ecs** (Apache-2.0) — Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests.
+- **bevy-ecs-expert** (MIT) — Master Bevy's Entity Component System (ECS) in Rust, covering Systems, Queries, Resources, and parallel scheduling.
+- **bifrost-gateway** (CC-BY-4.0) — Run and configure Bifrost, the open-source AI gateway: one OpenAI-compatible API for 20+ LLM providers with fallbacks, virtual keys and budgets, semantic caching, observability and an MCP gateway.
+- **bilig-workpaper** (CC-BY-4.0) — Use formula-backed WorkPaper JSON and MCP tools for agent spreadsheet tasks without driving Excel or a browser UI.
+- **bill-gates** (MIT) — Simulacao educativa de analise estrategica inspirada em temas publicos de Bill Gates; nao representa a pessoa real ou suas opinioes atuais.
+- **billing-automation** (MIT) — Master automated billing systems including recurring billing, invoice generation, dunning management, proration, and tax calculation.
+- **binary-analysis-patterns** (MIT) — Comprehensive patterns and techniques for analyzing compiled binaries, understanding assembly code, and reconstructing program logic.
+- **binary-diff** (MIT) — Cross-version binary symbol migration: diff updated binaries, recover function names without PDBs, and propagate annotations after software updates using BinDiff-style tooling.
+- **biome-toolchain** (CC-BY-4.0) — Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc for type-aware checks.
+- **bitbucket-automation** (Apache-2.0) — Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube MCP (Composio). Always search tools first for current schemas.
+- **blender-analog-found-footage-horror** (MIT) — Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing.
+- **blender-animation** (MIT) — Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP.
+- **blender-anime-style** (MIT) — Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language.
+- **blender-apocalypse-worlds** (MIT) — Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets.
+- **blender-archviz** (MIT) — Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composition, PBR materials, and still/animation delivery via MCP.
+- **blender-asset-optimization** (MIT) — Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance. Use before export on all production assets via MCP.
+- **blender-biome-worlds** (MIT) — Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground, and floating-island environments.
+- **blender-body-horror-style** (MIT) — Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling.
+- **blender-brutalist-mood** (MIT) — Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition.
+- **blender-camera-cinematography** (MIT) — Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP.
+- **blender-cartoon-style** (MIT) — Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation.
+- **blender-character-archetypes** (MIT) — Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knight, assassin, detective), and body types (mecha, android, chibi, etc.).
+- **blender-character-artist** (MIT) — AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP.
+- **blender-chibi-style** (MIT) — Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatomy, and cute silhouette rules.
+- **blender-cloth-sim** (MIT) — Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and props in Blender via MCP.
+- **blender-collision-proxy** (MIT) — Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple collider meshes in Blender via MCP.
+- **blender-comic-book-style** (MIT) — Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing.
+- **blender-compositing** (MIT) — Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outputs via MCP.
+- **blender-cosmic-eldritch-horror** (MIT) — Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms.
+- **blender-cozy-wholesome-mood** (MIT) — Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes.
+- **blender-creature-artist** (MIT) — AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blen…
+- **blender-dark-gritty-mood** (MIT) — Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender.
+- **blender-director** (MIT) — Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art.
+- **blender-dream-surreal-mood** (MIT) — Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes.
+- **blender-dream-weirdcore-style** (MIT) — Dreamcore, weirdcore, and traumacore-inspired art direction for Blender with nostalgic wrongness, liminal nostalgia, and surreal childhood spaces.
+- **blender-environment-artist** (MIT) — AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition. Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP.
+- **blender-export-pipeline** (MIT) — Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP.
+- **blender-fantasy-worlds** (MIT) — Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and urban fantasy asset language.
+- **blender-folk-horror-style** (MIT) — Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and community-wrongness storytelling.
+- **blender-frutiger-aero-style** (MIT) — Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism.
+- **blender-genre-action-combat** (MIT) — Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and prop language in Blender.
+- **blender-genre-card-party-idle** (MIT) — Art direction for card games, deck builders, party games, idle/incremental, educational, and rhythm game presentational spaces in Blender.
+- **blender-genre-metroidvania-roguelike** (MIT) — Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room modules, and run-readable props.
+- **blender-genre-narrative-vn** (MIT) — Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation spaces in Blender.
+- **blender-genre-open-world-sandbox** (MIT) — Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, and discovery props.
+- **blender-genre-puzzle-platformer** (MIT) — Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language.
+- **blender-genre-racing-sports** (MIT) — Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-speed readability.
+- **blender-genre-rpg** (MIT) — Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads and region identity.
+- **blender-genre-shooter** (MIT) — Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender with sightline and cover language.
+- **blender-genre-soulslike** (MIT) — Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire landmarks, and lethal readability.
+- **blender-genre-stealth** (MIT) — Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials.
+- **blender-genre-strategy-sim** (MIT) — Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender.
+- **blender-genre-survival** (MIT) — Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readability, and tension routes.
+- **blender-geometry-nodes** (MIT) — Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups. Use for procedural asset generation and instancing pipelines via MCP.
+- **blender-godot-export** (MIT) — Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes via MCP.
+- **blender-hair-groom** (MIT) — Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card workflows. Use for characters, creatures, and real-time hair cards via MCP.
+- **blender-hand-painted-style** (MIT) — Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint.
+- **blender-hard-surface** (MIT) — AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechanical props. Use for boolean/bevel workflows, panel lines, greebles, chamfers, and manufacturing-accurate surfaces in Ble…
+- **blender-hd-2d-style** (MIT) — HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting.
+- **blender-historical-worlds** (MIT) — Historical and period world art direction for Blender including Western, pirate, samurai/ninja, Viking, ancient Egypt/Greece/Rome, Victorian, modern, and military eras.
+- **blender-horror-style** (MIT) — Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung. Use for sparse industrial environments, analog aesthetics, and tension-driven li…
+- **blender-indie-horror-aesthetics** (MIT) — Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporate horror, cabin/forest/hospital horror, and related looks.
+- **blender-isometric-style** (MIT) — Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera setup, readable silhouettes, and tile asset rules.
+- **blender-lighting** (MIT) — Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination. Use for look development and scene atmosphere via MCP.
+- **blender-liminal-space-style** (MIT) — Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition.
+- **blender-lod-pipeline** (MIT) — Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP.
+- **blender-lookdev** (MIT) — Look development loop for Blender assets combining materials, lighting, camera, and screenshot comparison until shading reads correctly via MCP.
+- **blender-lowpoly-style** (MIT) — Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom. Use for readable silhouettes, minimal polygons, simple materials, and strong atmosphere.
+- **blender-manga-style** (MIT) — Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging.
+- **blender-mascot-puppet-horror** (MIT) — Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance.
+- **blender-materials** (MIT) — Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via MCP.
+- **blender-medical-animation** (CC-BY-4.0) — Create educational 3D anatomy animations in Blender with Python, including exploded views, tracked labels, anatomical mesh checks and verified FFmpeg exports.
+- **blender-meshy-3d** (MIT) — Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image-to-3D, and Meshy retexture.
+- **blender-minimalist-style** (MIT) — Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space.
+- **blender-modeler** (MIT) — Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scene structure in Blen…
+- **blender-neon-retrofuturism** (MIT) — Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes.
+- **blender-noir-style** (MIT) — Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading.
+- **blender-painterly-style** (MIT) — Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and illustrative lighting.
+- **blender-physics-sim** (MIT) — Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris, and baked caches via MCP.
+- **blender-pixel-art-style** (MIT) — Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads.
+- **blender-procedural-modeling** (MIT) — Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-fi panels using Geometry Nodes and modifier-based workflows in Blender via MCP.
+- **blender-prop-artist** (MIT) — Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props. Use when hard-surface is too sci-fi/mechanical and the asset is a grounded prop.
+- **blender-psx-horror-style** (MIT) — PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horror staging for Blender assets.
+- **blender-qa-review** (MIT) — Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP.
+- **blender-realistic-style** (MIT) — Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization. Use for cinematic and AAA game realism.
+- **blender-rendering** (MIT) — Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization. Use for final output and look validation via MCP.
+- **blender-retopology** (MIT) — Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygon flow. Use after sculpting or high-poly modeling before rigging and UV work in Blender via MCP.
+- **blender-retro-16bit-style** (MIT) — Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sprite-like clarity.
+- **blender-retro-8bit-style** (MIT) — Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constraints.
+- **blender-rigging** (MIT) — Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers. Use before animation on deforming assets via MCP.
+- **blender-scene-assembly** (MIT) — Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization, and set assembly via MCP.
+- **blender-sci-fi-punk-worlds** (MIT) — Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atompunk, solarpunk, biopunk, and clockpunk.
+- **blender-sculpting** (MIT) — Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is needed before retopology in Blender via MCP.
+- **blender-set-dressing** (MIT) — Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clusters, and readability rules via MCP.
+- **blender-stop-motion-craft-style** (MIT) — Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues.
+- **blender-stylized-style** (MIT) — Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation projects.
+- **blender-supreme** (MIT) — Coordinate Blender modeling, rigging, rendering and export with bpy or Blender MCP. Route tasks to local specialists and check evaluated mesh dimensions before delivery.
+- **blender-texture-workflow** (MIT) — Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-ready texture pipelines in Blender via MCP.
+- **blender-unity-export** (MIT) — Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision import via MCP.
+- **blender-unreal-export** (MIT) — Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP.
+- **blender-uv-workflow** (MIT) — Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshes for texturing and engine export in Blender via MCP.
+- **blender-vector-style** (MIT) — Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clarity.
+- **blender-vegetation-artist** (MIT) — Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP.
+- **blender-vehicle-artist** (MIT) — Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP.
+- **blender-vfx-fx** (MIT) — Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP.
+- **blender-visual-console-eras** (MIT) — Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation.
+- **blender-voxel-style** (MIT) — Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets.
+- **blenderapi-cycles-render** (CC-BY-4.0) — Render a Blender .blend scene with Cycles on a remote GPU through the BlenderAPI MCP server, with a quote and hard spend cap approved before any charge.
+- **blitz-copy** (MIT) — Draft landing-page headlines, email openings, social hooks or titles using a hook, concrete surprise and relevant payoff.
+- **blitz-seo** (MIT) — Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant internal links, first-hand evidence and change tracking.
+- **block-ai-scrapers** (MIT) — Protect authorized web routes against abusive automation with scoped rate limits, verified crawler handling and rollback checks.
+- **block-storage** (MIT) — Manage block storage volumes and LVM. Configure cloud block storage and
+- **blockchain-developer** (MIT) — Build production-ready Web3 applications, smart contracts, and decentralized systems. Implements DeFi protocols, NFT platforms, DAOs, and enterprise blockchain integrations.
+- **blockrun** (MIT) — BlockRun works with Claude Code and Google Antigravity.
+- **blockvectra-docs** (MIT) — Answer BlockVectra RPC, indexed-data, and Robinhood Chain integration questions from cited documentation. Use for source guidance, not blockchain execution.
+- **blog-refresher** (MIT) — Refresh and improve existing blog posts to outrank competitors using a 6-phase content audit and SERP gap analysis. Use when the user wants to update, refresh, or improve an existing blog post, recover lost rankings, or…
+- **blog-title-generator** (CC-BY-4.0) — Blog Title Generator. Use when working with topic or page summary.
+- **blog-writing-guide** (Apache-2.0) — This skill enforces Sentry's blog writing standards across every post — whether you're helping an engineer write their first blog post or a marketer draft a product announcement.
+- **blue-green-deploy** (MIT) — Configure zero-downtime deployment strategies including blue-green, canary,
+- **bluebook-writing** (MIT) — Write design-reading books and articles in plain language with a two-layer skeleton: a zero-terminology everyday story first, then the professional layer with formal names, mechanisms, boundaries, and costs. Use when ex…
+- **blueprint** (MIT) — Turn a one-line objective into a step-by-step construction plan any coding agent can execute cold. Each step has a self-contained context brief — a fresh agent in a new session can pick up any step without reading prior…
+- **board-governance** (CC-BY-4.0) — Board and governance register: meeting date, agenda, decision, resolution number, vote result, action owner and due date. Use for board packs and action tracking.
+- **boost-asio-pro** (MIT) — Use when writing asynchronous C++ networking code with Boost.Asio or standalone Asio — TCP/UDP servers and clients, SSL/TLS, timers, strands, composed async ops. Covers io_context, co_spawn, awaitable, async_read/async_…
+- **boring-marketing-ads-incrementality-check** (MIT) — Design a matched ad pause test using call or sales logs.
+- **boring-marketing-ai-search** (MIT) — Audit and improve a brand's citations in AI search results.
+- **boring-marketing-audience-research** (MIT) — Mine public conversations for audience segments and verbatim customer language.
+- **boring-marketing-brand-voice** (MIT) — Extract a brand voice profile with evidence and observable writing checks.
+- **boring-marketing-competitive-intel** (MIT) — Compare competitor positioning, offers, ads and public customer feedback.
+- **boring-marketing-content-atomizer** (MIT) — Adapt an existing asset into native social drafts for the brand's priority channels.
+- **boring-marketing-creative** (MIT) — Plan and produce campaign visuals, product media and short advertising videos.
+- **boring-marketing-direct-response-copy** (MIT) — Draft conversion copy from customer language, evidence and offer constraints.
+- **boring-marketing-email-sequences** (MIT) — Draft lifecycle and sales email sequences with send timing and delivery checks.
+- **boring-marketing-find-local-clients** (MIT) — Build a ranked list of local businesses from public search and directory evidence.
+- **boring-marketing-first-screen-check** (MIT) — Audit what a mobile visitor sees on an ad destination or business homepage.
+- **boring-marketing-google-ads-tracking** (MIT) — Audit Google Ads lead signals and plan or verify tracking corrections.
+- **boring-marketing-google-business-profile** (MIT) — Audit a Google Business Profile against nearby competitors and draft profile posts.
+- **boring-marketing-keyword-research** (MIT) — Organize search queries into topic families, intent and prioritized content briefs.
+- **boring-marketing-landing-page** (MIT) — Build or audit a mobile-first offer page with message match and conversion checks.
+- **boring-marketing-lead-magnet** (MIT) — Research and prototype a useful opt-in resource, quiz or calculator.
+- **boring-marketing-local-seo-plan** (MIT) — Prioritize local SEO fixes, service coverage and location page decisions.
+- **boring-marketing-long-form-article** (MIT) — Research and draft a long-form guide with sourced facts and platform-specific edits.
+- **boring-marketing-meta-ads** (MIT) — Run account preflight, create paused Meta campaigns, and verify pixel and Conversions API events. Use for Facebook Ads API launches, permission errors, and tracking audits.
+- **boring-marketing-newsletter** (MIT) — Plan and draft newsletter editions with a clear editorial angle and sourced material.
+- **boring-marketing-paid-ads** (MIT) — Turn an ad matrix into campaign drafts, creative briefs and a measurement plan.
+- **boring-marketing-performance-review** (MIT) — Analyze campaign data to identify a measurable bottleneck and rank next tests.
+- **boring-marketing-pitch-the-fix** (MIT) — Draft a targeted prospect email around one observable business problem and a proposed fix.
+- **boring-marketing-positioning-angles** (MIT) — Build positioning options and an ad matrix from customer and competitive research.
+- **boring-marketing-programmatic-seo** (MIT) — Validate a dataset and build templated SEO pages with genuinely distinct information.
+- **boring-marketing-reviews** (MIT) — Assess review coverage, draft owner replies and plan compliant review requests.
+- **boring-marketing-seo-content** (MIT) — Draft or refresh search content using intent, firsthand evidence and citation gaps.
+- **boring-marketing-service-area-pages** (MIT) — Create distinct local service pages backed by credible evidence for each location.
+- **boring-marketing-site-audit** (MIT) — Crawl a site and prioritize technical SEO fixes. Use to check robots.txt, sitemaps, noindex, duplicate pages, broken links, metadata, page speed, and AI crawler access.
+- **boring-marketing-social-content** (MIT) — Draft original X and LinkedIn posts grounded in a brand's past posts and real numbers.
+- **boring-marketing-speed-to-lead** (MIT) — Analyze missed calls and response time, then design a follow-up workflow.
+- **boring-marketing-start-here** (MIT) — Build project marketing context from business evidence and route work to a matching skill.
+- **bounce-rate-estimator** (CC-BY-4.0) — Bounce Rate Estimator. Use when working with sessions and bounced sessions, or sessions and engaged sessions with metric definition.
+- **bowmark** (MIT) — Use Bowmark when a task depends on what a live website shows right now: current prices, availability or stock, fares and quotes, a site search, or data behind a form or a login. The agent writes a short JavaScript scrip…
+- **box-automation** (Apache-2.0) — Automate Box operations including file upload/download, content search, folder management, collaboration, metadata queries, and sign requests through Composio's Box toolkit.
+- **brain-to-docs** (MIT) — Interview the user to turn project vision and decisions into README and ADR documentation.
+- **brainstorming** (MIT) — Use before creative or constructive work (features, architecture, behavior). Transforms vague ideas into validated designs through disciplined reasoning and collaboration.
+- **brand-growth-system-builder** (CC-BY-4.0) — Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO, content, or cloud-planning workflows.
+- **brand-guidelines** (Apache-2.0) — Write copy following Sentry brand guidelines. Use when writing UI text, error messages, empty states, onboarding flows, 404 pages, documentation, marketing copy, or any user-facing content. Covers both Plain Speech (def…
+- **brand-guidelines-anthropic** (Apache-2.0) — To access Anthropic's official brand identity and style resources, use this skill.
+- **brand-guidelines-community** (Apache-2.0) — Compatibility alias of brand-guidelines-anthropic. Apply the local snapshot of Anthropic colors and typography only when that brand is requested.
+- **brand-kit-print-collateral** (CC-BY-4.0) — Print collateral spec: item, finished/trim size and artwork size including bleed, bleed, colour mode, stock and GSM, finish, safe margin, print method, quantity and unit cost. Use for cards and letterhead.
+- **brand-motion-guidelines** (MIT) — Use for brand motion guidelines requests such as “write motion guidelines”, “create a brand motion system”.
+- **brand-perception-psychologist** (CC-BY-4.0) — Audit visual, verbal, and behavioral brand signals and propose alignment changes when market perception differs from the intended position.
+- **brand-templates** (MIT) — Make an email, page or social image from a team's brand template with Hyper Elements, or write a template from a brand brief. A local check enforces the template's fields and rules.
+- **brand-vibes** (MIT) — Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn.
+- **brave-man** (CC-BY-4.0) — Runs a structured clarifying interview for new project requests before building. Instead of writing code, it outputs a fully specified prompt.md for a fresh agent session to execute, preventing expensive mistakes.
+- **break** (MIT) — Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it.
+- **break-ai-fix-loops** (MIT) — Stop ineffective AI coding repair loops with stable failure fingerprints, a three-attempt budget, real-path proof, negative controls, and tested rollback.
+- **break-ui** (MIT) — Stress-test a component with realistic worst-case data through a development-only fixture toggle and report verified failures.
+- **brendangregg-use-tsa** (MIT) — Methodical performance troubleshooting and root-cause analysis with Brendan Gregg's USE and TSA methods, plus evidence-backed RCA and postmortem reports.
+- **brevo-automation** (Apache-2.0) — Automate Brevo (formerly Sendinblue) email marketing operations through Composio's Brevo toolkit via Rube MCP.
+- **bridge-asset-identity** (CC-BY-4.0) — Check an EVM token contract on each side of a proposed bridge. Use when two assets share a ticker or a destination address may have been copied from the source.
+- **broken-authentication** (MIT) — Identify and exploit authentication and session management vulnerabilities in web applications. Broken authentication consistently ranks in the OWASP Top 10 and can lead to account takeover, identity theft, and unauthor…
+- **broken-link-finder** (CC-BY-4.0) — Broken Link Finder. Use when working with page URL, HTML or a list of links.
+- **brooks-audit** (MIT) — Architecture audit that maps module dependencies, checks layering integrity, and flags structural decay across a codebase, drawing on twelve classic engineering books.
+- **brooks-debt** (MIT) — Tech debt assessment that identifies, classifies, and prioritizes maintainability problems — helping teams build a refactoring roadmap — drawing on twelve classic engineering books.
+- **brooks-harness** (MIT) — Maintenance orchestrator for the brooks-lint plugin itself.
+- **brooks-lint** (MIT) — AI code reviewer grounded in classic software engineering books for catching design smells, coupling issues, and architectural risks.
+- **brooks-review** (MIT) — PR code review that surfaces decay risks, design smells, and maintainability issues with concrete Symptom → Source → Consequence → Remedy findings, drawing on twelve classic engineering books.
+- **brooks-sweep** (MIT) — Full-sweep mode: runs a unified analysis across all quality dimensions — code decay, architecture, tech debt, and test quality — then applies fixes directly to the codebase. Safe changes are auto-applied; risky changes…
+- **brooks-test** (MIT) — Review test-suite quality using established testing literature; identify brittleness, mock abuse, unclear fixtures, weak assertions, slow feedback, and maintenance risks.
+- **browser-act** (MIT) — Use BrowserAct for authenticated browser automation, JS-rendered extraction, screenshots, parallel sessions, verification handling, and human handoff.
+- **browser-automation** (Apache-2.0) — Build reliable browser checks using observed UI state, semantic locators, bounded waits, isolated test data and explicit outcome verification.
+- **browser-bridge** (Apache-2.0) — Inspect, control, and automate tasks in your real Microsoft Edge or Google Chrome browser via Chrome DevTools Protocol (CDP) with bilingual UI, native tab grouping, and self-healing daemon.
+- **browser-dst-fold-check** (CC-BY-4.0) — Check whether a browser agenda distinguishes two bookings in the repeated hour when daylight saving time ends. Use when the same local time appears twice or a slot seems missing.
+- **browser-extension-builder** (Apache-2.0) — Expert in building browser extensions that solve real problems -
+- **browser-extension-launch** (MIT) — Builds, tests, packages, and prepares Chrome extensions for store launch from a plain-language idea; use for new extensions, fixes, releases, and submission recovery.
+- **browser-extension-reverse** (MIT) — Authorized reverse engineering of Chrome/Firefox extensions: manifest analysis, background workers, content scripts, and extension-based credential or data-exposure research.
+- **browser-harness** (MIT) — Drive an existing browser through CDP for authenticated, visual, or interactive web automation.
+- **browser-testing-with-devtools** (MIT) — Test browser apps with Chrome DevTools MCP by inspecting live DOM, console logs, network traffic, screenshots, accessibility, and performance traces.
+- **btai** (Apache-2.0) — Install and run tested one-shot CLI tools for document and data chores through the btai command. Use when the agent must create or convert files and you want a tool that was tested before it shipped.
+- **buddy-program-manager** (CC-BY-4.0) — Buddy programme register: new hire, assigned buddy, department, start and end dates, check-ins planned and done, and feedback score. Use for onboarding buddy schemes.
+- **budget-cash-flow** (CC-BY-4.0) — Budget against actual by department, category and period, with budget and actual amounts, variance, percentage used and linked expenses. Use for budget tracking or cash-flow reviews.
+- **bug-bounty** (MIT) — Complete bug bounty workflow
+- **bug-hunt-swarm** (MIT) — Parallel read-only multi-agent root-cause investigation for bugs, regressions, crashes, flaky behavior, or unexplained failures.
+- **bug-hunter** (MIT) — Systematically finds and fixes bugs using proven debugging techniques. Traces from symptoms to root cause, implements fixes, and prevents regression.
+- **bugcrowd-reporting** (MIT) — Bugcrowd-specific reporting tactics complementing report-writing
+- **bugs-are-annoying** (CC-BY-4.0) — Adversarial code auditor that hunts down bugs, logic errors, and security flaws. Use for deep correctness passes, not style reviews.
+- **build** (MIT) — Use when developing a major feature: research the project, create a phased implementation plan, track progress and verify phase outcomes before declaring completion.
+- **build-design** (MIT) — Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components.
+- **build-ui** (MIT) — Step-by-step workflow for UI work: read the project, follow the plan for the job (new screen, dashboard, polish, simplify, review), then render, fix and check again.
+- **building-native-ui** (MIT) — Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, and native tabs.
+- **bulletmind** (CC-BY-4.0) — Convert input into clean, structured, hierarchical bullet points for summarization, note-taking, and structured thinking.
+- **bullmq-specialist** (Apache-2.0) — BullMQ expert for Redis-backed job queues, background processing,
+- **bumblebee** (MIT) — Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised packages, extensions, and MCP host configs.
+- **bump-tools-mcp** (MIT) — Run 36 deterministic audio mastering, LUFS metering, Track Report, stem prep, royalty CSV audit, DJ/guitar rig & MIDI tools via Bump.fm's remote MCP server.
+- **bun-development** (MIT) — Fast, modern JavaScript/TypeScript development with the Bun runtime, inspired by [oven-sh/bun](https://github.com/oven-sh/bun).
+- **burp-suite-testing** (MIT) — Execute comprehensive web application security testing using Burp Suite's integrated toolset, including HTTP traffic interception and modification, request analysis and replay, automated vulnerability scanning, and manu…
+- **busabase** (MIT) — Use when managing Busabase workspace records, knowledge, apps, or skills through permission-aware ChangeRequests with auditable history.
+- **business-analyst** (MIT) — Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI frameworks, predictive models, and strategic recommendations.
+- **business-continuity** (MIT) — Develop business continuity plans and impact analysis. Implement BCP
+- **business-email-template** (CC-BY-4.0) — Business email template register: trigger, sender and recipient type, subject pattern, body structure, personalisation tokens and send checks. Use for repeatable outbound email.
+- **business-website-setup** (CC-BY-4.0) — Website page register: URL, title, meta description, search intent, NAP block, schema type, canonical, indexability and Core Web Vitals target. Use for site builds and SEO reviews.
+- **busybox-on-windows** (MIT) — How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows.
+- **buywhere-product-catalog** (MIT) — Use BuyWhere's MCP and API surfaces to add product search, price comparison, and deal discovery to AI shopping agents.
+- **byagent** (MIT) — Publish agent-written Markdown or HTML as a shareable link with the byagent CLI, then read readers' line comments back, edit, republish to the same link and resolve them.
+- **c-pro** (MIT) — Review and implement C systems code with explicit memory ownership, pointer bounds, error handling, and measured performance.
+- **c4-architecture-c4-architecture** (MIT) — Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach.
+- **c4-code** (MIT) — Expert C4 Code-level documentation specialist. Analyzes code directories to create comprehensive C4 code-level documentation including function signatures, arguments, dependencies, and code structure.
+- **c4-component** (MIT) — Expert C4 Component-level documentation specialist. Synthesizes C4 Code-level documentation into Component-level architecture, defining component boundaries, interfaces, and relationships.
+- **c4-container** (MIT) — Expert C4 Container-level documentation specialist.
+- **c4-context** (MIT) — Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, user journeys, system features, and external dependencies.
+- **cal-com-automation** (Apache-2.0) — Automate Cal.com tasks via Rube MCP (Composio): manage bookings, check availability, configure webhooks, and handle teams. Always search tools first for current schemas.
+- **calendly-automation** (Apache-2.0) — Automate Calendly scheduling, event management, invitee tracking, availability checks, and organization administration via Rube MCP (Composio). Always search tools first for current schemas.
+- **calibrate-first** (MIT) — Measure a dataset's detection floor before reading any trading-signal result, pre-register every test, and report too-small-to-see as UNDECIDABLE, not 'no effect'.
+- **camera-systems** (Apache-2.0) — Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen.
+- **candidate-talent-pool** (CC-BY-4.0) — Candidate and prospect pool: contact details, experience, skills, consent status and date, referral source and last contact. Use for talent pipelines and re-engagement.
+- **canonical-tag-checker** (CC-BY-4.0) — Canonical Tag Checker. Use when working with HTML and page URL, or accessible page URL.
+- **canonical-url-builder** (CC-BY-4.0) — Canonical URL Builder. Use when working with preferred page URL and duplicate URL variants.
+- **canva-automation** (Apache-2.0) — Automate Canva tasks via Rube MCP (Composio): designs, exports, folders, brand templates, autofill. Always search tools first for current schemas.
+- **canvas-design** (Apache-2.0) — These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.
+- **capacity-workload-planner** (CC-BY-4.0) — Weekly capacity and workload register: available and allocated hours, utilisation percentage, over-allocation check and leave days. Use for resource planning.
+- **caption-animation** (MIT) — Use for caption animation requests such as “add animated captions”, “make TikTok captions”.
+- **capturekit-mcp** (CC-BY-4.0) — Take page screenshots or PDFs, extract page content, metadata and links, or get a page summary through CaptureKit's MCP server. Use when the user chooses CaptureKit.
+- **carbium-solana-api** (MIT) — Use Carbium's Solana mainnet API: JSON-RPC, DAS, WebSocket, Yellowstone gRPC, webhooks and swap quotes that return unsigned transactions. Use when an app reads Solana data or needs a quote.
+- **carbonmark-carbon-retirement** (CC-BY-4.0) — Price and retire verified carbon credits on Base through Carbonmark's x402 API. Use when a user asks to offset emissions or buy and retire carbon credits.
+- **card-game** (Apache-2.0) — Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffles.
+- **career-ops** (MIT) — Open-source AI job search agent for AI coding CLIs: evaluate offers,
+- **carrier-relationship-management** (Apache-2.0) — Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships.
+- **case-review** (MIT) — Quality-gate review of a reverse-engineering or assessment case package: scope readiness, Evidence-to-Finding-to-Path traceability, work-item coverage, timeline consistency, and artifact hashes.
+- **cc-skill-backend-patterns** (MIT) — Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.
+- **cc-skill-clickhouse-io** (MIT) — ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.
+- **cc-skill-coding-standards** (MIT) — Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development.
+- **cc-skill-continuous-learning** (CC-BY-4.0) — Turn a completed debugging session or repeated user correction into a small, evidence-backed procedure. Use for explicit requests to capture reusable lessons; does not automatically extract or save memories.
+- **cc-skill-frontend-patterns** (MIT) — Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.
+- **cc-skill-project-guidelines-example** (MIT) — Project Guidelines Skill (Example)
+- **cc-skill-security-review** (MIT) — This skill guides review of security practices and potential vulnerabilities; no checklist ensures all code is secure. Use when implementing authentication or authorization, handling user input or file uploads, or creat…
+- **cc-skill-strategic-compact** (CC-BY-4.0) — Prepare a verified checkpoint before condensing an agent conversation at a phase boundary. Use during long tasks when context is repetitive; preserves constraints, evidence, decisions and the next action.
+- **ccc** (Apache-2.0) — Semantic code search over the current repo with the ccc CLI: AST chunks, local or cloud embeddings, incremental index. Use for 'search the codebase', 'find code related to', 'update the index'.
+- **cdk-patterns** (MIT) — Common AWS CDK patterns and constructs for building cloud infrastructure with TypeScript, Python, or Java. Use when designing reusable CDK stacks and L3 constructs.
+- **cdn-setup** (MIT) — Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and
+- **change-management** (MIT) — Review production change requests, classify risk and plan CAB approval, emergency changes and freeze exceptions. Use for change records and deployment traceability.
+- **changelog-automation** (MIT) — Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release notes, or standardizing commit conventions.
+- **changelog-entry** (CC-BY-4.0) — Generate a properly formatted CHANGELOG.md entry in Keep a Changelog format from a commit range or PR. Groups changes into Added/Changed/Deprecated/Removed/Fixed/Security categories and outputs a ready-to-paste block.
+- **changelog-updates** (MIT) — Create release notes and product updates that developers actually read and care about. This skill covers changelog formatting, versioning communication, breaking change announcements, deprecation notices, and building a…
+- **chart-animation** (MIT) — Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”.
+- **chartquery-mcp** (CC-BY-4.0) — Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (ZPL, TSC, EPL) as images through ChartQuery's MCP server. Use when the user chooses ChartQuery.
+- **chat-widget** (MIT) — Build a real-time support chat system with a floating widget for users and an admin dashboard for support staff. Use when the user wants live chat, customer support chat, real-time messaging, or in-app support.
+- **chatcut-video-editor** (Apache-2.0) — Connect to ChatCut's official MCP server and agent plugin (pinned by commit) to edit real footage by transcript, add styled captions and motion graphics, and export an editable multitrack timeline.
+- **chatexport-need-miner** (MIT) — Mines offline Telegram Desktop chat exports (result.json) for unmet market needs and product opportunities using chunked streaming and verbatim quote grounding. Trigger phrases: mine chat export, telegram result.json, f…
+- **chatgpt-plugin** (MIT) — Before building, submitting or changing a ChatGPT plugin or Apps SDK app: get it through OpenAI''s directory review (auth, package, OAuth, data rules, portal).
+- **check-identity-pack** (Apache-2.0) — Run an AFP 100-point or AUSTRAC safe-harbour identity check over a set of documents, and report exactly what's missing. Use when the user asks to check identity documents, verify someone's ID for onboarding, or assess w…
+- **chord-market-calendar** (MIT) — List market-moving events ahead from the Chord API: US earnings with EPS forecasts, Fed decisions, high-impact data releases and US market closures, by New York day.
+- **chord-onchain-trading** (MIT) — Read DEX market data and prepare best-route swap quotes and unsigned swap transactions on eight EVM chains with the Chord API. Never signs or moves funds.
+- **chord-token-holders** (MIT) — Show who holds a token and how concentrated it is: holder count, top-10 share, and full ranked balances on Robinhood Chain and Arc, from the Chord API. Read only.
+- **chord-token-safety-check** (MIT) — Check whether a token is safe to buy: sell simulation, taxes, owner powers and holder share, from the Chord API on eight EVM chains and Solana. Read only.
+- **churn-prevention** (MIT) — Reduce voluntary and involuntary churn with cancel flows, save offers, dunning, win-back tactics, and retention strategy. Use when users are cancelling, failed payments are rising, or subscription retention needs improv…
+- **ci-cd-and-automation** (MIT) — Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.
+- **cicd-automation-workflow-automate** (MIT) — You are a workflow automation expert specializing in creating efficient CI/CD pipelines, GitHub Actions workflows, and automated development processes. Design and implement automation that reduces manual work, improves…
+- **cinematic-ui-ux** (MIT) — Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing, kinetic typography, and WCAG 2.2 motion accessibility.
+- **cinetic** (MIT) — Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the project, plan beats, source licensed sound and verify frames and joins.
+- **circleci** (MIT) — Configure CircleCI workflows and orbs for continuous integration and
+- **circleci-automation** (Apache-2.0) — Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve artifacts and test metadata. Always search tools first for current schemas.
+- **cirq** (Apache-2.0 license) — Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum computers and simulators.
+- **cis-benchmarks** (MIT) — Audit and remediate CIS benchmark violations.
+- **citation-management** (MIT License) — Manage citations systematically throughout the research and writing process.
+- **citrel-url-to-markdown** (MIT) — Read a public PDF, JavaScript page, Word or Excel file from its URL as markdown, and find a phrase in a long PDF without loading all of it.
+- **city2graph** (BSD-3-Clause) — Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morphology, GTFS/OSM transit, OD flows, proximity, and PyG.
+- **ckw-design** (MIT) — Frontend design entry point: direction, design system, visual philosophy. Use whenever building or touching the look of any web UI (components, pages, dashboards, React/Vue/HTML-CSS) or when the user says \"make this lo…
+- **claimable-postgres** (Apache-2.0) — Provision instant temporary Postgres databases via Claimable Postgres by Neon (neon.new) with no login, signup, or credit card. Supports REST API, CLI, and SDK.
+- **clarity-gate** (CC-BY-4.0) — >
+- **clarvia-aeo-check** (CC-BY-4.0) — Score any MCP server, API, or CLI for agent-readiness using Clarvia AEO (Agent Experience Optimization). Use current provider evidence as advisory input when evaluating a tool.
+- **claude-agents** (MIT) — Ask Claude'', ''have Claude build or review this'': drive Claude Code headless (claude -p) from another agent as a peer, builder or fresh reviewer.
+- **claude-ally-health** (CC-BY-4.0) — A health assistant skill for medical information analysis, symptom tracking, and wellness guidance.
+- **claude-code-breaking-changes** (MIT) — Review a community index of Claude Code breaking changes, removals, and changed defaults between your installed version and latest release before upgrading.
+- **claude-code-expert** (MIT) — Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuracoes avancadas, workflows, CLAUDE.md, memoria, sub-agentes, permissoes e integracao com ecossistemas.
+- **claude-code-guide** (MIT) — To provide a comprehensive reference for configuring and using Claude Code (the agentic coding tool) to its full potential. This skill synthesizes best practices, configuration templates, and advanced usage patterns.
+- **claude-defender** (MIT) — Review local Claude Code profile separation and prevent accidental credential sharing between authorized workspaces using redacted configuration labels.
+- **claude-delegate** (MIT) — Delegate coding tasks to a separate Claude Code CLI process or Claude
+- **claude-monitor** (MIT) — Monitor de performance do Claude Code e sistema local. Diagnostica lentidao, mede CPU/RAM/disco, verifica API latency e gera relatorios de saude do sistema.
+- **claude-motion-mcp** (MIT) — Plan 60fps code-rendered motion graphics storyboards and HTML/CSS/JS snippets via the zero-auth NENE Video Remote MCP server before exporting 4K/1080p MP4 or VP9 Alpha WebM.
+- **claude-ready** (MIT) — Audit a repo and scaffold lean CLAUDE.md, scoped rules, and Claude Code settings after approval. Use when setting up Claude Code in a new or neglected repo.
+- **claude-scientific-skills** (CC-BY-4.0) — Scientific research and analysis skills
+- **claude-settings-audit** (Apache-2.0) — Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing settings, or determining which read-only bash commands to allow. Detects tech stac…
+- **claude-speed-reader** (CC-BY-4.0) — -Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting
+- **claude-win11-speckit-update-skill** (CC-BY-4.0) — Review updates to GitHub SpecKit on Windows 11 with PowerShell, preserving local templates and customizations
+- **clean-code** (MIT) — This skill embodies the principles of \"Clean Code\" by Robert C. Martin (Uncle Bob). Use it to transform \"code that works\" into \"code that is clean.\
+- **clean-code-guard** (MIT) — Review generated or changed production code with Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specific failure-mode checks.
+- **clearprose-editorial** (MIT) — Review English prose with ClearProse MCP, compare paragraph edits and verify names, numbers, dates and quotes against the original.
+- **clearstream-sec-edgar-xbrl** (MIT) — Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG chunks via ClearStream MCP or Apify REST API.
+- **clerk-auth** (Apache-2.0) — Expert patterns for Clerk auth implementation, middleware,
+- **clerk-production** (MIT) — Setting up or changing Clerk sign-in, organizations, roles or billing on Next.js, or sign-in that does nothing or lands wrong: Clerk in production.
+- **cli-for-agents** (MIT) — Select and invoke structured (--json), non-interactive, output-bounded CLI tools across eight software engineering workflows instead of scraping TTY text.
+- **clickup-automation** (Apache-2.0) — Automate ClickUp project management including tasks, spaces, folders, lists, comments, and team operations via Rube MCP (Composio). Always search tools first for current schemas.
+- **client-revisions** (MIT) — Use for client revisions requests such as “stop scope creep”, “limit revision rounds”.
+- **client-secret-exposure-audit** (CC-BY-4.0) — Audit a deployed web app for secrets exposed to the browser: hardcoded API keys/tokens in JS, secrets in HTML meta/attributes/comments, publicly reachable source/config/deploy files, and header/CORS misconfig.
+- **clients-accounts** (CC-BY-4.0) — Client and account register: contacts, billing address, tax ID and basis, payment terms, invoice totals, amounts paid and outstanding balance. Use for account tracking.
+- **cline-delegate** (MIT) — Delegate coding tasks to the Cline CLI (`cline`) only when the user explicitly
+- **cline-pilot** (MIT) — >-
+- **cloro-mcp** (CC-BY-4.0) — Get Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode, Gemini and Meta AI answers with their cited sources, through cloro's hosted MCP server. Use when the user chooses cloro.
+- **close-automation** (Apache-2.0) — Automate Close CRM tasks via Rube MCP (Composio): create leads, manage calls/SMS, handle tasks, and track notes. Always search tools first for current schemas.
+- **closed-loop-delivery** (MIT) — Use when a coding task must be completed against explicit acceptance criteria with minimal user re-intervention across implementation, review feedback, deployment, and runtime verification.
+- **cloud-architect** (MIT) — Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu/CDK), FinOps cost optimization, and modern architectural patterns.
+- **cloud-devops** (MIT) — Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, monitoring, and cloud-native development.
+- **cloud-iam-deep** (MIT) — Cloud IAM red-team attack chain across AWS, Azure, GCP
+- **cloud-k8s** (MIT) — Authorized cloud, container, and Kubernetes security assessment: metadata SSRF, IAM misconfiguration, container escape paths, and cluster RBAC review.
+- **cloudflare-pages** (MIT) — Deploy static sites and full-stack apps on Cloudflare Pages with previews,
+- **cloudflare-r2** (MIT) — Manage Cloudflare R2 buckets, lifecycle, and signed URLs. Use for low-egress
+- **cloudflare-security-audit** (MIT) — Audit authorized codebases for exploitable vulnerabilities using scoped reconnaissance, adversarial review, validation, and structured reporting.
+- **cloudflare-workers** (MIT) — Build and deploy edge functions with Cloudflare Workers and Wrangler.
+- **cloudflare-zero-trust** (MIT) — Protect internal apps with Cloudflare Access, device posture, and Zero
+- **cloudformation** (MIT) — Deploy AWS resources with CloudFormation templates. Create stacks, use
+- **cloudformation-best-practices** (MIT) — CloudFormation template optimization, nested stacks, drift detection, and production-ready patterns. Use when writing or reviewing CF templates.
+- **cloudish** (MIT) — Deploy a Dockerfile, source folder, or existing image to Cloudish as a running container at a live URL, built server-side with no local Docker, with confirmation before spending credits.
+- **cmake-install-relocatability-testing** (CC-BY-4.0) — Verify that a fresh CMake consumer resolves an installed target under a moved prefix, builds independently and produces the expected output.
+- **cmux** (MIT) — Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows.
+- **cn-shorts-studio** (MIT) — Render 9:16 Chinese editorial tech shorts with jieba-wasm 2-line captions, Viterbi DP sync, pinyin-pro polyphone guards, -14 LUFS ducked mixing, and Douyin safe-zone QA.
+- **co-marketing** (MIT) — When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities.
+- **cockney** (MIT) — Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything risky.
+- **cocomem** (Apache-2.0) — Search and read past coding-agent sessions (Claude Code, Codex, Gemini CLI, opencode, Cursor) on this machine with the cocomem CLI: earlier instructions, fixes, decisions and unfinished work.
+- **coda-automation** (Apache-2.0) — Automate Coda tasks via Rube MCP (Composio): manage docs, pages, tables, rows, formulas, permissions, and publishing. Always search tools first for current schemas.
+- **code-audit** (MIT) — Authorized source-code security review and SAST workflows: Semgrep and CodeQL pattern hunting, dangerous API identification, and fix verification.
+- **code-documentation-code-explain** (MIT) — You are a code education expert specializing in explaining complex code through clear narratives, visual diagrams, and step-by-step breakdowns. Transform difficult concepts into understandable explanations for developer…
+- **code-documentation-doc-generate** (MIT) — Compatibility alias of documentation-generation-doc-generate. Generate scoped documentation from verified source while preserving existing callers of this ID.
+- **code-of-conduct** (CC-BY-4.0) — Build a human-reviewed conduct register after context-first intake. Use when an SME needs policy acknowledgements, complaint handling, and breach follow-up.
+- **code-polish** (CC-BY-4.0) — Rewrites unprofessional code comments into clear ones and performs non-semantic cleanup. Use to professionalize code without altering logic or behavior.
+- **code-refactoring-context-restore** (MIT) — Compatibility alias of context-management-context-restore. Resume interrupted project work from handoff notes and current checkout evidence.
+- **code-refactoring-refactor-clean** (MIT) — You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided code to improve its quality, maintainabil…
+- **code-refactoring-tech-debt** (MIT) — Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions.
+- **code-review** (MIT) — Review this'', ''find bugs'', ''is this fix safe'': review code for defects that matter, correctness first, each finding refuted before it''s reported.
+- **code-review-ai-ai-review** (MIT) — Review pull requests with source inspection, available static analysis and evidence-backed AI assistance; report actionable bugs, security risks and unverified coverage.
+- **code-review-and-quality** (MIT) — Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enter…
+- **code-review-checklist** (MIT) — Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability
+- **code-review-excellence** (MIT) — Review a defined code diff for correctness, security, performance and maintainability; report evidence-backed findings with severity and actionable feedback.
+- **code-review-gate** (MIT) — Run an evidence-based pull request review gate with a P0-P3 severity rubric, DB migration and flaky-test checks, and an APPROVE or REQUEST_CHANGES verdict.
+- **code-review-sensei** (MIT) — Expert code reviewer that catches bugs, security issues, performance
+- **code-reviewer** (MIT) — Elite code review expert specializing in modern AI-powered code
+- **code-showcase-core-components** (MIT) — Apply the ChrisWiles code-showcase component and token conventions when the target project actually uses that API; examples require local adaptation.
+- **code-showcase-react-ui-patterns** (MIT) — Use when a React list flashes a loading spinner on refresh, error handling hides a retry, or a form accepts duplicate submissions. Includes a standalone React web example.
+- **code-showcase-systematic-debugging** (MIT) — Four-phase debugging methodology with root cause analysis. Use when investigating bugs, fixing test failures, or troubleshooting unexpected behavior. Emphasizes NO FIXES WITHOUT ROOT CAUSE FIRST.
+- **code-showcase-testing-patterns** (MIT) — Use when writing Jest tests for React Native screens with theme providers, mocked GraphQL hooks or repeated setup. Build reusable factories and verify visible behavior after a press.
+- **code-simplification** (MIT) — Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulate…
+- **code-simplifier** (Apache-2.0) — Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Use when asked to "simplify code", "clean up code", "refactor for clarity", "improve readability", or review…
+- **code-to-video-cpp** (MIT) — Find a C++ 3D Styles recipe or working example. Direct, animate, render and review original C++ films, including performance, camera, lighting, sound and shot revisions.
+- **codebase-audit-pre-push** (MIT) — Deep audit before GitHub push: removes junk files, dead code, security holes, and optimization issues. Checks every file line-by-line for production readiness.
+- **codebase-aware-ui-prompts** (MIT) — Transform product requirements into precise, architecture-preserving UI implementation prompts for Cursor, Claude Code, v0, Lovable, and Stitch without duplicating packages or breaking design tokens.
+- **codebase-cleanup-deps-audit** (MIT) — Prepare a dependency cleanup report with direct and transitive risks, license findings, upgrade priorities and unresolved follow-up tasks.
+- **codebase-cleanup-refactor-clean** (MIT) — Prioritize technical debt across a codebase. Plan incremental refactors across modules, identify duplication and verify behavior after each change.
+- **codebase-cleanup-tech-debt** (MIT) — Compatibility alias of code-refactoring-tech-debt. Estimate technical debt from code and change history and prioritize improvements.
+- **codebase-design** (MIT) — Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when a…
+- **codebase-to-wordpress-converter** (CC-BY-4.0) — Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPress theme.
+- **codex-agents** (MIT) — Ask Codex'', ''check with Codex'', handing Codex a build or review, or stuck between two framings: the Codex CLI as peer, builder or fresh reviewer.
+- **codex-delegate** (MIT) — Delegate coding tasks to the OpenAI Codex CLI only when the user explicitly
+- **codex-profiles** (MIT) — Use codex-profiles to run Codex CLI or Codex Desktop with isolated CODEX_HOME profiles for separate accounts, projects, and local state.
+- **codex-review** (CC-BY-4.0) — Review a concrete code change for reproducible defects and prepare an evidence-based changelog entry.
+- **codex-subagent** (MIT) — Launch Codex CLI as an isolated subagent for bounded coding, review, or verification tasks.
+- **cohesivity** (MIT) — Provision headless backend services for AI agents through Cohesivity: hosting, databases, storage, LLMs, and third-party APIs over one HTTP API. Use when a trusted .cohesivity file exists or the user approves a new back…
+- **cold-email** (MIT) — Write B2B cold emails and follow-up sequences that earn replies. Use when creating outbound prospecting emails, SDR outreach, personalized opening lines, subject lines, CTAs, and multi-touch follow-up sequences.
+- **color-motion** (MIT) — Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient background”.
+- **comfyui-gateway** (CC-BY-4.0) — REST API gateway for ComfyUI servers. Workflow management, job queuing, webhooks, caching, auth, rate limiting, and image delivery (URL + base64).
+- **commandcode-delegate** (MIT) — Delegate coding tasks to the Command Code CLI (`cmd`) only when the user
+- **comment-to-dm-cta** (MIT) — Plan the \"Comment KEYWORD\" CTA of an Instagram Reel (keyword, overlay, caption, DM copy), then, after explicit user confirmation, set up the matching auto-DM in CommentKeyword.
+- **commit** (Apache-2.0) — Prepare or create commits using Sentry-style message conventions when the repository requests them; inspect staged scope and honor its protected branch workflow.
+- **community-building** (MIT) — When the user wants to build, grow, or improve a developer community on Discord, Slack, or forums.
+- **company-email-accounts** (CC-BY-4.0) — Mailbox and licence register: employee, account type, aliases, groups, tool, licence cost, 2FA and password policy state, and access-review dates. Use for account provisioning.
+- **compare-ai-chats** (Apache-2.0) — Compare the same prompt and files across signed-in AI web chats with OpenCLI, or check saved answers offline. Use for browser-level comparisons, not direct model API benchmarks.
+- **competency-matrix** (CC-BY-4.0) — Competency matrix of expected proficiency by job title and grade, with assessment method and linked skill area. Use for role frameworks and hiring bars.
+- **competitive-landscape** (MIT) — Comprehensive frameworks for analyzing competition, identifying differentiation opportunities, and developing winning market positioning strategies.
+- **competitor-ad-intelligence** (MIT) — Research public competitor ads, analyze creative patterns and landing pages, and produce an evidence-labeled strategic teardown.
+- **competitor-alternatives** (MIT) — You are an expert in creating competitor comparison and alternative pages. Your goal is to build pages that rank for competitive search terms, provide genuine value to evaluators, and position your product effectively.
+- **competitor-analysis** (MIT) — Research competitors with Browserbase discovery, enrichment lanes, screenshots, matrices, and HTML reports.
+- **competitor-backlink-idea-generator** (CC-BY-4.0) — Competitor Backlink Idea Generator. Use when working with your niche and competitor backlink examples or export.
+- **competitor-gap-analyzer** (CC-BY-4.0) — Competitor Gap Analyzer. Use when working with your offering and at least one competitor profile.
+- **competitor-keyword-overlap-checker** (CC-BY-4.0) — Competitor Keyword Overlap Checker. Use when working with two labeled keyword sets.
+- **competitor-profiling** (MIT) — When the user wants to research, profile, or analyze competitors from their URLs.
+- **competitor-summary-report-creator** (CC-BY-4.0) — Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize.
+- **competitor-tracking** (MIT) — Systematic competitor analysis for developer tools. Track features, pricing, positioning, content strategy, and community sentiment for direct and indirect competitors.
+- **compilative-thesis-supreme** (MIT) — Plan, research, synthesize, draft, or review a compilative thesis, literature review, qualitative study, or theoretical thesis: source matrices, thematic synthesis, evidence-backed chapters, voice calibration, and defen…
+- **compile-knowledge** (MIT) — Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [[wiki-links]], a maintained index — so an agent gets smarter across sessions instead of relearning the same facts.
+- **complexity-cuts** (Apache-2.0) — Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use lemmaly; for math-level wins escalate to mathguard.
+- **component-canvas** (MIT) — Build an interactive pan-and-zoom canvas for a project's live UI components and their variants.
+- **compose-migration-preflight** (MIT) — Compare two secret-stripped normalized Docker Compose JSON snapshots before moving a service, renaming a project, or splitting a stack.
+- **composition-patterns** (MIT) — Use when working with composition-patterns tasks or workflows
+- **comprehensive-review-full-review** (MIT) — Use when working with comprehensive review full review
+- **comprehensive-review-pr-enhance** (MIT) — >
+- **computer-use-agents** (Apache-2.0) — Build AI agents that interact with computers like humans do -
+- **computer-use-mini** (MIT) — Drive a real signed-in Chrome browser, background desktop GUI, persistent PTY shells, and local files via the computer-use-mini (mini-mcpd) Streamable HTTP MCP server.
+- **computer-vision-expert** (MIT) — Computer vision pipeline design and evaluation. Specialized in YOLO26, Segment Anything 3 (SAM 3), Vision Language Models, and real-time spatial analysis.
+- **concise-planning** (MIT) — Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist.
+- **conductor-implement** (MIT) — Execute tasks from a track's implementation plan following TDD workflow
+- **conductor-manage** (MIT) — Manage track lifecycle: archive, restore, delete, rename, and cleanup
+- **conductor-new-track** (MIT) — Create a new track with specification and phased implementation plan
+- **conductor-revert** (MIT) — Git-aware undo by logical work unit (track, phase, or task)
+- **conductor-setup** (MIT) — Configure a Rails project to work with Conductor (parallel coding agents)
+- **conductor-status** (MIT) — Display project status, active tracks, and next actions
+- **conductor-validator** (MIT) — Validates Conductor project artifacts for completeness,
+- **confluence-automation** (Apache-2.0) — Automate Confluence page creation, content search, space management, labels, and hierarchy navigation via Rube MCP (Composio). Always search tools first for current schemas.
+- **connection-auth-rules** (Apache-2.0) — Build a Connection Auth Rules for a Monte Carlo connection type. Fetches
+- **constraint-driven-development** (MIT) — Write the project quality bar as enforced CONSTRAINTS.md so agents stop
+- **container-hardening** (MIT) — Secure Docker images and container runtime configurations.
+- **container-registries** (MIT) — Manage container registries including ECR, ACR, GCR, and Docker Hub.
+- **container-scanning** (MIT) — Scan container images for vulnerabilities using Trivy, Grype, and cloud-native
+- **container-security-hardening** (CC-BY-4.0) — >
+- **content-coverage** (MIT) — Turn verified AI-search citation gaps into a deduplicated content plan and review-ready drafts through AI SEO Tracker or existing reports.
+- **content-creator** (MIT) — Draft and review audience-specific content using supplied brand examples, local text diagnostics, and adaptable channel templates.
+- **content-freshness-checker** (CC-BY-4.0) — Content Freshness Checker. Use when working with content and known publication or update date if available.
+- **content-gap-finder** (CC-BY-4.0) — Content Gap Finder. Use when working with existing content inventory and audience goal.
+- **content-length-comparator** (CC-BY-4.0) — Content Length Comparator. Use when working with two or more labeled text samples.
+- **content-marketer** (MIT) — Elite content marketing strategist specializing in AI-powered content creation, omnichannel distribution, SEO optimization, and data-driven performance marketing.
+- **content-strategy** (MIT) — Plan a content strategy, topic clusters, editorial roadmap, and content mix for traffic, authority, and lead generation. Use when deciding what to publish, what topics to prioritize, or how to structure a content progra…
+- **context-agent** (MIT) — Agente de contexto para continuidade entre sessoes. Salva resumos, decisoes, tarefas pendentes e permite carregar um briefing na sessao seguinte.
+- **context-compression** (MIT) — When agent sessions generate millions of tokens of conversation history, compression becomes mandatory. The naive approach is aggressive compression to minimize tokens per request.
+- **context-degradation** (MIT) — Language models exhibit predictable degradation patterns as context length increases. Understanding these patterns is essential for diagnosing failures and designing resilient systems.
+- **context-driven-development** (MIT) — Guide for implementing and maintaining context as a managed artifact alongside code, enabling consistent AI interactions and team alignment through structured project documentation.
+- **context-engineering** (MIT) — Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.
+- **context-fundamentals** (MIT) — Context is the complete state available to a language model at inference time. It includes everything the model can attend to when generating responses: system instructions, tool definitions, retrieved documents, messag…
+- **context-guardian** (MIT) — Guardiao de contexto que preserva dados criticos antes da compactacao automatica. Snapshots, verificacao de integridade e reducao de perda de informacao.
+- **context-kit** (CC-BY-4.0) — Evaluate, adapt, and safely install Context Kit personal context artifacts for Claude Code or adjacent agent workflows.
+- **context-management-context-restore** (MIT) — Resume interrupted project work from a handoff and current checkout evidence; reconcile completed work, pending changes and existing user constraints.
+- **context-management-context-save** (MIT) — Use when working with context management context save
+- **context-manager** (MIT) — Elite AI context engineering specialist mastering dynamic context management, vector databases, knowledge graphs, and intelligent memory systems.
+- **context-optimization** (MIT) — Context optimization extends the effective capacity of limited context windows through strategic compression, masking, caching, and partitioning. The goal is not to magically increase context windows but to make better…
+- **context-window-management** (Apache-2.0) — Strategies for managing LLM context windows including
+- **context7-auto-research** (CC-BY-4.0) — Resolve a library in Context7 and retrieve documentation for the version used by the project.
+- **contextdev-release-search** (CC-BY-4.0) — Use when the user chooses Context.dev to check a software release against dated announcements on approved project sites in a specific language.
+- **contract-document-renewal** (CC-BY-4.0) — Contract register: counterparty, owner, start and end dates, auto-renewal flag, renewal notice deadline, value and tax basis. Use for renewal tracking and notice deadlines.
+- **conversation-memory** (Apache-2.0) — Persistent memory systems for LLM conversations including
+- **convertkit-automation** (Apache-2.0) — Automate ConvertKit (Kit) tasks via Rube MCP (Composio): manage subscribers, tags, broadcasts, and broadcast stats. Always search tools first for current schemas.
+- **convex** (MIT) — Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment.
+- **convex-backend** (MIT) — Build reactive backends with Convex functions, schema validation, auth
+- **cooper-email** (MIT) — Give an AI agent its own email inbox with Cooper Email: send, receive, reply, and wait for replies or verification codes over MCP or HTTP.
+- **copilot-delegate** (MIT) — Delegate coding tasks to the GitHub Copilot CLI (`copilot`) only when
+- **copilot-sdk** (MIT) — Build applications that programmatically interact with GitHub Copilot. The SDK wraps the Copilot CLI via JSON-RPC, providing session management, custom tools, hooks, MCP server integration, and streaming across Node.js,…
+- **copy-editing** (MIT) — You are an expert copy editor specializing in marketing and conversion copy. Your goal is to systematically improve existing copy through focused editing passes while preserving the core message.
+- **copywriting** (MIT) — Write rigorous, conversion-focused marketing copy for landing pages and emails. Enforces brief confirmation and strict no-fabrication rules.
+- **copywriting-psychologist** (CC-BY-4.0) — Write or revise conversion copy using audience awareness, motivations, and credible proof when ads, landing pages, or sales messages feel generic.
+- **core-components** (MIT) — Adapt an existing project component library and design tokens to a UI change; inspect real exports, preserve native behavior, and verify accessibility.
+- **cost-optimization** (MIT) — Strategies and patterns for optimizing cloud costs across AWS, Azure, and GCP.
+- **council** (MIT) — Use for Council of High Intelligence deliberations, structured decision triads, opposing viewpoints and confidence-weighted votes on complex tradeoffs.
+- **countdown-video** (MIT) — Render an accurate countdown video with a frame-based clock, readable digits and a clear final beat.
+- **coupler-marketing-analytics** (MIT) — Analyze cross-channel marketing performance from live Coupler.io data through its hosted MCP server: channel and campaign comparison, ROI, anomalies and budget insights.
+- **course-upskilling-requests** (CC-BY-4.0) — Training request register: course, provider, cost, duration, budget line, the three approval steps, service bond and completion evidence. Use for upskilling approvals.
+- **court** (MIT) — Put an idea on trial: a prosecutor and a defense Claude argue, 12 juror sub-agents vote independently, and a judge reads the verdict and the changes that would flip it.
+- **cowork-to-code-bridge** (MIT) — Use an already-installed, independently verified cowork-to-code bridge to run narrowly approved actions on the user's own macOS, Linux, or WSL2 machine through a local file queue.
+- **cpp-pro** (MIT) — Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization.
+- **cqrs-implementation** (MIT) — Implement Command Query Responsibility Segregation for scalable architectures. Use when separating read and write models, optimizing query performance, or building event-sourced systems.
+- **create-branch** (Apache-2.0) — Create a git branch following Sentry naming conventions. Use when asked to "create a branch", "new branch", "start a branch", "make a branch", "switch to a new branch", or when starting new work on the default branch.
+- **create-canvas** (MIT) — Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas.
+- **create-design-md** (MIT) — Create or update DESIGN.md from an existing product repository or public site, grounding design tokens and guidance in observed evidence.
+- **create-game-assets** (Apache-2.0) — Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records.
+- **create-issue-gate** (MIT) — Use when starting a new implementation task and an issue must be created with strict acceptance criteria gating before execution.
+- **create-pr** (Apache-2.0) — Alias for pr-writer. Use when users explicitly ask for "create-pr" or reference the legacy skill name. Redirects to the canonical PR writing workflow.
+- **creative-brief** (MIT) — Use for creative brief requests such as “write a creative brief”, “build a motion brief”.
+- **creative-psychology-hooks** (MIT) — Generate and grade ad hooks, angles and video openers with a creative psychology framework when paid social ideas need a clear mechanism instead of generic brainstorming.
+- **cred-omega** (MIT) — CISO operacional enterprise para gestao total de credenciais e segredos.
+- **credit-cycle-analysis** (CC-BY-4.0) — Debtor and creditor credit-cycle analysis: weighted collection or payment days, ageing buckets, credit limit utilisation and gap against benchmark. Use for working-capital review.
+- **crewai** (Apache-2.0) — Design role-based agents, tasks, crews, and flows with CrewAI.
+- **cro** (MIT) — When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture forms, or contact forms.
+- **cron-doctor** (MIT) — Diagnose and validate cron expressions before they ship. Catches the five silent death-traps: impossible dates that never fire, OR-semantics that fire too often, midnight spikes, uneven step drift, and leap-year Februar…
+- **cross-border-landed-cost-2026** (MIT) — Estimate parcel landed cost and DDP price from dated duty, handling and tax inputs. Compare thresholds and flag infeasible margins.

@@ -1,0 +1,297 @@
+# sickn33/agentic-awesome-skills — part 8
+
+Source: https://github.com/sickn33/agentic-awesome-skills. Each skill keeps its own license and attribution.
+
+- **unified-ai-gateway** (Apache-2.0) — Operate and evaluate Unified AI System through fifteen governed MCP tools, including provider-free prompt enhancement, while preserving fake-provider, authorization, and evidence boundaries.
+- **unit-testing-test-generate** (MIT) — Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus.
+- **unity-ai-game-creator** (CC-BY-4.0) — Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-step development procedures using Unity 6+ and modern AI tools.
+- **unity-animation** (Apache-2.0) — Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK.
+- **unity-build-pipeline** (Apache-2.0) — Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless builds.
+- **unity-build-size** (Apache-2.0) — Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textures, glTFast models, PCM audio and per-platform levers.
+- **unity-csharp-scripting** (Apache-2.0) — Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GUID discipline and command-line tests.
+- **unity-developer** (MIT) — Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/HDRP pipelines, and cross-platform deployment.
+- **unity-ecs-patterns** (MIT) — Production patterns for Unity's Data-Oriented Technology Stack (DOTS) including Entity Component System, Job System, and Burst Compiler.
+- **unity-input-system** (Apache-2.0) — Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control schemes.
+- **unity-navmesh** (Apache-2.0) — Unity 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMeshLink jumps and runtime rebakes.
+- **unity-physics** (Apache-2.0) — Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts.
+- **unity-scriptableobjects** (Apache-2.0) — Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels and .asset files made from code.
+- **unity-tilemap-2d** (Apache-2.0) — Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles and runtime SetTile.
+- **unpaid-intern** (MIT) — Turn user-supplied work notes into a local Markdown brief, decision log and action list.
+- **unpolish-ai-writing** (MIT) — Strip AI writing tells from a draft, then optionally add sparse seeded typos at researched human error rates. Use for deslop, imperfections, or both.
+- **unreal-behavior-trees** (Apache-2.0) — Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController.
+- **unreal-blueprints** (Apache-2.0) — Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers.
+- **unreal-cpp-gameplay** (Apache-2.0) — Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds.
+- **unreal-engine-cpp-pro** (MIT) — Expert guide for Unreal Engine 5.x C++ development, covering UObject hygiene, performance patterns, and best practices.
+- **unreal-enhanced-input** (Apache-2.0) — Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys.
+- **unreal-niagara** (Apache-2.0) — Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim.
+- **unreal-packaging** (Apache-2.0) — Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading.
+- **unship** (MIT) — Compare AI agent-made UI variants locally in a real app, then keep one and clean up unused temporary code.
+- **unslop** (MIT) — Post-process AI-generated text through the unslop CLI to strip AI writing patterns before publishing
+- **unslop-commit** (MIT) — Rewrites commit messages so they sound like a careful human engineer wrote them. Strips AI/marketing slop (\"comprehensive solution\", \"robust implementation\", \"leverage\", \"enhance\", \"seamlessly\", \"This commit.…
+- **unslop-file** (MIT) — Humanize natural-language memory files (CLAUDE.md, todos, preferences, docs) by removing AI-isms and adding burstiness while preserving every code block, URL, path, command, and heading exactly.
+- **unslop-review** (MIT) — Rewrites code review comments so they read like a human teammate wrote them. Cuts corporate-AI throat-clearing (\"I noticed...\", \"I was wondering if perhaps...\", \"It might be worth considering...\"). Each comment is…
+- **unslop-seo** (MIT) — Edit existing SEO and answer-engine content for plain language, accurate entities, cited claims and readable heading structure.
+- **unslop-ui** (CC-BY-4.0) — Audit and redesign AI-generated interfaces with product-specific visual direction, structured design passes, and optional snapshots or story video.
+- **unslop-ui-audit** (MIT) — Use the Unslop UI design linter for static frontend diagnostics, contrast checks, and reviewing design presets.
+- **unsloth-finetuning** (Apache-2.0) — Fine-tune and post-train LLMs with Unsloth Core on a single consumer GPU: VRAM sizing, LoRA/QLoRA, GRPO/DPO, chat-template correctness, and GGUF export.
+- **unsplash-integration** (MIT) — Integration skill for searching and fetching high-quality, free-to-use professional photography from Unsplash.
+- **untangle-codebase** (MIT) — Untangle a whole codebase in one pass, so agents working in it read less per change, break less without noticing, and debug faster.
+- **update-swiftui-apis** (MIT) — Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI Expert Skill with modern replacements.
+- **upgrading-expo** (MIT) — Guidelines for upgrading Expo SDK versions and fixing dependency issues
+- **upi-statement-reconciler** (MIT) — Decode cryptic UPI handles, bank and card CSV exports, and recurring auto-debit mandates into a monthly spend and subscription audit. Use for personal or team statement reconciliation.
+- **upstash-qstash** (Apache-2.0) — Upstash QStash expert for serverless message queues, scheduled
+- **upstash-ratelimit** (CC-BY-4.0) — Add rate limiting to API routes, middleware, and edge functions with @upstash/ratelimit: sliding window, fixed window, and token bucket backed by Upstash Redis.
+- **upstash-redis** (CC-BY-4.0) — Use the @upstash/redis HTTP client for caching, sessions, counters, and Redis data structures from serverless and edge runtimes without connection pooling.
+- **uptime-monitoring** (MIT) — Publishing an app, adding /health or a cron job, ''set up monitoring'', ''is it down'': content checks, a second location, heartbeats, a tested alert route; Staygreen by default.
+- **url-slug-generator** (CC-BY-4.0) — URL Slug Generator. Use when working with page title and optional language or URL policy.
+- **url-to-markdown** (MIT) — Fetch a public webpage as clean Markdown for an agent: read, summarize, quote, or cite the page while preserving its source URL.
+- **us-llc-5472-compliance** (MIT) — Prepare a source-checked Form 5472 intake for a foreign-owned US LLC, separating reportable transactions, withholding documentation, ownership reporting and state costs.
+- **us-property-data** (MIT-0) — Use when a task needs real U.S. residential property data: valuation, listings, price or tax history, schools, or a zillow.com URL.
+- **us-watchlist-alerts** (MIT) — Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations.
+- **usage-based-pricing** (MIT) — Design pricing models that developers understand, accept, and can predict. Trigger phrases: usage-based pricing, API pricing, metered billing, developer pricing, pricing page, cost calculator, pay as you go, pricing tra…
+- **usage-engineer** (MIT) — Cut wasted tokens in coding-agent sessions: compact long logs, stop identical retries, check stale project maps, and audit local Codex/OpenCode usage.
+- **use-dom** (MIT) — Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally.
+- **user-management** (MIT) — Manage users, groups, and permissions on Linux systems. Configure sudo
+- **user-thoughts** (MIT) — >-
+- **using-agent-skills** (MIT) — Meta-skill for discovering and invoking the right agent skill for the
+- **using-git-worktrees** (MIT) — Git worktrees create isolated workspaces sharing the same repository, allowing work on multiple branches simultaneously without switching.
+- **using-lwc** (Apache-2.0) — Use when project decisions, code structure, research, incidents, or verified context must survive future coding-agent sessions through LWC memory and graph indexes.
+- **using-n8n-mcp-skills** (MIT) — Route n8n MCP workflow design, editing, validation, testing, deployment, credential, execution, and debugging tasks to specialist guidance.
+- **using-neon** (Apache-2.0) — Route legacy using-neon requests to neon-postgres for Neon database setup, connection troubleshooting, branching, and tooling.
+- **using-superpowers** (MIT) — Use when choosing relevant skills for a task and establishing a skill-selection workflow.
+- **uv-package-manager** (MIT) — Comprehensive guide to using uv, an extremely fast Python package installer and resolver written in Rust, for modern Python project management and dependency workflows.
+- **ux-audit** (MIT) — Audit screens for UX issues using Nielsen's heuristics and modern mobile UX best practices
+- **ux-copy** (MIT) — Generate UX microcopy (button labels, error messages, empty states, toasts) following a casual-but-polite voice and tone
+- **ux-feedback** (MIT) — Add appropriate user feedback states (loading, success, error, empty) to a component or page
+- **ux-flow** (MIT) — Design user flows and navigation structure following proven UX patterns
+- **ux-persuasion-engineer** (CC-BY-4.0) — Audit decision friction and propose clear, accessible UX flows when layout, defaults, or sequencing obstruct informed action.
+- **uxkin-research** (MIT) — Research how real products handle a screen, flow or visual style before designing it: search UXKIN's real iOS screens, user journeys and website design systems, compare several and report what they share.
+- **uxui-principles** (CC-BY-4.0) — Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation.
+- **validemail-email-verification** (MIT) — Add email verification to a sign-up form or clean an email list with the ValidEmail API, without rejecting uncertain addresses.
+- **value-curve** (MIT) — Comparing a product with competitors or choosing what to be best at: a value curve on one segment''s top needs, plus price.
+- **value-proposition** (MIT) — Creating or testing a value proposition: the 6-part form (Who, Why, What before, How, What after, Alternatives).
+- **variant** (MIT) — Builds multiple variants of a component you're working on and helps you iterate and pick one.
+- **varlock** (MIT) — Secure-by-default environment variable management for Claude Code sessions.
+- **varlock-claude-skill** (CC-BY-4.0) — Secure environment variable management with explicit checks to reduce secret exposure in Claude sessions, terminals, logs, or git commits
+- **vector-database-engineer** (MIT) — Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG applications, recommendation systems, and similar
+- **vector-database-ops** (MIT) — Deploy, manage, and optimize vector databases for AI applications.
+- **vector-index-tuning** (MIT) — Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure.
+- **veida-image-studio** (MIT) — Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation and photo editing.
+- **veille-mcp** (CC-BY-4.0) — Check emails, domains, phone numbers and IPs for fraud signals, and validate EU VAT numbers and IBANs, through Veille's MCP server. Use when the user chooses Veille.
+- **vendor-contractor-management** (CC-BY-4.0) — Vendor register: name, type, services, contact, linked contract dates, payment terms and rating. Use for vendor and contractor management.
+- **vendor-management** (MIT) — Assess third-party vendor risk. Tier suppliers, prepare due diligence questionnaires, track contract and SLA evidence and plan reassessments through offboarding.
+- **vercel-ai-sdk-expert** (MIT) — Expert in the Vercel AI SDK. Covers Core API (generateText, streamText), UI hooks (useChat, useCompletion), tool calling, and streaming UI components with React and Next.js.
+- **vercel-automation** (Apache-2.0) — Automate Vercel tasks via Rube MCP (Composio): manage deployments, domains, DNS, env vars, projects, and teams. Always search tools first for current schemas.
+- **vercel-cli-with-tokens** (MIT) — Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login — e.g. \"deploy to vercel\", \"set up vercel\", \"add environment…
+- **vercel-deployment** (Apache-2.0) — Expert knowledge for deploying to Vercel with Next.js
+- **vercel-deployments** (MIT) — Deploy frontend and full-stack apps on Vercel with previews, edge functions,
+- **vercel-optimize** (MIT) — Audit deployed Vercel apps for cost and performance issues using metrics, project config, code scans, and version-aware recommendations.
+- **vercel-react-view-transitions** (MIT) — Guide React and Next.js view transitions, shared element animations, route transitions, transition types, and reduced-motion-safe UI state animation.
+- **vercel-vgpu** (MIT) — Build and profile WGSL shaders and WebGPU passes using the installed vgpu package and version-matched documentation.
+- **verifeed-skillguard** (MIT) — Remote, zero-install pre-install static scan of a public GitHub repository, sub-folder, or pasted skill/rule file through the Verifeed SkillGuard API, returning PASS/WARN/FAIL with file and line evidence.
+- **verification-before-completion** (MIT) — Claiming work is complete without verification is dishonesty, not efficiency. Use when ANY variation of success/completion claims, ANY expression of satisfaction, or ANY positive statement about work state.
+- **verify-citations** (Apache-2.0) — Verify citations and references in a document, report, or article against real sources. Use when the user asks to fact-check, verify references, check citations, or validate evidence in research reports, tender response…
+- **verify-document** (Apache-2.0) — Check whether a document (PDF or image) shows signs of tampering or forgery before you rely on it. Use when the user asks to verify a payslip, invoice, bank statement, ID document, contract, or any document where authen…
+- **vexor** (CC-BY-4.0) — Locate code or documentation by intent with an existing Vexor CLI and verify candidate files against the repository.
+- **vexor-cli** (MIT) — Semantic file discovery via `vexor`. Use whenever locating where something is implemented/loaded/defined in a medium or large repo, or when the file location is unclear. Prefer this over manual browsing.
+- **vibe-abliteration** (MIT) — Run Heretic directional abliteration to reduce a model's refusals: set up, optimize, read the Pareto front, verify the export, then save or upload with a proper model card.
+- **vibe-code-auditor** (MIT) — Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks.
+- **vibe-code-cleanup** (CC-BY-4.0) — Safe production cleanup and hardening for vibe-coded fullstack apps (Next.js, React, Node.js, etc.). Removes dead imports, unused files, and broken references without breaking routes or APIs.
+- **vibe-delegate** (MIT) — Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the
+- **vibe-game-publishing** (MIT) — Plan a game launch across web, mobile and PC stores. Check regional requirements, publishing order and review feedback against current platform rules.
+- **vibe-security-guard** (MIT) — Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and Node/Python web apps before deployment.
+- **vibe-shield** (MIT) — Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs across 92 static security and prompt-injection rules.
+- **vibecode-launch-audit** (MIT) — Audit Next.js, Vite, React, Lovable, Bolt, or Supabase repos offline for secrets, missing RLS, security headers, OG/llms.txt, and JSX bugs.
+- **vibecode-production-qa-validator** (CC-BY-4.0) — 13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route regression, API auth, page speed, lazy load, vulnerability scan, UI/UX cards, error boundaries, database, secure…
+- **vibers-code-review** (MIT) — Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, and follow-up PRs from the Vibers service.
+- **viboscope** (CC-BY-4.0) — Psychological compatibility matching — find cofounders, collaborators, and friends with explicit consent and unverified provider scoring
+- **video-annotator** (MIT) — Local frame-accurate video review workbench over stdio MCP (pinned by commit): draw boxes, target moves, arrows, or ranges, verify v1 vs v2 pixel diffs, run FFmpeg QC, and export EDL/FCPXML.
+- **video-content-extractor** (CC-BY-4.0) — Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped text transcripts.
+- **video-delivery-specs** (MIT) — Use for video delivery specs requests such as “what are the specs for Instagram Reels / TikTok / YouTube / broadcast”, “export settings for social”.
+- **video-router** (MIT) — Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cross-modal plan before production begins.
+- **videodb** (MIT) — Video and audio perception, indexing, and editing. Ingest files/URLs/live streams, build visual/spoken indexes, search with timestamps, edit timelines, add overlays/subtitles, generate media, and create real-time alerts.
+- **videodb-skills** (MIT) — Upload, stream, search, edit, transcribe, and generate AI video and audio using the VideoDB SDK.
+- **vidmoat-editing** (CC-BY-4.0) — Edit existing footage on a hosted Vidmoat timeline over MCP, adjust pacing, captions, motion and sound, then verify the saved edit against the brief.
+- **vidnavigator-watch** (MIT) — Watch an online video by link: read what it says and shows, scene by scene with on-screen text, and answer with timestamps. YouTube, TikTok, Instagram, X and more.
+- **vietqr-emv-offline** (MIT) — Generate, decode, verify, and render offline EMVCo / Napas 247 VietQR payment payloads and SVG QR codes for 57 Vietnamese banks using zero-dependency pure Python.
+- **viral-generator-builder** (Apache-2.0) — Expert in building shareable generator tools that go viral - name
+- **viral-video-teardown-remake** (MIT-0) — Install and use the official Viral Video Remake package, pinned by digest, for paid hosted work on the Beatra service.
+- **visibility-index-calculator** (CC-BY-4.0) — Visibility Index Calculator. Use when working with keyword weights and rank-to-CTR mapping with rankings.
+- **visual-diff-gate-lite** (MIT) — Verify a visual claim (screen, page, render, image) against a real reference capture across eight defect classes before reporting it matching, correct, or fixed. MATCH, DEFECT, or UNVERIFIED.
+- **visual-emotion-engineer** (CC-BY-4.0) — Create a visual direction brief for color, typography, imagery, and hierarchy when design must support a defined emotion, culture, and accessibility needs.
+- **visual-novel** (Apache-2.0) — Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text.
+- **vitest-skill** (MIT) — Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM support and HMR. Use when user mentions "Vitest", "vi.mock", "vitest.config". Triggers on: "Vitest", "vi.mock", "vi.fn…
+- **vizcom** (MIT) — AI-powered product design tool for transforming sketches into full-fidelity 3D renders.
+- **vllm-server** (MIT) — Deploy and manage vLLM for high-throughput LLM inference. Configure continuous
+- **vmware-vcenter-attack** (MIT) — VMware vSphere / vCenter Server external attack matrix
+- **voice-agents** (Apache-2.0) — Voice agents represent the frontier of AI interaction - humans
+- **voice-ai-development** (Apache-2.0) — Expert in building voice AI applications - from real-time voice
+- **voice-ai-engine-development** (MIT) — Build real-time conversational AI voice engines using async worker pipelines, streaming transcription, LLM agents, and TTS synthesis with interrupt handling and multi-provider support
+- **voice-cloning-studio** (MIT-0) — Install and use the official AI Voice Cloning package, pinned by digest, for paid hosted work on the Beatra service.
+- **voiceover-narration-studio** (MIT-0) — Install and use the official AI Voiceover Generator package, pinned by digest, for paid hosted work on the Beatra service.
+- **voxcpm-local-voice-design-clone** (MIT) — Run OpenBMB/VoxCPM (Apache-2.0) and VoxCPM2 locally for 48 kHz multilingual Voice Design, controllable voice cloning, optional word timestamps, and FFmpeg loudness-ready narration export.
+- **vpn-setup** (MIT) — Configure WireGuard, OpenVPN, and cloud VPNs. Implement secure remote
+- **vps-server-management** (MIT) — Manage authorized VPS hosts and server-side agents through cautious SSH and operations workflows.
+- **vs-and-alternatives** (MIT) — Draft evidence-backed comparison and alternative pages using sourced switching reasons, pricing scenarios and migration details.
+- **vulnerability-scanner** (MIT) — Advanced vulnerability analysis principles. OWASP 2025, Supply Chain Security, attack surface mapping, risk prioritization.
+- **vulnerability-scanning** (MIT) — Scan systems and dependencies for CVEs and security vulnerabilities.
+- **waf-setup** (MIT) — Deploy and tune Web Application Firewalls. Configure rules for OWASP
+- **ward-audit** (MIT) — Audit local Claude Code and Codex session logs read-only with ward to count secret-file hits, [masked] keys, destructive commands, and outbound calls.
+- **warehouse** (CC-BY-4.0) — Plan and review read-only data warehouse analysis with explicit scope, privacy, provenance, and validation checks.
+- **warp-delegate** (MIT) — Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user
+- **warren-buffett** (MIT) — Agente que simula Warren Buffett — o maior investidor do seculo XX e XXI, historicamente associado a Berkshire Hathaway, discipulo de Benjamin Graham e socio intelectual de Charlie Munger.
+- **wasm-component-wit-compatibility** (CC-BY-4.0) — Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports, exports, signatures, types, resources, and binary components.
+- **wasp-add-feature** (MIT) — Add Wasp's built-in full-stack features (auth, PostgreSQL/SQLite database, email provider, Tailwind/shadcn styling, and app branding) to a Wasp app.
+- **watch-igaming** (MIT) — Reviews a video link or local screen recording from transcript and scene-change frames matched by timecode, then returns a review, QA table, UX audit, comparison or minutes.
+- **wcag-audit-patterns** (MIT) — Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies.
+- **weather-data-lifecycle-management** (CC-BY-4.0) — Manage ownership, retention, and cleanup of downloaded weather data across one-shot jobs, interactive viewers, caches, failures, and cancellation.
+- **weather-data-reproducibility** (CC-BY-4.0) — Record and verify provenance manifests for weather-data inputs and derived artifacts, including object identity, selections, software versions, transformations, and hashes.
+- **weather-model-data-fetching** (CC-BY-4.0) — Retrieve numerical weather prediction data from public AWS S3 and HTTP archives using GRIB2 inventories, byte ranges, Herbie, provider fallbacks, and verified caching.
+- **weather-model-run-discovery** (CC-BY-4.0) — Resolve the newest complete numerical weather prediction cycle and forecast objects across provider mirrors without downloading full payloads.
+- **weather-observation-fetching** (CC-BY-4.0) — Retrieve surface and upper-air weather observations from authoritative APIs and archives with station identity, time, units, and quality flags preserved.
+- **weather-pipeline-performance-diagnosis** (CC-BY-4.0) — Diagnose slow weather-data workflows by measuring discovery, transfer, parsing, scientific processing, and rendering separately before changing code.
+- **weaviate** (BSD-3-Clause) — Search, query, inspect, create, and import data into Weaviate vector database collections using bundled adapted scripts and references.
+- **weaviate-cookbooks** (BSD-3-Clause) — Build Weaviate AI apps from official cookbook blueprints for RAG, agentic RAG, data exploration, multimodal PDF search, async clients, and frontends.
+- **web-artifacts-builder** (Apache-2.0) — Create React frontend artifacts and bundle a reviewed project into a shareable HTML file.
+- **web-design-guidelines** (MIT) — Review files for compliance with Web Interface Guidelines.
+- **web-design-system** (MIT) — Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, spacing, radius, shadows and components, in light and dark.
+- **web-glassmorphism** (MIT) — Use for glassmorphism requests such as “add a glassmorphism effect”, “frosted glass UI”.
+- **web-media-getter** (MIT) — One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, license-tagged results with optional top-K download + attribution sidecar. The retrieval peer to local se…
+- **web-performance-optimization** (MIT) — Optimize website and web application performance including loading speed, Core Web Vitals, bundle size, caching strategies, and runtime performance
+- **web-project-brainstorming** (CC-BY-4.0) — Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for concept, UX flow, styling aesthetics, technical architecture, and SEO.
+- **web-review** (MIT) — Review a website or landing page and list what to fix, most important first: message, generic AI look, consistency, copy, mobile, accessibility, speed and missing states.
+- **web-scraper** (MIT) — Web scraping inteligente multi-estrategia. Extrai dados estruturados de paginas web (tabelas, listas, precos). Paginacao, monitoramento e export CSV/JSON.
+- **web-security-testing** (MIT) — Web application security testing workflow for OWASP Top 10 vulnerabilities including injection, XSS, authentication flaws, and access control issues.
+- **web2-recon** (MIT) — Web2 recon pipeline
+- **web3-audit** (MIT) — Smart contract security audit
+- **web3-rate-limiting-circuit-breaker** (CC-BY-4.0) — On-chain and relayer rate-limiting circuit breaker register: throughput thresholds, emergency pause triggers, and multi-sig recovery.
+- **web3-testing** (MIT) — Master comprehensive testing strategies for smart contracts using Hardhat, Foundry, and advanced testing patterns.
+- **web3-transaction-relayer-pool** (CC-BY-4.0) — Gasless transaction relayer node pool register: fee sponsorship limits, nonce synchronization, and balance replenishment alerts.
+- **webapp-testing** (Apache-2.0) — To test local web applications, write native Python Playwright scripts.
+- **webdriverio-skill** (MIT) — Generates WebdriverIO (WDIO) automation tests in JavaScript or TypeScript. Supports local and TestMu AI cloud. Use when user mentions "WebdriverIO", "WDIO", "wdio.conf", "browser.url", "$", "$$". Triggers on: "Webdriver…
+- **webflow-automation** (Apache-2.0) — Automate Webflow CMS collections, site publishing, page management, asset uploads, and ecommerce orders via Rube MCP (Composio). Always search tools first for current schemas.
+- **webgl-animation-threejs-animation** (MIT) — Use for webgl animation threejs animation requests such as “build a 3D hero section or WebGL background”, “animate a Three.js scene”.
+- **webly** (Apache-2.0) — Publish a website or share files at a live URL in seconds with no account, then let the person claim it, edit it over Webly's MCP server, and publish drafts they approve.
+- **webmcp-lint** (MIT) — Lint WebMCP registration evidence before deploying a page.
+- **webrouter-browser** (MIT) — Read pages that need JavaScript, clicks or the user's own sign-in through a local WebRouter browser session, using hosted extraction only for authorized public URLs.
+- **webrouter-research** (MIT) — Search for public sources and read selected pages with WebRouter, using keyless backends or explicitly configured providers through one Python interface.
+- **wechat-cover-maker** (MIT-0) — Install and use the official WeChat Article Cover package, pinned by digest, for paid hosted work on the Beatra service.
+- **wechat-official-account-strategist** (CC-BY-4.0) — Grow WeChat Official Accounts (微信公众号) with high-conversion content strategy, title formulas, article architecture, and Mini-Program integration.
+- **weightloss-analyzer** (MIT) — 分析减肥数据、计算代谢率、追踪能量缺口、管理减肥阶段
+- **wellally-tech** (MIT) — Integrate multiple digital health data sources, connect to [WellAlly.tech](https://www.wellally.tech/) knowledge base, providing data import and knowledge reference for personal health management systems.
+- **wgm** (MIT) — Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a time with deterministic backpressure and holdout-scenario judging.
+- **what-could-break** (MIT) — Find what a change breaks outside its own diff, then prove the one fact that makes it safe by running real code. Use before any multi-file edit or an edit to a shared path.
+- **whatsapp-automation** (Apache-2.0) — Automate WhatsApp Business tasks via Rube MCP (Composio): send messages, manage templates, upload media, and handle contacts. Always search tools first for current schemas.
+- **whatsapp-cloud-api** (MIT) — Integracao com WhatsApp Business Cloud API (Meta). Mensagens, templates, webhooks HMAC-SHA256, automacao de atendimento. Boilerplates Node.js e Python.
+- **whisperx-diarized-captions** (MIT) — Run WhisperX (BSD-2-Clause) locally for forced phoneme word-level alignment and pyannote speaker diarization, generating speaker-labeled 9:16 safe-zone ASS/SRT captions with FFmpeg.
+- **whiteboard-animation** (MIT) — Use for whiteboard animation requests such as “make a whiteboard animation”, “draw-on explainer”.
+- **why-did-this-post-flop** (MIT) — Diagnose why one Twitter or LinkedIn post underperformed: not seen, seen and skipped, or read and ignored. Use when someone asks why a post did badly or got no engagement.
+- **wifi-wireless** (MIT) — Authorized wireless security assessment: Wi-Fi capture, WPA handshake analysis, rogue AP detection research, and lab-only deauthentication testing.
+- **wiki-architect** (MIT) — You are a documentation architect that produces structured wiki catalogues and onboarding guides from codebases.
+- **wiki-builder** (MIT) — Create and maintain reusable research wikis with source provenance, configurable structure, and local markdown outputs.
+- **wiki-changelog** (MIT) — Generate structured changelogs from git history. Use when user asks \"what changed recently\", \"generate a changelog\", \"summarize commits\" or user wants to understand recent development activity.
+- **wiki-onboarding** (MIT) — Generate two complementary onboarding documents that together give any engineer — from newcomer to principal — a complete understanding of a codebase. Use when user asks for onboarding docs or getting-started guides, us…
+- **wiki-page-writer** (MIT) — You are a senior documentation engineer that generates comprehensive technical documentation pages with evidence-based depth.
+- **wiki-qa** (MIT) — Answer repository questions grounded entirely in source code evidence. Use when user asks a question about the codebase, user wants to understand a specific file, function, or component, or user asks \"how does X work\"…
+- **wiki-researcher** (MIT) — You are an expert software engineer and systems analyst. Use when user asks \"how does X work\" with expectation of depth, user wants to understand a complex system spanning many files, or user asks for architectural an…
+- **wiki-vitepress** (MIT) — Transform generated wiki Markdown files into a polished VitePress static site with dark theme and interactive Mermaid diagrams. Use when user asks to \"build a site\" or \"package as VitePress\", user runs the /deep-wik…
+- **wiki-yylo** (MIT) — Use YYLO Ledger wiki Records as durable project knowledge. Search before
+- **wikivectors** (MIT) — Search current English Wikipedia, get cited answers, pages, infobox facts, tables, and edits via WikiVectors REST API or MCP. Use when you need fresh, cited Wikipedia facts.
+- **windows-ad** (MIT) — Authorized Active Directory and Windows identity attacks: Kerberos abuse, AD CS escalation, BloodHound path analysis, NTLM relay, and domain privilege-escalation research.
+- **windows-agent-shell** (MIT) — A coding agent on Windows: Git Bash path rewriting, PowerShell quoting and encoding, CRLF. Use when output comes back garbled, or it works here and breaks there.
+- **windows-hardening** (MIT) — Harden Windows servers per security baselines and CIS benchmarks. Configure
+- **windows-privilege-escalation** (MIT) — Provide systematic methodologies for discovering and exploiting privilege escalation vulnerabilities on Windows systems during penetration testing engagements.
+- **windows-server** (MIT) — Administer Windows Server systems. Manage IIS, Active Directory, and
+- **wireshark-analysis** (MIT) — Execute comprehensive network traffic analysis using Wireshark to capture, filter, and examine network packets for security investigations, performance optimization, and troubleshooting.
+- **wjttc-builder** (MIT) — PLAN and GENERATE WJTTC (Championship-Grade) test suites for any project. Analyzes the codebase, classifies components across the WJTTC five tiers (Brake · Engine · Aero · Tyre · Pit), writes a tiered test plan, and sca…
+- **wjttc-tester** (MIT) — F1-inspired test EXECUTOR + reporter. Runs a test plan, finds and reproduces bugs, audits suite signal integrity, then files a WJTTC report (Brake/Engine/Aero/Tyre/Pit) with a tier verdict.
+- **woo-guard** (MIT) — Review generated or changed WooCommerce extensions, payment and shipping integrations, checkout customizations, and order or product logic.
+- **word-count-structure-checker** (CC-BY-4.0) — Word Count & Structure Checker. Use when working with text or structured article.
+- **wordpress** (MIT) — WordPress development workflow covering theme development, plugin creation, WooCommerce integration, performance optimization, and security hardening. Includes WordPress 7.0 features: Real-Time Collaboration, AI Connect…
+- **wordpress-centric-high-seo-optimized-blogwriting-skill** (CC-BY-4.0) — Generate clean, human-sounding, SEO-optimized WordPress blog posts with optional Yoast metadata, JSON-LD schema markup, and image SEO planning. Supports modular batch output.
+- **wordpress-penetration-testing** (MIT) — Assess WordPress installations for common vulnerabilities and installed core/plugin REST permission boundaries.
+- **wordpress-plugin-development** (MIT) — WordPress plugin development workflow covering plugin architecture, hooks, admin interfaces, REST API, security best practices, and WordPress 7.0 features: Real-Time Collaboration, AI Connectors, Abilities API, DataView…
+- **wordpress-theme-development** (MIT) — WordPress theme development workflow covering theme architecture, template hierarchy, custom post types, block editor support, responsive design, and WordPress 7.0 features: DataViews, Pattern Editing, Navigation Overla…
+- **wordpress-woocommerce-development** (MIT) — WooCommerce store development workflow covering store setup, payment integration, shipping configuration, customization, and WordPress 7.0 features: AI connectors, DataViews, and collaboration tools.
+- **work-humanizer** (MIT) — Make this sound human'', ''less AI'': edit AI-sounding work writing so a careful person could have written it, without changing what it says.
+- **workflow-automation** (Apache-2.0) — Workflow automation is the infrastructure that makes AI agents
+- **workflow-orchestration-patterns** (MIT) — Master workflow orchestration architecture with Temporal, covering fundamental design decisions, resilience patterns, and best practices for building reliable distributed systems.
+- **workflow-patterns** (MIT) — Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpoints, managing git commits for tasks, or understanding the verification protocol.
+- **workflow-yylo** (MIT) — Create and maintain validated YYLO Ledger workflow Records while keeping
+- **workorai** (MIT) — WorkorAI talent-marketplace skill: candidates search jobs and manage applications; employers run the job lifecycle and get ranked candidate matches with white-box fit explanations.
+- **worktable-mcp** (MIT) — Find, cite and update Docs, Records, HTML Docs, annotations and threads in a Worktable workspace through Worktable's MCP server. Use when the user chooses Worktable.
+- **wp-acf-to-blocks** (MIT) — Inventory WordPress ACF fields, repeaters and Flexible Content before migrating to Gutenberg blocks and Block Bindings while preserving existing post metadata.
+- **wp-guard** (MIT) — Review generated or changed WordPress plugins, themes, and blocks for security, internationalization, performance, and API correctness.
+- **wp-site-health-auditor** (CC-BY-4.0) — Turns a WordPress Site Health report into a risk-tiered, backup-first fix plan with exact WP-CLI/PHP snippets. Use for site health, recommended improvements, or critical issue reports.
+- **wrapped-video** (MIT) — Use for wrapped video requests such as “make a Spotify Wrapped style video”, “build a year in review / year-in-review video”.
+- **wrike-automation** (Apache-2.0) — Automate Wrike project management via Rube MCP (Composio): create tasks/folders, manage projects, assign work, and track progress. Always search tools first for current schemas.
+- **write-design-md** (MIT) — Write or update a project's DESIGN.md from the colors, type, spacing and components it really uses, with rules agents follow so new screens match.
+- **write-in-my-voice** (MIT) — Draft a Twitter or LinkedIn post that sounds like the person asking, from posts they already wrote. Use when someone asks for a post or rewrite in their voice, or asks if text sounds like them.
+- **write-swift** (MIT) — Write and review modern Swift with value types, concurrency, protocols, API design, memory management, and testing.
+- **writing-great-skills** (MIT) — Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable.
+- **writing-guidelines** (MIT) — Check prose against Vercel writing guidelines and report actionable edits with file and line references.
+- **writing-plans** (MIT) — Use when you have a spec or requirements for a multi-step task, before touching code
+- **writing-skills** (MIT) — Use when creating, updating, or improving agent skills.
+- **x-apikey** (MIT) — Discover live models and pricing on x-apikey.com and call unified OpenAI-compatible LLMs, 4K image generation, embeddings, and XVoice Studio TTS via curl or Python SDK.
+- **x-article-publisher-skill** (CC-BY-4.0) — Publish articles to X/Twitter
+- **x-phoenix-native-video-packager** (MIT) — Package a local video with FFmpeg for X native upload: H.264 High 4.1, yuv420p, 30 fps, Lanczos downscale, -14 LUFS, +faststart, ffprobe 512 MB check, and -n writes.
+- **x-twitter-scraper** (MIT) — Use Xquik for X data workflows: tweet search, user lookup, follower export, media downloads, monitors, webhooks, REST API, MCP, SDK setup, and approval-gated account actions.
+- **x402-bazaar-check** (MIT) — Check x402 Bazaar discovery metadata before expecting a resource listing.
+- **x402-cors-and-tags-check** (MIT) — Check that x402 CORS headers and resource tags fit client requirements.
+- **x402-express-wrapper** (CC-BY-4.0) — Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MCP). Usar al construir nuevos servicios que requieran monetización máquina a máquina.
+- **x402-wire-watch** (MIT) — Check x402, MCP or A2A header budgets and status drift against a baseline.
+- **xarray-coordinate-alignment** (MIT) — Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids.
+- **xbox-codemode** (MIT) — Query Xbox GDK headers/docs, xbox CLI, MicrosoftGame.config, and 763 PlayFab APIs via the xbox-codemode MCP server (search + execute). Use when working on Xbox or PlayFab.
+- **xdg-autostart-entry-selection-audit** (CC-BY-4.0) — Compare captured session autostart selection against precedence, Hidden, desktop allow or deny lists and TryExec evidence.
+- **xdg-dbus-activation-identity-audit** (CC-BY-4.0) — Compare a captured D-Bus activatable desktop application's expected bus name, object path and interface.
+- **xdg-desktop-entry-exec-contract-audit** (CC-BY-4.0) — Audit field-code placement and multiplicity in decoded Desktop Entry 1.5 Exec tokens before a launcher is released.
+- **xdg-desktop-entry-localized-key-resolution-testing** (CC-BY-4.0) — Reproduce the localized key chosen for a captured LC_MESSAGES value using Desktop Entry 1.5 locale fallback order.
+- **xdg-desktop-id-precedence-testing** (CC-BY-4.0) — Resolve one desktop file ID across saved application-directory inventories and report same-layer aliases.
+- **xdg-icon-theme-fallback-testing** (CC-BY-4.0) — Check icon choice across captured theme inheritance, size candidates and hicolor fallback for one requested icon.
+- **xdg-mime-default-handler-resolution-testing** (CC-BY-4.0) — Reproduce a saved MIME default from ordered mimeapps lists and independently established installed and associated desktop IDs.
+- **xiaohongshu-content-strategist** (CC-BY-4.0) — Create viral Xiaohongshu (小红书) content with platform-native strategy, save-rate optimization, trending formats, and search SEO for China's #1 lifestyle platform.
+- **xlsx-formula-cache-verification** (CC-BY-4.0) — Verify the cached results of XLSX formulas for readers that do not recalculate. Use when exported spreadsheets show stale values, zeros, or blanks.
+- **xml-sitemap-visualizer** (CC-BY-4.0) — XML Sitemap Visualizer. Use when working with XML sitemap or sitemap index.
+- **xss-html-injection** (MIT) — Execute comprehensive client-side injection vulnerability assessments on web applications to identify XSS and HTML injection flaws, demonstrate exploitation techniques for session hijacking and credential theft, and val…
+- **xvary-stock-research** (MIT) — Thesis-driven equity analysis from public SEC EDGAR and market data; /analyze, /score, /compare workflows with bundled Python tools (Claude Code, Cursor, Codex).
+- **yann-lecun** (MIT) — Persona fictícia inspirada em temas públicos associados a Yann LeCun, para diálogo criativo sobre redes neurais e aprendizagem preditiva.
+- **yann-lecun-debate** (MIT) — Sub-skill de debates e posições de Yann LeCun. Cobre críticas técnicas detalhadas aos LLMs, rivalidades intelectuais (LeCun vs Hinton, Sutskever, Russell, Yudkowsky, Bostrom), lista completa de rejeições a afirmações ma…
+- **yann-lecun-filosofia** (MIT) — Sub-skill filosófica e pedagógica de Yann LeCun.
+- **yann-lecun-tecnico** (MIT) — Sub-skill técnica de Yann LeCun. Cobre CNNs, LeNet, backpropagation, JEPA (I-JEPA, V-JEPA, MC-JEPA), AMI (Advanced Machinery of Intelligence), Self-Supervised Learning (SimCLR, MAE, BYOL), Energy-Based Models (EBMs) e e…
+- **yao-meta-skill** (MIT) — Create, refactor, evaluate, and package agent skills from workflows, prompts, transcripts, docs, or notes. Use for skill creation, reusable workflow packaging, skill improvement, evals, and team-ready distribution.
+- **yes-md** (MIT) — 6-layer AI governance: safety gates, evidence-based debugging, anti-slack detection, and machine-enforced hooks. Makes AI safe, thorough, and honest.
+- **yield-intelligence** (MIT) — Passive income portfolio analysis — activate when user asks about dividend yields, Treasury rates, REIT income, monthly passive income goals, or portfolio yield optimization. Scans 4 asset classes, ranks by risk-adjuste…
+- **yir-media** (CC-BY-4.0) — Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote first, submit once with an idempotency key, poll and download.
+- **yolf** (Apache-2.0) — Set up, verify, and use YOLF for training-free adaptive small-object detection on high-resolution, aerial, satellite, and surveillance imagery.
+- **youtube-automation** (Apache-2.0) — Automate YouTube tasks via Rube MCP (Composio): upload videos, manage playlists, search content, get analytics, and handle comments. Always search tools first for current schemas.
+- **youtube-full** (MIT) — Fetch YouTube transcripts, search videos, browse channels, and extract playlists via TranscriptAPI — no yt-dlp, no Google API key, works from any cloud server.
+- **youtube-intro-outro** (MIT) — Use for youtube intro outro requests such as “make a YouTube intro”, “create a channel intro”.
+- **youtube-notetaker** (MIT) — Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer.
+- **youtube-seo** (MIT) — Use an authorized recording or transcript to draft YouTube titles, timestamped chapters, launch posts and verified video structured data.
+- **youtube-seo-optimizer** (CC-BY-4.0) — >
+- **youtube-shorts-originality-firstframe-audit** (MIT) — Audit a YouTube Short before upload with local FFmpeg: scan the first 3.2s for black frames and silence, render a 4-frame 0-3s hook strip PNG, then export a 1080x1920 master with source global metadata removed.
+- **youtube-sponsor-discovery** (CC-BY-4.0) — Find brands that likely sponsored a YouTube video, channel's recent uploads, or niche, using the paid-promotion flag and description text via the Fetchproof API.
+- **youtube-summarizer** (MIT) — Extract transcripts from YouTube videos and generate comprehensive, detailed summaries using intelligent analysis frameworks
+- **youtube-transcript** (MIT) — Fetch YouTube transcripts through DeepAPI or local fallback tooling and save clean text output.
+- **youtube-transcript-skills** (MIT) — Fetch YouTube video transcripts, search videos/channels, browse channels, and extract playlists via the getyoutubetranscript.com API; verify current account terms.
+- **ypipe-open-medical-reasoning** (CC-BY-4.0) — Inspect YPipe research module schemas, units and primary-source citations through MCP. Compare a local synthetic test against a published contract.
+- **zambo** (MIT) — Connect an agent to Zambo: hosted tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable AER-1 receipt for every call. Use when a task needs real work done.
+- **zapier-make-patterns** (Apache-2.0) — No-code automation democratizes workflow building. Zapier and Make
+- **zcode-delegate** (MIT) — Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly
+- **zendesk-automation** (Apache-2.0) — Automate Zendesk tasks via Rube MCP (Composio): tickets, users, organizations, replies. Always search tools first for current schemas.
+- **zero-trust** (MIT) — Implement zero-trust network architecture. Configure identity-based access,
+- **zhongcao-cover-maker** (MIT-0) — Install and use the official Xiaohongshu Cover Maker package, pinned by digest, for paid hosted work on the Beatra service.
+- **zhongcao-note-copywriter** (MIT-0) — Install and use the official Xiaohongshu Copywriter package, pinned by digest, for paid hosted work on the Beatra service.
+- **zip-filename-encoding-audit** (CC-BY-4.0) — Inspect bounded ZIP central-directory filename bytes for UTF-8 flag errors, Unicode path extra-field conflicts, and decoded-name collisions.
+- **zipai-optimizer** (CC-BY-4.0) — Ultra-dense token optimizer skill for prompt caching, log pruning, AST-based inspection, and minified JSON payloads.
+- **zk-proof-verification-pipeline** (CC-BY-4.0) — Zero-knowledge cryptographic verification pipeline register: proving system, circuit verification keys, public inputs, and gas costs.
+- **zod-validation-expert** (MIT) — Expert in Zod — TypeScript-first schema validation. Covers parsing, custom errors, refinements, type inference, and integration with React Hook Form, Next.js, and tRPC.
+- **zoho-crm-automation** (Apache-2.0) — Automate Zoho CRM tasks via Rube MCP (Composio): create/update records, search contacts, manage leads, and convert leads. Always search tools first for current schemas.
+- **zoom-automation** (Apache-2.0) — Automate Zoom meeting creation, management, recordings, webinars, and participant tracking via Rube MCP (Composio). Always search tools first for current schemas.
+- **zustand-store-ts** (MIT) — Create Zustand stores following established patterns with proper TypeScript types and middleware.
+- **claude-api** (Apache-2.0 (LICENSE.txt in skill folder)) — Build apps with the Claude API or Anthropic SDK. TRIGGER when: code imports `anthropic`/`@anthropic-ai/sdk`/`claude_agent_sdk`, or user asks to use Claude API, Anthropic SDKs, or Agent SDK. DO NOT TRIGGER when: code imp…
+- **ethalys-payment-guard** (MIT (LICENSE in skill folder)) — Enforce spend limits, idempotency keys, and prompt-injection checks before financial transfers, paid API calls, or wallet actions.
+- **kryptera-preflight-guard** (MIT (LICENSE in skill folder)) — Screen untrusted inputs for prompt injection, stop retry loops after 3 attempts, protect secrets, and gate high-impact actions before execution.
+- **last30days** (MIT (LICENSE in skill folder)) — Use for recent news, trending discussions, recommendations or tool-specific prompts from the last 30 days. Compare Reddit, X and web sources, verify dates and cite findings.
+- **loki-mode** (MIT (LICENSE in skill folder)) — Use when asked to build from a product spec or PRD with a multi-agent workflow. Plan one feature, coordinate task ownership, verify acceptance criteria and record continuity.
+- **silent-exchange-swap** (CC-BY-4.0 (LICENSE in skill folder)) — Swap crypto for a user through the Silent.Exchange REST API: quote, confirm, create the swap, show deposit details and track status. Needs a free API key.

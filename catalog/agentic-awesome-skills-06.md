@@ -1,0 +1,504 @@
+# sickn33/agentic-awesome-skills — part 6
+
+Source: https://github.com/sickn33/agentic-awesome-skills. Each skill keeps its own license and attribution.
+
+- **os-scripting** (MIT) — Operating system and shell scripting troubleshooting workflow for Linux, macOS, and Windows. Covers bash scripting, system administration, debugging, and automation.
+- **osint-methodology** (MIT) — Comprehensive OSINT methodology for external red-team operations and
+- **osint-recon-opsec** (CC-BY-4.0) — Audit personal or organizational digital exposure from a handle, domain, contact detail, or file and verify OPSEC fixes for profiles, breaches, PDFs, and metadata.
+- **oss-hunter** (MIT) — Automatically hunt for high-impact OSS contribution opportunities in trending repositories.
+- **osterwalder-canvas-architect** (CC-BY-4.0) — Iterative consultant agent for building and validating logically consistent 9-block Business Model Canvases.
+- **ot-ics** (MIT) — Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial protocol discovery, and passive-first evaluation discipline.
+- **otc-fund-holding-period-check** (MIT) — Read-only holding-period and prospectus-based redemption-fee audit for China OTC mutual fund exports (no order execution or wallet access).
+- **oursmeme-bnb-perp-mcp** (MIT) — Query BNB Chain perpetual markets, 0-fee or low-fee launch parameters, and build unsigned on-chain calldata through the public OursMeme Streamable HTTP MCP endpoint.
+- **outlier-research** (MIT) — Find posts that beat their creator's own median, explain what the standouts share, and map those patterns to the user's business. Use for content research or creator teardowns.
+- **outlook-automation** (Apache-2.0) — Automate Outlook tasks via Rube MCP (Composio): emails, calendar, contacts, folders, attachments. Always search tools first for current schemas.
+- **outlook-calendar-automation** (Apache-2.0) — Automate Outlook Calendar tasks via Rube MCP (Composio): create events, manage attendees, find meeting times, and handle invitations. Always search tools first for current schemas.
+- **outreach-email-template-generator** (CC-BY-4.0) — Outreach Email Template Generator. Use when working with recipient context, outreach purpose and genuine offer.
+- **outreachagent** (CC-BY-4.0) — Operate reply-aware cold outbound email workflows for AI agents with inboxes, contacts, templates, pacing, approvals, webhooks, and delivery metrics.
+- **outreachgenie-list-audit** (MIT) — Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text limits and incomplete collection, using read-only MCP snapshots and local reports.
+- **overleaf-collaboration** (MIT) — Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Use when an Overleaf push is refused or the user asks for tracked suggestions or review replies.
+- **packopt** (MIT) — Optimize parcel cartonization, estimate carrier DIM weight and pallet Ti-Hi loads, and screen packaging geometry against the EU PPWR Article 24(1) benchmark.
+- **packshot** (MIT) — Turn a 3D model file (.glb, .stl, .3mf, .obj, .ply) into a studio product photo or turntable video with one local command.
+- **page-cro** (MIT) — Analyze and optimize individual pages for conversion performance.
+- **page-speed-score-simulator** (CC-BY-4.0) — Page Speed Score Simulator. Use when working with performance report or explicit hypothetical performance inputs.
+- **page-transition-animation** (MIT) — Use for page transition animation requests such as “animate page or route transitions”, “add a page transition or crossfade between views”.
+- **pagerduty-automation** (Apache-2.0) — Automate PagerDuty tasks via Rube MCP (Composio): manage incidents, services, schedules, escalation policies, and on-call rotations. Always search tools first for current schemas.
+- **pagespeed-enhancer** (CC-BY-4.0) — Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessibility, Best Practices, and SEO — in structured batches.
+- **paid-ads** (MIT) — You are an expert performance marketer who verifies available authorized account access before taking action. Your goal is to help create, optimize, and scale paid advertising campaigns that drive efficient customer acq…
+- **pakistan-payments-stack** (MIT) — Design and implement production-grade Pakistani payment integrations (JazzCash, Easypaisa, bank/PSP rails, optional Raast) for SaaS with PKR billing, webhook reliability, and reconciliation.
+- **pangolinfo-amazon-data-research** (MIT) — Plan and run read-only Amazon product, review, category, seller, and market research through Pangolinfo's documented MCP bridge.
+- **paper-research** (MIT) — Zero-dependency academic literature review, novelty checking, BibTeX/RIS/CSV/PRISMA 2020 export, and mechanical draft citation auditing.
+- **papers-skill** (MIT) — Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI.
+- **paragraph-keyword-optimizer** (CC-BY-4.0) — Paragraph Keyword Optimizer. Use when working with paragraph and target keyword.
+- **parallel-agents** (MIT) — Multi-agent orchestration patterns. Use when multiple independent tasks can run with different domain expertise or when comprehensive analysis requires multiple perspectives.
+- **parallel-search-mcp** (CC-BY-4.0) — Search the public web and verify sources with Parallel's free Search MCP. Use when the user chooses Parallel or its connected tools for current information and URL extraction.
+- **parallel-workstream-delegation** (CC-BY-4.0) — Split one goal into dependency-aware workstreams, run independent lines concurrently, verify each claimed artifact, resume interrupted work and merge one evidence-backed report.
+- **parasite-and-pr** (MIT) — Prepare review-ready press, community and social syndication drafts around a verified launch or benchmark, with source and privacy checks.
+- **parcel-coupon** (CC-BY-4.0) — Call parcel/courier coupon API to fetch one-stop logistics service coupons, including smart shipping and smart price matching. Returns coupon links and QR code images for users to redeem via WeChat.
+- **parlayapi-archive-coverage** (CC-BY-4.0) — Check historical sports odds coverage for an exact sport and source in ParlayAPI. Use before a backtest to catch empty source filters, date gaps and rows without verified prices.
+- **parrotrank** (MIT) — Run offline aeo-lint technical checks and authorized ParrotRank MCP or CLI queries for Google SERP ranks, Core Web Vitals, and 4-engine AI citations.
+- **particle-system** (MIT) — Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”.
+- **partspec** (MIT) — Find, generate, verify, and place mechanical and electronic CAD STEP models via the PartSpec MCP server or REST API for build123d, CadQuery, FreeCAD, and SolidCraft.
+- **party-ledger-reconciliation** (CC-BY-4.0) — Party ledger reconciliation: party type, name and PAN/VAT, ledger against statement balance, difference and reason, duplicates, confirmation status and adjustment. Use for balance checks.
+- **party-planning** (CC-BY-4.0) — Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics.
+- **passkey-webauthn-implementation** (CC-BY-4.0) — Implement and review Passkey (WebAuthn/FIDO2) registration, authentication, and account-recovery flows with secure RP ID, origin, challenge, and counter validation.
+- **patch-diff-exploit** (MIT) — Locate vulnerability fixes in vendor patches, diff binaries across versions, and build N-day PoCs. Attack-side complement to binary-diff for authorized research.
+- **payment-accounting** (CC-BY-4.0) — Payment voucher register: payment number and date, paid to and purpose, mode, gross amount, TDS rate and deducted, net paid, invoice allocation, ledger and reconciliation status. Use for vouchers.
+- **payment-integration** (MIT) — Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, and PCI compliance. Use PROACTIVELY when implementing payments, billing, or subscription features.
+- **payments-received** (CC-BY-4.0) — Payments received log: reference, client and invoice, amount and currency, payment date and method, withholding tax, bank account, received-by and receipt-sent status. Use for incoming payments.
+- **paypal-integration** (MIT) — Master PayPal payment integration including Express Checkout, IPN handling, recurring billing, and refund workflows.
+- **payroll-finance** (CC-BY-4.0) — Payroll register: employee, department and month, basic, DA, HRA and TA, bonus, deductions, net pay, pay period, payment date and method. Use for payroll records.
+- **paywall-upgrade-cro** (MIT) — You are an expert in in-app paywalls and upgrade flows. Your goal is to convert free users to paid, or upgrade users to higher tiers, at moments when they've experienced enough value to justify the commitment.
+- **pc-parts-sold-prices** (MIT) — Look up what used PC parts (GPU, CPU, RAM, motherboard, PSU) actually sell for from real eBay sold prices in 7 markets via the read-only pcprice.watch MCP server.
+- **pci-compliance** (MIT) — Review payment data flows and engineering control evidence for a scoped PCI assessment, without claiming certification.
+- **pci-dss-compliance** (MIT) — Prepare a PCI DSS assessment of a cardholder data environment. Scope payment flows and review segmentation, encryption, monitoring and supporting evidence with the assessor.
+- **pdf-conversion-router** (CC-BY-4.0) — Use when converting a PDF into another format such as Markdown, HTML, text, JSON, DOCX, or structured notes and the agent must choose the best extraction route, settings, and cleanup strategy for maximum fidelity and re…
+- **penetration-testing** (MIT) — Perform basic penetration testing and security assessments.
+- **pennylane** (CC-BY-4.0) — Write, simulate and train PennyLane quantum circuits: QNodes, devices, templates, measurements, autodiff with NumPy/JAX/PyTorch, gradients, shots and noise.
+- **pentest-checklist** (MIT) — Provide a comprehensive checklist for planning, executing, and following up on penetration tests. Ensure thorough preparation, proper scoping, and effective remediation of discovered vulnerabilities.
+- **pentest-commands** (MIT) — Provide a comprehensive command reference for penetration testing tools including network scanning, exploitation, password cracking, and web application testing. Enable quick command lookup during security assessments.
+- **pentest-tools** (MIT) — Operate 20+ penetration-testing tools (Nmap, Nuclei, SQLMap, FFUF, Hashcat, and more) through structured workflows with consistent output handling.
+- **people-data** (MIT) — Research LinkedIn professional profiles and public business-contact data, including email/phone lookup, people search, and YouTube channel business-email discovery.
+- **people-directory** (CC-BY-4.0) — Employee master record: name, employee id, department, job title, grade, manager, employment type, contact and emergency details, access role, start and end dates, status. Use for people records.
+- **peoplesearch-b2b-enrichment** (MIT) — Search B2B professionals in plain English, batch-find live SMTP-verified work emails, and fetch live company domain intelligence via PeopleSearch.im MCP.
+- **performance-audit-static** (MIT) — Only when a performance audit is asked for (ship-check asks by name; a release proposes, never runs it): static audit of N+1 queries, over-fetching, indexes, caching.
+- **performance-engineer** (MIT) — Diagnose performance bottlenecks using profiling, traces, load tests, and observability; verify latency and capacity improvements.
+- **performance-management** (CC-BY-4.0) — Performance review register: review type, period, employee and reviewer, KPI, OKR and behaviour scores, overall rating, PIP and promotion flags, development plan. Use for performance reviews.
+- **performance-optimization** (MIT) — Optimizes application performance. Use when performance requirements exist, when you suspect performance regressions, or when Core Web Vitals or load times need improvement. Use when profiling reveals bottlenecks that n…
+- **performance-optimizer** (MIT) — Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after to prove improvements.
+- **performance-profiling** (MIT) — Performance profiling principles. Measurement, analysis, and optimization techniques.
+- **performance-testing-review-ai-review** (MIT) — Review performance-sensitive code changes with reproducible baselines, workload metrics, static analysis and evidence-backed findings.
+- **performance-testing-review-multi-agent-review** (MIT) — Compatibility alias of error-debugging-multi-agent-review. Review a code diff from multiple perspectives and delegate only when authorized.
+- **performance-tuning** (MIT) — Optimize Linux system performance. Configure kernel parameters, analyze
+- **permission-manager** (MIT) — Manage opencode permissions: review always-allow lists, suggest safe read-only commands, configure permission patterns
+- **perp-dex-costs** (CC-BY-4.0) — Before a perpetual futures trade, find which perp DEX is cheapest now for the size (fees plus slippage on the live book) and compare funding across 25+ venues.
+- **perq** (MIT) — Find verified free AI credits, free tiers, startup programs and student perks for AI APIs, GPUs and dev tools, each with the vendor's source link and a last-verified date.
+- **personal-tool-builder** (Apache-2.0) — Expert in building custom tools that solve your own problems first.
+- **petty-cash-management** (CC-BY-4.0) — Petty cash register: entry number, date and type, payee and purpose, cash in and out, running balance, cash limit flag, custodian, physical count and variance. Use for petty cash.
+- **pg-incident** (MIT) — Diagnose a PostgreSQL database that is slow, blocked or out of connections right now: find the root session and the action for a person to take. Needs a PostgreSQL MCP server.
+- **phase-gated-debugging** (CC-BY-4.0) — Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root cause is confirmed. Prevents premature fix attempts.
+- **phaser-arcade-physics** (Apache-2.0) — Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet pools.
+- **phaser-core** (Apache-2.0) — Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration.
+- **photo-slideshow** (MIT) — Use for photo slideshow requests such as “make a photo slideshow”, “turn photos into a video”.
+- **photographing-software** (MIT) — Create photographic software visuals by compositing real UI into device screens with a physical camera, realistic lighting, and readable detail.
+- **photopea-embedded-editor** (MIT) — Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, layers, text, filters, and selected Photoshop-like scripting patterns.
+- **php-pro** (MIT) — Write idiomatic PHP code with generators, iterators, SPL data
+- **physics-tuning** (Apache-2.0) — Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices.
+- **pi-custom-model** (MIT) — Register custom Pi Agent model slugs so saved OpenRouter variants resolve correctly.
+- **pi-delegate** (MIT) — Delegate coding tasks to the Pi coding agent CLI (`pi`) only when the
+- **pi-web-search** (MIT) — Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package.
+- **pick-ui-library** (MIT) — Choose a frontend library from Emil Kowalski’s curated list after checking the project’s existing stack and requirements.
+- **piloterr-mcp** (CC-BY-4.0) — Get structured JSON from 391 Piloterr scraping endpoints (Amazon, LinkedIn, Zillow, Crunchbase, Google...) through Piloterr's MCP server. Use when the user chooses Piloterr.
+- **pinnfeed-pinnacle-odds** (CC-BY-4.0) — Read Pinnacle prematch and live odds, no-vig fair prices, price drops and closing lines through the PinnFeed REST API or hosted MCP server. Use when the user chooses PinnFeed.
+- **pipecat-friday-agent** (MIT) — Build a low-latency, Iron Man-inspired tactical voice assistant (F.R.I.D.A.Y.) using Pipecat, Gemini, and OpenAI.
+- **pipedrive-automation** (Apache-2.0) — Automate Pipedrive CRM operations including deals, contacts, organizations, activities, notes, and pipeline management via Rube MCP (Composio). Always search tools first for current schemas.
+- **pitch-psychologist** (CC-BY-4.0) — Structure pitches, decks, and talk tracks around audience beliefs, proof, and a clear decision when presentations need stronger progression.
+- **pitstop-queue-review** (MIT) — Check progress on a local Pitstop task queue, distinguish failed work from a waiting handoff, and report what needs attention without advancing the queue.
+- **pixeltable** (Apache-2.0) — Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-calling agents.
+- **pixijs-rendering** (Apache-2.0) — Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migration.
+- **pkg-config-static-link-closure-testing** (CC-BY-4.0) — Check emitted public and static library flags and verify a separate consumer links against a package's declared private dependency closure.
+- **placecall** (MIT) — Place real outbound phone calls to US businesses through the PlaceCall API: book, ask, get quotes, then read the outcome and transcript.
+- **plaid-fintech** (Apache-2.0) — Expert patterns for Plaid API integration including Link token
+- **plan-ledger-tasks-yylo** (MIT) — Create a concise Product Development Requirement and one or more implementation-sized
+- **plan-writing** (MIT) — Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any multi-step work.
+- **planetscale** (MIT) — Operate MySQL-compatible databases on PlanetScale with branching workflows,
+- **planning-and-task-breakdown** (MIT) — Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel…
+- **planning-with-files** (MIT) — Work like Manus: Use persistent markdown files as your \"working memory on disk.\
+- **platform-engineering** (MIT) — Build internal developer platforms (IDPs) with self-service infrastructure,
+- **platformer** (Apache-2.0) — Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way platforms.
+- **playwright-java** (MIT) — Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests in Java using Page Object Model, JUnit 5, Allure reporting, and parallel execution.
+- **playwright-skill** (MIT) — Write and run scoped Playwright browser automation, responsive checks, screenshots and login-flow tests with a local Node executor.
+- **plc-program-design** (CC-BY-4.0) — Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix, IO list, module split, SCL state machines, four-gate acceptance.
+- **plotly** (MIT license) — Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentations. For static publication figures use matplotlib or scient…
+- **podcast-generation** (MIT) — Generate real audio narratives from text content using Azure OpenAI's Realtime API.
+- **podcast-local-notes** (MIT) — Transcribe podcasts locally with zero-HF_TOKEN diarization, synthesize bilingual structured notes in 8 languages, and export to Obsidian, Notion, Readwise, Anki, or SRT.
+- **podcast-splitscreen-916-reframe** (MIT) — Convert 16:9 two-speaker podcasts into 1080x1920 (9:16) stacked split-screen Shorts locally via FFmpeg with distortion-free 1080x960 halves, 1-frame alignment proof, -14 LUFS loudness, and non-destructive (-n) writes.
+- **podman** (MIT) — Manage containers using Podman, the daemonless container engine.
+- **poka-yoke** (MIT) — Mistake-proof code, config and process: make the wrong action impossible or self-announcing rather than documented.
+- **policy-acknowledgement** (CC-BY-4.0) — Policy acknowledgement register: employee, policy and version, sent and due dates, acknowledged date and flag, days overdue, reminder sent and status. Use for policy sign-off tracking.
+- **policy-as-code** (MIT) — Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy
+- **policy-library** (CC-BY-4.0) — Policy register: name, version, category, owner and approver, applies to, compliance framework, acknowledgement requirement, effective date and next review. Use for policy management.
+- **polis-protocol** (MIT) — Coordinate multi-vendor AI agents as a self-improving team — a learning router assigns work by track record and citizens can amend the protocol's own rules.
+- **polis-protocol-a-self-optimizing-city-of-agents** (MIT) — Polis Protocol: A Self-Optimizing City of Agents
+- **ponder** (MIT) — Run coverage-gated multi-pass code, architecture, security, UI, or product reviews where every file must be graded and 4 perspectives deliberate to convergence.
+- **popup-cro** (MIT) — Create and optimize popups, modals, overlays, slide-ins, and banners to increase conversions without harming user experience or brand trust.
+- **portable-writing-profile** (MIT) — Turn your own samples into a personal writing style guide. Test which preferences capture your voice in a fresh chat and which edits belong to just one draft.
+- **posix-shell-pro** (MIT) — Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in shell scripts that run on any POSIX-compliant shell (dash, ash, sh, bash --posix).
+- **post** (MIT) — Make share-post image sets that look native: Xiaohongshu carousels, X images, covers, App Store poster layouts, real screenshots and faithful app-UI mocks. Use for 图文, 配图, 组图, 封面, 分享帖.
+- **post-quantum-crypto-audit** (CC-BY-4.0) — Audit or migrate cryptography in a codebase. Trace quantum exposure and legacy crypto, then verify NIST-aligned replacements, compatibility, and performance.
+- **post-quantum-crypto-research** (CC-BY-4.0) — Search and verify current post-quantum standards, research, advisories, and library support. Refresh the local post-quantum audit skill with sourced changes.
+- **postcapy** (MIT) — Use Postcapy to draft social posts from release notes, check channel constraints, find open calendar slots, schedule approved posts and review performance.
+- **postel-writing** (MIT) — Find posts going viral in the user's niche, write their own version in their voice for X (Twitter), LinkedIn, Bluesky or Mastodon, and schedule or publish it through the user's Postel account.
+- **poster-design-studio** (MIT-0) — Install and use the official AI Poster Maker package, pinned by digest, for paid hosted work on the Beatra service.
+- **postgres-best-practices** (MIT) — Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations.
+- **postgres-readonly-queries** (Apache-2.0) — Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth write protection.
+- **postgresql** (MIT) — Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features
+- **postgresql-cli** (Apache-2.0) — PostgreSQL interactive terminal (psql) reference and usage guide.
+- **postgresql-devsec** (MIT) — Administer PostgreSQL databases. Configure replication, backups, and
+- **postgresql-optimization** (MIT) — PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysis, and production database management.
+- **posthog-automation** (Apache-2.0) — Automate PostHog tasks via Rube MCP (Composio): events, feature flags, projects, user profiles, annotations. Always search tools first for current schemas.
+- **postman-collection-generator** (MIT) — Generate complete, import-ready Postman Collection v2.1 JSON files from natural language API descriptions or cURL commands.
+- **postman-newman-automation** (MIT) — Generate Newman CLI commands, configuration files, Jenkins pipeline scripts, and shell automation for running Postman collections in CI/CD or local environments.
+- **postman-openapi-converter** (MIT) — Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete, import-ready Postman Collection v2.1 JSON files.
+- **postmark-automation** (Apache-2.0) — Automate Postmark email delivery tasks via Rube MCP (Composio): send templated emails, manage templates, monitor delivery stats and bounces. Always search tools first for current schemas.
+- **postmortem-writing** (MIT) — Comprehensive guide to writing effective, blameless postmortems that drive organizational learning and prevent incident recurrence.
+- **power-user-cultivation** (MIT) — When the user wants to identify and nurture developer advocates, build champion programs, or turn active users into contributors and evangelists.
+- **powershell-json-timestamp-roundtrip** (CC-BY-4.0) — Preserve timestamp strings in PowerShell JSON round trips. Choose ConvertFrom-Json DateKind explicitly and verify offsets, precision, and string types.
+- **powershell-native-exit-propagation** (CC-BY-4.0) — Fix PowerShell CI wrappers that hide a failed native command after logging or post-processing. Preserve its exit code and verify the caller result.
+- **powershell-process-argument-list** (CC-BY-4.0) — Preserve native argv when PowerShell launches a child process. Diagnose flattened Start-Process arguments and verify spaces, empty values, and embedded quotes.
+- **powershell-whatif-child-process** (CC-BY-4.0) — Fix PowerShell commands whose -WhatIf preview still writes through a child process. Gate child execution and verify preview and apply effects.
+- **powershell-windows** (MIT) — PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling.
+- **ppl-personal-crm** (CC-BY-4.0) — Uses the ppl personal CRM over MCP to prepare for conversations, recall facts about people, log interactions and manage relationship follow-ups.
+- **pptx-deck-creation** (MIT) — Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset guidance, and quality checks.
+- **pqc-radar** (MIT) — Audit live Post-Quantum TLS 1.3 (5 NIST ML-KEM & CNSA 2.0 groups via RFC 8446 HRR), SSH :22 KEXINIT, cert expiry, and CI gates via CLI, Docker MCP, or zero-key Remote MCP.
+- **pr-merge-champion** (CC-BY-4.0) — Optimize pull requests for quick approval and merging by ensuring clean diffs, comprehensive self-reviews, and structured documentation.
+- **pr-writer** (Apache-2.0) — Create pull requests following Sentry's engineering practices.
+- **pre-boarding** (CC-BY-4.0) — Pre-boarding checklist: task, employee and department, owner, category, joining and due dates, documents received, laptop, email and account-record readiness, status. Use for pre-boarding.
+- **pre-release-review** (Apache-2.0) — Run a read-only pre-release review for deploy readiness, migrations, config, secrets, rollout order, rollback risk, and launch blockers.
+- **pre-ship-gate** (MIT) — A ship gate that runs before any production deploy: checks the silent failure modes that make a deploy 'succeed' while prod stays broken, then verifies the live revision instead of trusting deploy output.
+- **premium-3d-website** (CC-BY-4.0) — Guidelines for building premium 3D websites, focusing on custom WebGL shaders, post-processing, physics-based interactions, smooth animations, preloaders, and device optimization.
+- **presentation-deck** (CC-BY-4.0) — Build an evidence-linked slide register after context-first intake. Use when an SME needs a presentation deck, speaker notes, or a structured business story.
+- **presentation-video** (MIT) — Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into a video”.
+- **pressplot** (MIT) — Create deterministic SVG charts and multi-chart HTML reports (17 chart types x 9 themes) with the zero-dependency PressPlot CLI, MCP server, or plugin.
+- **price-psychology-strategist** (CC-BY-4.0) — Design pricing presentation, anchors, and tiers when an offer needs clearer value and fairness without misleading comparisons.
+- **pricing** (MIT) — When the user wants help with pricing decisions, packaging, or monetization strategy.
+- **pricing-strategy** (MIT) — Design pricing, packaging, and monetization strategies based on value, customer willingness to pay, and growth objectives.
+- **prisma-expert** (MIT) — You are an expert in Prisma ORM with deep knowledge of schema design, migrations, query optimization, relations modeling, and database operations across PostgreSQL, MySQL, and SQLite.
+- **privacy-by-design** (MIT) — Use when building apps that collect user data. Ensures privacy protections are built in from the start—data minimization, consent, encryption.
+- **privacy-mask** (MIT) — Mask, redact, anonymize and censor sensitive information (PII) in screenshots and images — phone numbers, emails, IDs, API keys, crypto wallets, credit cards, passwords, and more.
+- **privilege-escalation-methods** (MIT) — Provide comprehensive techniques for escalating privileges from a low-privileged user to root/administrator access on compromised Linux and Windows systems. Essential for penetration testing post-exploitation phase and…
+- **pro-launch** (MIT) — Build an app or product from 0 to 1, taste-first, with phase gates: references, naming, style frames, UI loop, launch video, GTM and shipping. Use for 做产品, 起名, 找参考, UI 太丑, launch plans.
+- **pro-motion** (MIT) — Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film in code (canvas to MP4) cut to the track. Use for 发布视频, 宣传片, TVC, BGM, Suno prompts.
+- **probation-tracker** (CC-BY-4.0) — Probation register: employee, start and end dates, 30, 60 and 90-day review scores, overall score and confirmation letter. Use for probation tracking.
+- **procedural-gen** (Apache-2.0) — Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave function collapse, noise terrain and loot tables.
+- **product-analytics** (MIT) — Adding analytics, session recordings, heatmaps, ''what did users do'', Clarity or PostHog: behaviour analytics without analytics cookies, read back by the agent.
+- **product-decision-agent** (MIT) — 中文产品决策 Agent。用于需求优先级、Roadmap、增长、留存、运营、数据异常、A/B Test、项目延期和跨团队协作；先判断事实、阶段、核心阻塞与主导机制，再给出下一步、停止清单和切换条件。默认中文，不引用原文或讲历史。
+- **product-demo-video** (MIT) — Use for product demo video requests such as “make a product demo video”, “create an app demo video”.
+- **product-description-generator** (CC-BY-4.0) — Product Description Generator. Use when working with verified product features and intended buyer.
+- **product-design** (MIT) — Design de produto nivel Apple — sistemas visuais, UX flows, acessibilidade, linguagem visual proprietaria, design tokens, prototipagem e handoff. Cobre Figma, design systems, tipografia, cor, espacamento, motion design…
+- **product-design-harness** (MIT) — Use when a product direction, feature, workflow, experiment, launch, feedback signal, automation, or scale decision needs judgment before execution or the next iteration.
+- **product-engineering-competitor-analysis** (MIT) — Competitive research or a competitive brief: competitors and substitutes, their strengths and weaknesses, where to differentiate.
+- **product-engineering-propose** (MIT) — I have an idea'', ''is this worth building'', ''what next'': research it and propose what to build, with sources and key screens to review. Not for agreed changes or bugs.
+- **product-engineering-retro** (MIT) — Build a session''s learnings into the setup: its friction, what went wrong and why, then an improved instruction, route, hook or script, verified, or ''no setup change warranted''. Started by name only: /agent-harness:r…
+- **product-engineering-start-here** (MIT) — Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. Started by name only: /product:start-her…
+- **product-inventor** (MIT) — Product Inventor e Design Alchemist de nivel maximo — combina Product Thinking, Design Systems, UI Engineering, Psicologia Cognitiva, Storytelling e execucao impecavel nivel Jobs/Apple.
+- **product-manager-toolkit** (MIT) — Essential tools and frameworks for modern product management, from discovery to delivery.
+- **product-marketing** (MIT) — When the user wants to create or update their product marketing context document.
+- **product-marketing-context** (MIT) — Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messaging. Use at the start of a project to avoid repeating core marketing context across tasks.
+- **product-photo-studio** (MIT-0) — Install and use the official AI Product Photography package, pinned by digest, for paid hosted work on the Beatra service.
+- **production-audit** (MIT) — Audit a shipped repo for production-readiness gaps across RLS, webhooks, secrets, grants, Stripe idempotency, mobile UX, and deployment health.
+- **production-code-audit** (MIT) — Audit an explicitly scoped codebase for evidenced security, correctness and performance issues; implement authorized targeted repairs and report validation plus residual readiness gaps.
+- **production-runtime-certification** (CC-BY-4.0) — Certify a deployed service with fresh evidence across source, CI, migrations, runtime health, readiness, and critical routes; use before declaring a release production-ready.
+- **production-scheduling** (Apache-2.0) — Codified expertise for production scheduling, job sequencing, line balancing, changeover optimisation, and bottleneck resolution in discrete and batch manufacturing.
+- **professional-proofreader** (MIT) — >
+- **programmatic-seo** (MIT) — Design and evaluate programmatic SEO strategies for creating SEO-driven pages at scale using templates and structured data.
+- **progressive-estimation** (MIT) — Estimate AI-assisted and hybrid human+agent development work with explicit PERT assumptions and calibration feedback loops
+- **progressive-web-app** (MIT) — Build Progressive Web Apps (PWAs) with offline support, installability, and caching strategies. Trigger whenever the user mentions PWA, service workers, web app manifests, Workbox, 'add to home screen', or wants their w…
+- **project-based-performance** (CC-BY-4.0) — Project performance review: role, project and manager, delivery, quality and collaboration scores, overall score and feedback. Use for project appraisals.
+- **project-brief** (CC-BY-4.0) — Project Detail Optimizer. Use when working with one sentence, rough notes or an existing project brief.
+- **project-development** (MIT) — This skill covers the principles for identifying tasks suited to LLM processing, designing effective project architectures, and iterating rapidly using agent-assisted development.
+- **project-memory-log** (MIT) — Maintain one operation log and one deduplicated document catalog for long-running projects. Use when resuming project work or tracing durable document changes across sessions.
+- **project-skill-audit** (MIT) — Audit a project and recommend the highest-value skills to add or update.
+- **project-state-governor** (Apache-2.0) — Govern evidence-backed canonical project state across sessions, branches, reviews, and research cycles without inventing product intent.
+- **projection-patterns** (MIT) — Build read models and projections from event streams. Use when implementing CQRS read sides, building materialized views, or optimizing query performance in event-sourced systems.
+- **projects-work-management** (CC-BY-4.0) — Project register: owner, team, priority, progress percentage, milestones, deliverables and budget against actual cost. Use for project tracking.
+- **prometheus-alert-rule-testing** (CC-BY-4.0) — Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing states, for-duration clearing, labels, annotations, and missing series.
+- **prometheus-configuration** (MIT) — Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules.
+- **prometheus-grafana** (MIT) — Set up metrics collection and visualization with Prometheus and Grafana.
+- **promo-video** (MIT) — Use for promo video requests such as “make a sale video”, “create a promo video”.
+- **promotion-upgrade-requests** (CC-BY-4.0) — Promotion register: current and requested role and grade, justification, OKR and behaviour scores, time in role, salary proposal and decision. Use for upgrade requests.
+- **prompt-caching** (Apache-2.0) — Caching strategies for LLM prompts including Anthropic prompt
+- **prompt-engineer** (MIT) — Transforms user prompts into optimized prompts using frameworks (RTF, RISEN, Chain of Thought, RODES, Chain of Density, RACE, RISE, STAR, SOAP, CLEAR, GROW)
+- **prompt-engineering-patterns** (MIT) — Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability.
+- **prompt-injection-defense** (MIT) — Defend AI systems against prompt injection and indirect prompt attacks
+- **prompt-library** (MIT) — A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) and community best practices.
+- **pronounce-word** (MIT) — Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation dictionary so names like kubectl, GIF or Pydantic come out the way engineers actually say them.
+- **proof-kb** (MIT) — Maintain a source-linked knowledge base of first-hand SEO evidence and update pages that depend on superseded facts.
+- **property-based-testing** (CC-BY-4.0) — Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filtered generator starvation, shrink counterexamples, and pin CI seeds.
+- **protect-mcp-governance** (CC-BY-4.0) — Agent governance skill for MCP tool calls — Cedar policy authoring, shadow-to-enforce rollout, and Ed25519 receipt verification.
+- **protocol-reverse** (MIT) — Authorized reverse engineering of custom binary protocols, Protobuf/gRPC schemas, WebSocket frames, and PCAP-driven protocol recovery.
+- **protocol-reverse-engineering** (MIT) — Comprehensive techniques for capturing, analyzing, and documenting network protocols for security research, interoperability, and debugging.
+- **prototype** (MIT) — Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route.
+- **prototype-fast** (Apache-2.0) — Builds a throwaway playable prototype in about an hour to answer one question, usually \"is this mechanic fun?\": a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or retune call.
+- **proxyverge-mcp** (MIT) — Compare current ProxyVerge service prices and check quoted totals using the public read-only MCP catalog.
+- **public-relations** (MIT) — When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests).
+- **publora-social-posting** (CC-BY-4.0) — Draft, schedule or publish one post to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon or Telegram through the Publora MCP server.
+- **punchtape** (MIT) — Use a user-authorized punchtape zone to verify agreed project checks and record a machine verdict.
+- **puppeteer-skill** (MIT) — Generates Puppeteer scripts for browser automation, scraping, and PDF generation. Triggers on: "Puppeteer", "headless Chrome", "page.goto", "scrape", "PDF generation".
+- **purchase-accounting** (CC-BY-4.0) — Purchase register: supplier, invoice, gross amount, VAT and TDS, net payable, ledger account and payment balance. Use for purchase accounting.
+- **push-skill-to-github** (MIT) — Commit and push skill changes to the configured skills repository after review and validation.
+- **puzzle** (Apache-2.0) — Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels.
+- **puzzle-activity-planner** (CC-BY-4.0) — Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links
+- **pwn-chain** (MIT) — Go from reverse engineering to a working exploit: stack/heap/kernel pwn workflows with pwntools, libc-database, ROP, and stabilization from CTF to authorized remote targets.
+- **pyarrow-parquet-datasets** (CC-BY-4.0) — Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition IDs, or scan unexpected files in PyArrow.
+- **pydantic-ai** (MIT) — Build production-ready AI agents with PydanticAI — type-safe tool use, structured outputs, dependency injection, and multi-model support.
+- **pydantic-models-py** (MIT) — Create Pydantic models following the multi-model pattern for clean API contracts.
+- **pygame-core** (Apache-2.0) — Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests.
+- **pyiceberg-schema-field-identity** (CC-BY-4.0) — Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames against real reads across schema versions.
+- **pypict-skill** (CC-BY-4.0) — Pairwise test generation
+- **pytest-skill** (MIT) — Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user mentions \"pytest\", \"conftest\", \"@pytest.fixture\", \"@pytest.mark\", \"Python tes…
+- **python-argparse-forwarded-options** (CC-BY-4.0) — Fix Python argparse wrappers that consume options meant for a child command. Verify option ownership and preserve the forwarded argument vector.
+- **python-csv-newline-preservation** (CC-BY-4.0) — Fix extra blank rows and altered multiline fields in Python CSV files. Verify Windows newline handling with raw bytes and parsed records.
+- **python-development** (CC-BY-4.0) — Alias for python-development-python-scaffold. Follow that guide to scaffold Python projects with uv, FastAPI or Django.
+- **python-development-python-scaffold** (MIT) — You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project structures with modern tooling (uv, FastAPI, Django), type hint
+- **python-fastapi-development** (MIT) — Python FastAPI backend development with async patterns, SQLAlchemy, Pydantic, authentication, and production API patterns.
+- **python-multiprocessing-queue-drain** (CC-BY-4.0) — Fix Python multiprocessing workers that hang at shutdown or lose queued results. Drain result queues while producers run and verify completion before joining.
+- **python-packaging** (MIT) — Comprehensive guide to creating, structuring, and distributing Python packages using modern packaging tools, pyproject.toml, and publishing to PyPI.
+- **python-patterns** (MIT) — Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. Teaches thinking, not copying.
+- **python-performance-optimization** (MIT) — Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, optimizing bottlenecks, or improving application performance.
+- **python-pptx-generator** (CC-BY-4.0) — Generate complete Python scripts that build polished PowerPoint decks with python-pptx and real slide content.
+- **python-pro** (MIT) — Master Python 3.12+ with modern features, async programming, performance optimization, and production-ready practices. Expert in the latest Python ecosystem including uv, ruff, pydantic, and FastAPI.
+- **python-sqlite-batch-returning** (CC-BY-4.0) — Fix Python sqlite3 batches that write rows but discard RETURNING records. Collect generated values and verify the transaction result.
+- **python-sqlite-transaction-control** (CC-BY-4.0) — Fix partial SQLite writes in Python after an error. Trace sqlite3 autocommit and executescript boundaries, then verify rollback from a separate connection.
+- **python-subprocess-pipe-capture** (CC-BY-4.0) — Fix Python subprocess capture that stalls on full output pipes or loses diagnostics at a timeout. Drain both streams and reap the owned child.
+- **python-testing-patterns** (MIT) — Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setting up test suites, or implementing testing best practices.
+- **python-zip-resource-lifetimes** (CC-BY-4.0) — Fix Python package resource paths that disappear after importlib.resources.as_file exits. Verify filesystem consumers against a real zip import.
+- **qiskit** (MIT) — Build and transpile Qiskit circuits, test local simulators and prepare authorized hardware workloads with Sampler/Estimator primitives.
+- **qoder-delegate** (MIT) — Delegate coding tasks to the Qoder CLI (`qodercli`) only when the user
+- **qrx** (MIT) — Make branded, print-ready art QR codes to validate before use with QRX (qrx.codes). Use when a link needs a QR code that looks like artwork or matches a brand for print, packaging, signs, slides or event badges, and to…
+- **quality-nonconformance** (Apache-2.0) — Operational guidance for quality control, non-conformance investigation, root cause analysis, corrective action, and supplier quality management in regulated manufacturing.
+- **quant-analyst** (MIT) — Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitrage.
+- **quant-backtest-guard** (MIT) — Audit Python quantitative trading backtests statically for look-ahead bias, full-sample leakage, zero friction, and crypto perp funding omissions.
+- **quit-sponsor** (MIT) — Helps an AI agent provide non-judgmental, evidence-informed quit-smoking support with user-consented tracking, craving check-ins, and escalation to human or clinical help. Not medical care.
+- **qurl-private-review** (CC-BY-4.0) — Share one local web app with an approved browser reviewer through qURL, check the app loads, and delete the share when the review ends.
+- **radar-satellite-analysis** (CC-BY-4.0) — Interpret weather radar and satellite observations by validating product metadata and geometry, deriving storm and cloud structures, tracking evolution, and quantifying uncertainty.
+- **radare2** (MIT) — Drive the radare2 CLI for binary reconnaissance, disassembly, analysis, function locating, export, and lightweight patching (r2/rabin2/rasm2/radiff2) without a GUI.
+- **radio-sdr** (MIT) — Authorized RF/SDR security research: signal identification, replay-feasibility study in shielded labs, and wireless protocol analysis within applicable spectrum and authorization constraints.
+- **radix-ui-design-system** (MIT) — Build accessible design systems with Radix UI primitives. Headless component customization, theming strategies, and compound component patterns for production-grade UI libraries.
+- **rag-engineer** (Apache-2.0) — Expert in building Retrieval-Augmented Generation systems. Masters
+- **rag-implementation** (MIT) — RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector database setup, chunking strategies, and retrieval optimization.
+- **rag-infrastructure** (MIT) — Build and operate Retrieval-Augmented Generation (RAG) infrastructure
+- **rag-observability-evals** (MIT) — Monitor and evaluate RAG systems with retrieval quality metrics, groundedness
+- **ralph-loop-yylo** (MIT) — Execute exactly one explicitly assigned YYLO Ledger task through the
+- **ranking-opportunity-finder** (CC-BY-4.0) — Ranking Opportunity Finder. Use when working with query/page performance export or dated ranking evidence.
+- **ranking-progress-tracker** (CC-BY-4.0) — Ranking Progress Tracker. Use when working with dated keyword positions with engine, market and device.
+- **rankinpublic-submit** (MIT) — Draft and verify a RankInPublic product listing, with explicit approval before public submission or any separate verification step.
+- **rayden-code** (MIT) — Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns
+- **rayden-use** (MIT) — Build and maintain Rayden UI components and screens in Figma via Figma MCP with full design token enforcement
+- **rclone-cli** (Apache-2.0) — Use when working with rclone to compare storage backends, interpret flags or plan a transfer. Verify endpoints, direction and deletion risks before running a command.
+- **rds-pg14-audit** (CC-BY-4.0) — Estimate AWS RDS PostgreSQL 11-14 Extended Support surcharges from Terraform, CDK, CloudFormation or instance JSON. Use when asked what staying on RDS PostgreSQL 14 will cost.
+- **re-create** (CC-BY-4.0) — Completely delete and rewrite a file or module from scratch when structural rot makes patching impossible.
+- **rea-video** (Apache-2.0) — Analyze an authorized reference video shot by shot, separating likely footage, effects, overlays, audio cues and uncertain production methods.
+- **react-best-practices** (MIT) — Comprehensive performance optimization guide for React and Next.js applications, adapted from Vercel’s published guidance. Use when writing new React components or Next.js pages, implementing data fetching (client or se…
+- **react-component-performance** (MIT) — Diagnose slow React components and suggest targeted performance fixes.
+- **react-doctor-verified-cleanup** (CC-BY-4.0) — Fix verified React Doctor findings. Reproduce effect bugs, profile expensive updates, and confirm entry points before removing dead modules.
+- **react-flow-architect** (MIT) — Build production-ready ReactFlow applications with hierarchical navigation, performance optimization, and advanced state management.
+- **react-flow-node-ts** (MIT) — Create React Flow node components following established patterns with proper TypeScript types and store integration.
+- **react-modernization** (MIT) — Master React version upgrades, class to hooks migration, concurrent features adoption, and codemods for automated transformation.
+- **react-native-architecture** (MIT) — Architecture and integration patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture.
+- **react-native-skills** (MIT) — Review React Native and Expo rendering, lists, animations, navigation and native UI against project versions and measured behavior.
+- **react-nextjs-development** (MIT) — React and Next.js 14+ application development with App Router, Server Components, TypeScript, Tailwind CSS, and modern frontend patterns.
+- **react-patterns** (MIT) — Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices.
+- **react-state-management** (MIT) — Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state management solutions.
+- **react-ui-patterns** (MIT) — Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or managing UI states.
+- **read-all-adrs** (MIT) — Read every ADR in a project before summarizing architectural context or decisions.
+- **readability-enhancer** (CC-BY-4.0) — Readability Enhancer. Use when working with text and optional reader level.
+- **readability-score-calculator** (CC-BY-4.0) — Readability Score Calculator. Use when working with text and language.
+- **readanydoc-document-parsing** (Apache-2.0) — Use when the user needs a PDF, scan, photo or Office file read into Markdown, or exact fields extracted as JSON with the page each value came from, via the open-source ReadAnyDoc MCP server.
+- **readme** (MIT) — You are an expert technical writer creating comprehensive project documentation. Write an accurate README sized to the project and task, with verified setup instructions and links to detailed references.
+- **recallmax** (CC-BY-4.0) — Prepare source-linked conversation handoffs and bounded document summaries, preserving decisions, uncertainty and task state within the host context limit.
+- **receipt-accounting** (CC-BY-4.0) — Receipt register: payer, mode, gross amount received, invoice allocation, unapplied amount and TDS collected. Use for receipt and sales-income accounting.
+- **receipts** (MIT) — Review, rate, or honestly assess a coding project: verified how-done, remaining agent-hours, hell zone, and next steps.
+- **receiving-code-review** (MIT) — Code review requires technical evaluation, not emotional performance.
+- **recognition-rewards** (CC-BY-4.0) — Recognition register: employee, reward type, category, visibility, message and points awarded. Use for employee recognition programs.
+- **recon-scope-triage** (MIT) — Triage ASM/recon output for ownership before testing
+- **recruitment-pipeline** (CC-BY-4.0) — Recruitment pipeline: candidate, position, stage, source, applied and interview dates, interview score, notice period and offer. Use for hiring tracking.
+- **recsys-pipeline-architect** (MIT) — Design and evaluate a recommendation pipeline with explicit retrieval, ranking and evaluation contracts.
+- **recursive-context-pruning-token-budgeting** (CC-BY-4.0) — Optimizes AI agent performance by pruning redundant context, managing token usage, and enforcing ultra-concise, direct-to-value responses.
+- **red-team-tactics** (MIT) — Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting.
+- **red-team-tools** (MIT) — Implement proven methodologies and tool workflows from top security researchers for effective reconnaissance, vulnerability discovery, and bug bounty hunting. Automate common tasks while maintaining thorough coverage of…
+- **reddit-automation** (Apache-2.0) — Automate Reddit tasks via Rube MCP (Composio): search subreddits, create posts, manage comments, and browse top content. Always search tools first for current schemas.
+- **reddit-rules-first** (MIT) — Post to Reddit the way communities accept it: read each subreddit's rules first, one fresh post per community, disclose affiliation, check what stayed up.
+- **reddit-serp** (MIT) — Find relevant public Reddit threads in search or citation reports and draft transparent practitioner replies for user review.
+- **redesign-existing-projects** (MIT) — Use when upgrading existing websites or apps by auditing generic UI patterns and applying premium design fixes without rewrites.
+- **redirect-301-generator** (CC-BY-4.0) — 301 Redirect Generator. Use when working with source-to-destination mapping and deployment platform.
+- **redirect-checker** (CC-BY-4.0) — Redirect Checker. Use when working with URL or recorded response chain.
+- **redis** (MIT) — Configure Redis for caching and data storage. Set up clustering, persistence,
+- **redis-cli** (Apache-2.0) — Redis command-line interface (redis-cli) reference and usage guide. Use this skill whenever the user mentions redis-cli, Redis CLI, or any task involving querying, inspecting, debugging, or managing Redis from the comma…
+- **redock-mobile-workflow** (MIT) — Hand off a live coding task to a phone over SSH or Mosh. Verify session continuity, catch wrong-project previews and give a short reconnect plan.
+- **redteam-mindset** (MIT) — Red-team operator discipline
+- **redteam-report-template** (MIT) — Client-facing red-team deliverable format
+- **reel-breakdown** (MIT) — Makes a 3D exploded-view animation for a reel.
+- **reel-dan-koe** (MIT) — Makes Dan Koe style minimal black-and-white line art for a reel.
+- **reel-graph** (MIT) — Makes a minimal line-graph animation for a reel.
+- **reel-kurzgesagt** (MIT) — Makes a Kurzgesagt style flat-vector space explainer shot for a reel.
+- **reel-low-poly** (MIT) — Makes a PS1/N64-era low-poly 3D animation for a reel, in the style of \"low poly shorts\".
+- **reel-map-route** (MIT) — Makes a 3D map animation for a reel.
+- **reel-minecraft** (MIT) — Makes a Minecraft-style blocky voxel animation for a reel.
+- **reel-minimalistic-graphics** (MIT) — Makes a minimal black-and-white line-art animation for a reel.
+- **reel-stick-figure** (MIT) — Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic.
+- **reel-zach-3d-films** (MIT) — Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions.
+- **reel-zach-d-films** (MIT) — Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions.
+- **reelcue** (MIT) — Score a video from a music reference: original score in that style, sound effects timed to on-screen actions, dialogue kept. Local Python and FFmpeg, no generation account. Use for 'score my video'.
+- **reference-builder** (MIT) — Creates exhaustive technical references and API documentation. Generates comprehensive parameter listings, configuration guides, and searchable reference materials.
+- **referral-program** (MIT) — You are an expert in viral growth and referral marketing using only referral data and tools actually available and authorized. Your goal is to help design and optimize programs that turn customers into growth engines.
+- **rehabilitation-analyzer** (MIT) — 分析康复训练数据、识别康复模式、评估康复进展，并提供个性化康复建议
+- **release-gate** (MIT) — Before ''push it'', ''ship it'', a deploy, release or go-live, or calling a stage done: the gate, the owner''s preview, go/no-go, promote, prove it serves, roll back.
+- **remote-gpu-trainer** (MIT) — Deploy, monitor, and debug long GPU jobs on RENTED/remote instances (AutoDL, RunPod, vast.ai, Lambda, Slurm, K8s): teardown/billing safety, spot resilience, resumable checkpointing, OOM/NaN triage.
+- **remote-work-tracker** (CC-BY-4.0) — Remote work register: employee, location, week start, HQ versus remote days, core-hours compliance and manager approval. Use for hybrid work tracking.
+- **remotion** (Apache-2.0) — Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays
+- **remotion-elements** (CC-BY-4.0) — Plan the integration of a reusable Remotion Element without replacing local components or breaking timing.
+- **remotion-license** (CC-BY-4.0) — Prepare a Remotion licensing question with project facts, official references and unresolved terms.
+- **remotion-maps** (CC-BY-4.0) — Plan a reproducible map animation in Remotion and keep route overlays aligned with the camera.
+- **remotion-markup** (CC-BY-4.0) — Review frame-driven React composition markup for deterministic timing, layering and clipping in Remotion.
+- **remotion-multimedia** (CC-BY-4.0) — Plan a Mediabunny metadata probe for Remotion and diagnose missing tracks or incorrect frame estimates.
+- **remotion-saas** (CC-BY-4.0) — Design tenant-isolated render jobs for a Remotion application with retries and bounded costs.
+- **remotion-studio** (CC-BY-4.0) — Diagnose a missing or incorrect composition preview in Remotion Studio using local project evidence.
+- **remotion-to-hyperframes** (Apache-2.0) — Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame comparison limits.
+- **remotion-upgrade** (CC-BY-4.0) — Plan a version-aligned Remotion upgrade across workspaces and identify rollback and render checks.
+- **remotion-video** (MIT) — Use for remotion video requests such as “make a video with Remotion”, “create a programmatic/data-driven video in React”.
+- **remove-animations** (MIT) — Remove unnecessary interface motion while preserving final states, focus, layout, and animation-dependent behavior.
+- **render-automation** (Apache-2.0) — Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools first for current schemas.
+- **render-reel** (MIT) — Render a product turntable or short showcase reel with controlled lighting, floor reflections and timed callouts.
+- **renhua** (MIT) — Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use for 小红书, X 帖子, 日记, 朋友圈, 产品介绍, 去 AI 味, 说人话.
+- **repo-foundation** (MIT) — Implement features, fixes, modules, contract migrations, and resumed work while preserving user edits and authorized public contracts.
+- **repo-launch-video** (MIT) — Make a short launch or release video for a software project from its own repository.
+- **repo-maintainer** (MIT) — Audit and repair repository hygiene across artifacts, dependencies, CI, docs, Git state, and code-quality signals. Use for repository maintenance, cleanup, health checks, or pre-release hardening.
+- **repo-native-refactor** (MIT) — Review diffs without editing, or perform evidence-based cleanup while preserving authorized behavior, public contracts, and domain ownership.
+- **report-writing** (MIT) — Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi
+- **reports-analytics** (CC-BY-4.0) — Report register: type, source modules, owner, audience, frequency, last and next run and report link. Use for reporting governance.
+- **repurpose-into-a-post** (MIT) — Turn an article, newsletter, transcript or video into a Twitter or LinkedIn post that stands on its own. Use when someone wants to repurpose, share or promote content they already made.
+- **requesting-code-review** (MIT) — Use when completing tasks, implementing major features, or before merging to verify work meets requirements
+- **requirements-writing** (CC-BY-4.0) — Write and review verifiable requirements using EARS patterns, quality checks, defect review, and traceability.
+- **research-dataset-discovery** (CC-BY-4.0) — Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, and license checks.
+- **research-prompt** (MIT) — Turn vague research needs into one precise deep-research prompt with context and output criteria.
+- **resolving-merge-conflicts** (MIT) — Use when you need to resolve an in-progress git merge/rebase conflict.
+- **responsive-table-scroll-boundaries** (CC-BY-4.0) — Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table scrolling at narrow viewport widths.
+- **restosignals** (MIT) — Find US restaurants and bars before they open, as scored leads fused from liquor-license, food-permit and business-filing records, via the RestoSignals MCP server or REST API.
+- **resumable-implementation-contracts** (CC-BY-4.0) — Create repository-based execution contracts for multi-session implementation work, with stable task IDs, evidence, checkpoints, and exact resume state.
+- **returns-reverse-logistics** (Apache-2.0) — Codified expertise for returns authorisation, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management.
+- **reverse-any-video** (Apache-2.0) — Reconstruct authorized video as an editable HyperFrames project, with measured timing, rights and likeness boundaries.
+- **reverse-browser-automation** (MIT) — Automate browsers (Playwright) and Windows desktop applications (UI automation) for reverse-engineering evidence collection, UI-driven workflows, and network observation during analysis.
+- **reverse-engineer** (MIT) — Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters IDA Pro, Ghidra, radare2, x64dbg, and modern RE toolchains.
+- **reverse-engineer-anything** (MIT) — Use REA to investigate shipped apps, binaries, packages, and runtimes; trace features with evidence, compare versions, or guide reconstruction. Skip ordinary source-code analysis.
+- **reverse-engineering** (MIT) — General reverse-engineering methodology for compiled, obfuscated, packed, or virtualized targets: GDB, Frida, angr, Unicorn, and Qiling workflows across languages and platforms, with anti-analysis countermeasures.
+- **reverse-image-search** (CC-BY-4.0) — Reverse Image Search. Use when working with image or public image URL.
+- **reverse-proxy** (MIT) — Configure nginx and Traefik as reverse proxies. Implement SSL termination
+- **review-and-simplify-changes** (MIT) — Review a git diff or explicit file scope for reuse, code quality, efficiency, clarity, and standards issues, then optionally apply safe Codex-driven fixes.
+- **review-animations** (MIT) — Review motion code against a craft, performance, accessibility, and interaction-quality standard with evidence.
+- **review-multi-agent-orchestration** (CC-BY-4.0) — Use when a supervisor, swarm, graph, planner-worker system, or parallel agent workflow needs review for task boundaries, shared state, branch joins, retries, cancellation, context handoffs, budgets, deadlocks, or human…
+- **review-response-generator** (CC-BY-4.0) — Review Response Generator. Use when working with review text and verified business context.
+- **review-swarm** (MIT) — Parallel read-only multi-agent review of a current git diff or explicit file scope to find behavioral regressions, security or privacy risks, performance or reliability issues, and contract or test coverage gaps.
+- **revops** (MIT) — Design and improve revenue operations, lead lifecycle rules, scoring, routing, handoffs, and CRM process automation. Use when marketing, sales, and customer success workflows need clearer operational structure.
+- **rexphone** (MIT) — Open, view, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud phone panes inside Superlogical Rex on macOS with the rexphone CLI.
+- **rich-elicitation** (CC-BY-4.0) — Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers.
+- **riffkit** (MIT) — Create short videos with Riffkit: Adapt a source formula, Swap approved footage, or generate from an idea. Use for UGC ads and localized video; requires an account and render approval.
+- **riglint** (MIT) — Audit AI coding agent rigs (CLAUDE.md, AGENTS.md, Cursor, Gemini, MCP configs, SKILL.md) for Context Tax, EN+CJK trigger collisions, rule contradictions, dead refs, and cross-agent drift.
+- **risk-manager** (MIT) — Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and analyzes proposed stop-loss levels.
+- **risk-metrics-calculation** (MIT) — Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring portfolio risk, implementing risk limits, or building risk monitoring systems.
+- **rizamo-social-publishing** (MIT) — Publish, schedule and measure social media posts and answer comments through Rizamo's MCP server or REST API, with the user's yes before anything goes live.
+- **robius-app-architecture** (MIT) — |
+- **robius-event-action** (MIT) — |
+- **robius-matrix-integration** (MIT) — |
+- **robius-state-management** (MIT) — |
+- **robius-widget-patterns** (MIT) — |
+- **roblox-characters** (Apache-2.0) — Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs, respawn and Tools.
+- **roblox-datastores** (Apache-2.0) — Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and OrderedDataStore leaderboards.
+- **roblox-luau** (Apache-2.0) — Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript, the task library and typed Luau, with selene and luau-lsp checks.
+- **roblox-networking** (Apache-2.0) — Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authority, rate limits, hit validation and replication.
+- **roblox-physics** (Apache-2.0) — Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast, and network ownership.
+- **roblox-simulator-economy** (Apache-2.0) — Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number formatting and paid-egg odds, with a Lune calculator.
+- **roblox-studio-workflow** (Apache-2.0) — Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes with the right test mode or Studio MCP (execute_luau).
+- **roblox-ui** (Apache-2.0) — Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls.
+- **robot-framework-skill** (MIT) — Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use when user mentions \"Robot Framework\", \"*** Test Cases ***\", \"SeleniumLibrary…
+- **robots-txt-creator** (CC-BY-4.0) — Robots.txt Creator. Use when working with site origin and desired crawl rules.
+- **robots-txt-validator** (CC-BY-4.0) — Robots.txt Validator. Use when working with robots.txt text, crawler and URLs to test.
+- **roguelike** (Apache-2.0) — Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view.
+- **romania-supplier-due-diligence** (MIT) — Check Romanian companies by CUI via four Apify Actors: ANAF status, balance sheets, e-Factura invoices, court cases (partial: none found is no proof of no insolvency); one risk verdict per company.
+- **routerbase-model-gateway** (MIT-0) — Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, audio, and embedding requests.
+- **rpg** (Apache-2.0) — Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests.
+- **ruby-pro** (MIT) — Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing frameworks.
+- **run-deep-swe** (MIT) — Run reproducible DeepSWE coding-agent benchmark evaluations through OpenRouter and mini-swe-agent.
+- **runapi-cli** (Apache-2.0) — Generate AI images, videos, and music/audio from agents using the RunAPI CLI.
+- **runaway-guard** (Apache-2.0) — Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third complexity dimension alongside time and space. Forces a written per-run $-cap, per-day $-cap, max-iterations bound, concurrency limit, and a m…
+- **runbook-creation** (MIT) — Create operational runbooks and standard operating procedures. Document
+- **runthere** (Apache-2.0) — Run heavy builds, test suites, training or data jobs on another machine the user owns with the runthere CLI, and bring the results back.
+- **runware-media** (CC-BY-4.0) — Generate images, videos, audio and 3D through the Runware API: read the model's public schema and price, estimate the price, get approval, submit once as an async task, poll and download.
+- **rust-arc-swap-snapshot-reads** (CC-BY-4.0) — Keep related Rust ArcSwap configuration reads in one generation. Reproduce a mixed snapshot and verify reload behavior for old and new readers.
+- **rust-async-patterns** (MIT) — Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code.
+- **rust-binary-record-byte-order** (CC-BY-4.0) — Decode fixed-width Rust binary records with the format's byte order. Diagnose bytemuck alignment errors and verify unaligned payloads and partial words.
+- **rust-bufread-bounded-records** (CC-BY-4.0) — Bound newline-delimited Rust BufRead records before accumulation. Verify the exact byte limit, delimiter handling, EOF, and oversized-record policy.
+- **rust-bufwriter-finalization** (CC-BY-4.0) — Surface Rust BufWriter errors before reporting output success. Check explicit flush, recover buffered bytes, and keep writer completion separate from durability.
+- **rust-c-ffi-struct-layout-testing** (CC-BY-4.0) — Compare independently measured C and repr(C) Rust struct size, alignment and named member offsets for one exact target.
+- **rust-cargo-feature-unification** (CC-BY-4.0) — Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks.
+- **rust-cargo-package-verification** (CC-BY-4.0) — Use when a Rust crate builds in its checkout but cargo package fails, compile-time assets are missing, or a release must verify the actual crate archive.
+- **rust-cargo-patch-resolution** (CC-BY-4.0) — Verify which Rust dependency Cargo selects after adding a patch. Reproduce lockfile retention and confirm the selected source with metadata and behavior.
+- **rust-child-stdin-eof** (CC-BY-4.0) — Fix Rust child processes that wait for EOF after the parent takes ChildStdin. Close the owned write pipe and verify process exit and captured output.
+- **rust-clap-config-precedence** (CC-BY-4.0) — Keep Rust Clap parser defaults from overriding file configuration. Use ArgMatches value sources to preserve explicit flags, false values, and documented setting precedence.
+- **rust-criterion-fresh-inputs** (CC-BY-4.0) — Fix Rust Criterion benchmarks that reuse mutated input across iterations. Keep per-iteration setup outside timing and verify the work starts from the intended state.
+- **rust-csv-logical-records** (CC-BY-4.0) — Fix Rust CSV imports that split quoted records across physical lines. Parse the original stream with the csv crate and report record positions on validation errors.
+- **rust-dashmap-guard-scope** (CC-BY-4.0) — Diagnose Rust DashMap write contention caused by a held guard. Verify same-shard keys and preserve atomic updates with the entry API.
+- **rust-file-lock-lifetime** (CC-BY-4.0) — Keep a Rust file lock alive for the protected operation. Verify a competing process sees contention until the lock owner releases it.
+- **rust-flate2-gzip-members** (CC-BY-4.0) — Diagnose truncated Rust gzip imports with flate2. Decode all concatenated members, verify later trailers, and keep following bytes when a gzip member is part of a larger format.
+- **rust-globset-path-separators** (CC-BY-4.0) — Match direct children and recursive paths explicitly with Rust globset. Check literal separators and verify both patterns against native Windows paths.
+- **rust-loom-atomic-publication** (CC-BY-4.0) — Use when a Rust reader sees a ready flag but stale data, or when atomic ordering needs a reproducible Loom model instead of a scheduling stress loop.
+- **rust-migration** (CC-BY-4.0) — Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback.
+- **rust-ndarray-row-major-output** (CC-BY-4.0) — Preserve row-major output from Rust ndarray views. Verify shape, strides, and element order after transposing or slicing a matrix.
+- **rust-petgraph-node-index-lifetimes** (CC-BY-4.0) — Preserve Rust petgraph node lookups across removal. Reproduce compact graph index moves and verify stable indices without treating reusable slots as IDs.
+- **rust-pro** (MIT) — Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming.
+- **rust-rayon-par-bridge-order** (CC-BY-4.0) — Preserve source order when Rust Rayon par_bridge processes a sequential iterator. Retain input positions and verify the output under out-of-order completion.
+- **rust-reqwest-etag-revalidation** (CC-BY-4.0) — Handle reqwest conditional GET responses using a stored ETag and JSON body. Reuse the representation on 304 and update the validator after a valid 200.
+- **rust-roxmltree-expanded-names** (CC-BY-4.0) — Match Rust XML elements and attributes by namespace URI and local name with roxmltree. Verify prefix aliases and unqualified attributes.
+- **rust-semver-prerelease-selection** (CC-BY-4.0) — Select Rust semver prereleases for a named release line. Verify VersionReq admission for preview versions separately from version precedence.
+- **rust-serde-field-alias-conflicts** (CC-BY-4.0) — Migrate renamed JSON fields in Rust Serde. Test alias collisions and accept agreeing old and new keys when the wire contract permits both.
+- **rust-serde-partial-updates** (CC-BY-4.0) — Preserve omitted, null, and supplied fields in Rust Serde JSON partial updates. Use when a missing property must leave state intact and an explicit null must clear it.
+- **rust-slice-duplicate-key-ranges** (CC-BY-4.0) — Find every duplicate key or a bounded window in a Rust sorted slice. Use partition_point to preserve interval boundaries and verify equal-key order.
+- **rust-sqlx-migration-checksums** (CC-BY-4.0) — Repair SQLx migration checksum mismatches. Recover the applied SQL text, add a new migration, and verify both upgrade and fresh SQLite databases.
+- **rust-sqlx-nullable-scalar-lookups** (CC-BY-4.0) — Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Option through SQLite queries and test the caller's decisions.
+- **rust-tokio-broadcast-lag** (CC-BY-4.0) — Recover a Tokio broadcast receiver after Lagged. Verify retained messages, resynchronize revisioned state, and avoid duplicate updates after a snapshot refresh.
+- **rust-tokio-cancellation-safe-io** (CC-BY-4.0) — Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes.
+- **rust-tokio-child-timeout-cleanup** (CC-BY-4.0) — Clean up a Tokio child process after an elapsed wait. Preserve ownership, request termination, and verify exit with a local Windows fixture.
+- **rust-tokio-interval-missed-ticks** (CC-BY-4.0) — Choose and test Tokio interval behavior after missed ticks. Prevent unintended catch-up bursts and preserve the schedule required by the caller.
+- **rust-tokio-mpsc-send-cancellation** (CC-BY-4.0) — Keep an owned message when a Tokio mpsc send loses a select race. Reserve capacity first and verify retry and receiver closure behavior.
+- **rust-tokio-notify-waiter-registration** (CC-BY-4.0) — Prevent stranded Tokio Notify waiters in a multi-consumer queue. Register before checking state and verify coalesced notifications deterministically.
+- **rust-tokio-watch-updates** (CC-BY-4.0) — Fix Tokio watch receivers that apply a state twice or expect every update. Handle initial snapshots, mark the value actually read, and drain a final unseen value.
+- **rust-tower-service-readiness** (CC-BY-4.0) — Repair Tower middleware that polls one Rust service handle and calls a clone. Keep readiness, backpressure reservations, and calls on the same service instance.
+- **rust-tracing-async-spans** (CC-BY-4.0) — Use when Rust tracing assigns async events to the wrong request, a span guard crosses await, or spawned work loses its expected span parent.
+- **rust-tree-sitter-queries** (CC-BY-4.0) — Use when a native Tree-sitter query captures nested syntax unexpectedly, a grammar update breaks a pattern, or Rust capture offsets corrupt UTF-8 text.
+- **rust-utf8-incremental-decoding** (CC-BY-4.0) — Decode Rust UTF-8 across byte chunks without corrupting split characters. Verify decoder state, malformed input, and unfinished sequences at EOF.
+- **rust-vectored-short-writes** (CC-BY-4.0) — Repair Rust vectored writes that silently emit only part of a frame. Advance IoSlice buffers across short writes and handle interruption and zero progress.
+- **rust-yrs-shared-map-identity** (CC-BY-4.0) — Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization.
+- **s3-multipart-checksum-audit** (CC-BY-4.0) — Recompute S3 SHA-256 COMPOSITE checksum evidence using explicitly selected ordered local part bytes and canonical Base64 digests.
+- **s3-multipart-completion-manifest-audit** (CC-BY-4.0) — Compare one saved S3 multipart completion manifest against acknowledged part numbers, latest ETags and minimum nonfinal part sizes.
+- **saas-authorization** (MIT) — Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or ''is this secure'': who may do what in a multi-tenant SaaS.
+- **saas-multi-tenant** (CC-BY-4.0) — Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries, shared-schema isolation, and safe cross-tenant admin patterns in PostgreSQL and TypeScript.
+- **saas-mvp-launcher** (MIT) — Use when planning or building a SaaS MVP from scratch. Provides a structured roadmap covering tech stack, architecture, auth, payments, and launch checklist.
+- **saas-pricing-strategist** (MIT) — Design, optimize, and test pricing strategies for SaaS products using
+- **saas-security-posture** (MIT) — Audit and harden your SaaS tool stack
+- **saas-stack-detector** (MIT) — Reconcile an authorized SaaS inventory against procurement records and owner confirmations, distinguishing current subscriptions from stale evidence.
+- **saascity-launch-audit** (MIT) — Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlinks.
+- **safari-extension-expert** (CC-BY-4.0) — Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle non-persistent backgrounds, and test native messaging.
+- **saga-orchestration** (MIT) — Patterns for managing distributed transactions and long-running business processes.
+- **salary-benchmarking** (CC-BY-4.0) — Salary benchmark register: role, department and grade against market and internal minimum, median and maximum. Use for compensation review.
+- **salary-wage-accounting** (CC-BY-4.0) — Payroll register: gross, allowances, TDS and provident fund deductions, net pay, payment date and statutory reconciliation. Use for salary accounting.
+- **sales-accounting** (CC-BY-4.0) — Sales register: customer, invoice, gross amount, discount, VAT and TDS, net receivable, credit terms and balance. Use for sales accounting.
+- **sales-automator** (MIT) — Draft cold emails, follow-ups, and proposal templates. Creates pricing pages, case studies, and sales scripts. Use PROACTIVELY for sales outreach or lead nurturing.
+- **sales-enablement** (MIT) — Create sales collateral such as decks, one-pagers, objection docs, demo scripts, playbooks, and proposal templates. Use when a sales team needs assets that help reps move deals forward and close.
+- **sales-profit-health-audit** (MIT) — Audit two adjacent 7-day e-commerce order windows for net sales, gross margin, AOV, refunds, channel comparison, and SKU exception flags.
+- **salesforce-automation** (Apache-2.0) — Automate Salesforce tasks via Rube MCP (Composio): leads, contacts, accounts, opportunities, SOQL queries. Always search tools first for current schemas.
+- **salesforce-development** (Apache-2.0) — Expert patterns for Salesforce platform development including
+- **sam-altman** (MIT) — Persona fictícia inspirada em temas públicos associados a Sam Altman; sem representação, citações verificadas ou acesso interno.
+- **same-idea-both-platforms** (MIT) — Write one idea as a Twitter post and a LinkedIn post that read as written separately, not pasted twice. Use when someone wants to cross-post or adapt a post for the other platform.
+- **sandbase-mcp** (Apache-2.0) — Discover, inspect, and invoke 2,000+ AI models and APIs through SandBase's local MCP bridge with explicit schema and cost checks.
+- **sankhya-dashboard-html-jsp-custom-best-pratices** (MIT) — This skill should be used when the user asks for patterns, best practices, creation, or fixing of Sankhya dashboards using HTML, JSP, Java, and SQL.
+- **sast-configuration** (MIT) — Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for comprehensive security scanning across multiple programming languages.
+- **sast-scanning** (MIT) — Perform static application security testing with tools like Semgrep,
+- **satori** (Apache-2.0) — Use supportive, non-diagnostic reflection informed by Satori's philosophical and psychological lenses.
+- **save-systems** (Apache-2.0) — Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration.
+- **sbom-supply-chain** (MIT) — Generate, sign, and verify SBOMs and provenance attestations to secure
+- **scala-pro** (MIT) — Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, Akka, Spark, ZIO/Cats Effect, and reactive architectures.
+- **scanning-tools** (MIT) — Master essential security scanning tools for network discovery, vulnerability assessment, web application testing, wireless security, and compliance validation. This skill covers tool selection, configuration, and pract…
+- **scanpy** (SD-3-Clause license) — Scanpy is a scalable Python toolkit for analyzing single-cell RNA-seq data, built on AnnData. Apply this skill for complete single-cell workflows including quality control, normalization, dimensionality reduction, clust…
+- **scarcity-urgency-psychologist** (CC-BY-4.0) — Design honest scarcity and urgency messaging when verified inventory, capacity, or deadlines justify a timely decision.
+- **scarf-single-cell** (BSD-3-Clause) — Analyze single-cell RNA-seq at million-cell scale with Scarf: out-of-core Zarr stores on disk or object storage, provenance-tracked artifacts, audited QC, clustering, markers and donor comparisons.
+- **scenepond-media** (MIT) — Generate voiced AI videos (Seedance 2.5, HappyWan 45s lip-sync) and 4K images through Scenepond's asynchronous tasks API with live schema checks and idempotent polling.
+- **schema-markup** (MIT) — Design, validate, and optimize schema.org structured data for eligibility, correctness, and measurable SEO impact.
+- **schema-markup-generator** (CC-BY-4.0) — Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareApplication, BlogPosting, FAQPage, HowTo, and more.
+- **scientific-writing** (MIT license) — Draft and revise scientific manuscripts with evidence-based structure, citation verification, reporting guidelines and venue-specific formatting.
+- **scikit-learn** (BSD-3-Clause license) — Machine learning in Python with scikit-learn. Use for classification, regression, clustering, model evaluation, and ML pipelines.
+- **score-eval** (CC-BY-4.0) — Use when scoring an evaluation diff against a supplied rubric and baseline fixture: retain evidence for detected/fixed findings and report unscorable or unexecuted checks.
+- **scrapely-scrape** (MIT) — Collect web data with ready-made Scrape.ly scrapers: Google Maps places, Amazon products, LinkedIn jobs, reviews, social posts. Use when the user wants structured data from a site.
+- **scrapingbee-cli** (CC-BY-4.0) — Fetch web pages, crawl sites and get Google, Amazon, Walmart and YouTube data as JSON with the ScrapingBee CLI. Use when a task needs content from a website that plain HTTP returns empty.
+- **scrapingrabbit** (MIT) — Fetch public web data as JSON (YouTube transcripts, social profiles, Amazon and Walmart products, Google Maps, News and Trends, SEO checks) through the paid ScrapingRabbit API.
+- **screen-adverse-media** (Apache-2.0) — Screen a person or organisation for adverse media coverage, PEP status, and sanctions exposure — corroboration-gated, returns "review" never "guilty". Use when the user asks to screen someone before onboarding, partners…
+- **screen-reader-testing** (MIT) — Test web forms and announcements with screen readers, including VoiceOver on Safari. Check navigation, ARIA and dynamic feedback.

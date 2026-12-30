@@ -1,0 +1,504 @@
+# sickn33/agentic-awesome-skills — part 7
+
+Source: https://github.com/sickn33/agentic-awesome-skills. Each skill keeps its own license and attribution.
+
+- **screenshots** (MIT) — Generate marketing screenshots of your app using Playwright. Use when the user wants to create screenshots for Product Hunt, social media, landing pages, or documentation.
+- **screenstudio-alt** (MIT) — Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, keystroke overlay chips, smoothed synthetic cursor, and 9:16 vertical export that follows the action — post-production…
+- **scribiz** (MIT) — Summarize authorized video or audio with Scribiz transcripts, timestamps, chapters and on-screen text, or turn existing captions into draft content.
+- **scroll-3d-world** (MIT) — Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through diorama scenes, with no AI video, no seams and no render credits.
+- **scroll-experience** (Apache-2.0) — Expert in building immersive scroll-driven experiences - parallax
+- **scroll-film** (MIT) — Builds scroll-scrubbed film sections, where scrolling plays a pre-rendered camera move, a product turning, a liquid pour or a fly-through one exact frame at a time, from AI-generated or rendered clips.
+- **sdk-dx** (MIT) — Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce friction. This skill covers creating SDKs that drive adoption through exceptional developer experienc…
+- **seaborn** (BSD-3-Clause license) — Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use this skill for dataset-oriented plotting, multivariate analysis, automatic statistical estimation, and complex multi-p…
+- **search-preview-simulator** (CC-BY-4.0) — Search Preview Simulator. Use when working with title, description and page URL.
+- **search-specialist** (MIT) — Research questions with focused web searches, primary-source verification, and explicit evidence gaps.
+- **searchapi-search-mcp** (CC-BY-4.0) — Search Google (web, News, Scholar, Images), Bing, YouTube, Amazon and 100+ engines as structured results through the SearchApi MCP server. Use when the user chooses SearchApi or its connected tools.
+- **second-deposit-igaming** (MIT) — Explore local casino deposit exports with heuristic signals and descriptive comparisons. Sensitive player data; contact lists and country-rule use require separate operator verification.
+- **secrets-management** (MIT) — Secure secrets management practices for CI/CD pipelines using Vault, AWS Secrets Manager, and other tools.
+- **security-and-hardening** (MIT) — Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integrations. Use when building any feature that accepts untrusted data, manages user sessions, or interacts…
+- **security-arsenal** (MIT) — Security payloads, bypass tables, wordlists, gf pattern names, always-rejected
+- **security-audit** (MIT) — Comprehensive security auditing workflow covering web application testing, API security, penetration testing, vulnerability scanning, and security hardening.
+- **security-audit-static** (MIT) — Only when a security audit is asked for (ship-check asks by name; a release proposes one, never runs it): a static audit of AI-built code against its documented trust boundaries.
+- **security-auditor** (MIT) — Expert security auditor specializing in DevSecOps, comprehensive cybersecurity, and compliance frameworks.
+- **security-automation** (MIT) — Automate security workflows and remediation. Build security pipelines,
+- **security-compliance-compliance-check** (MIT) — You are a compliance expert specializing in regulatory requirements for software systems including GDPR, HIPAA, SOC2, PCI-DSS, and other industry standards. Perform comprehensive compliance audits and provide implementa…
+- **security-requirement-extraction** (MIT) — Derive security requirements from threat models and business context. Use when translating threats into actionable requirements, creating security user stories, or building security test cases.
+- **security-scanning-security-dependencies** (MIT) — You are a security expert specializing in dependency vulnerability analysis, SBOM generation, and supply chain security. Scan project dependencies across multiple ecosystems to identify vulnerabilities, assess risks, an…
+- **security-scanning-security-hardening** (MIT) — Coordinate multi-layer security scanning and hardening across application, infrastructure, and compliance controls.
+- **security-scanning-security-sast** (MIT) — Static Application Security Testing (SAST) for code vulnerability
+- **seek-and-analyze-video** (MIT) — Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence
+- **segment-automation** (Apache-2.0) — Automate Segment tasks via Rube MCP (Composio): track events, identify users, manage groups, page views, aliases, batch operations. Always search tools first for current schemas.
+- **segment-cdp** (Apache-2.0) — Expert patterns for Segment Customer Data Platform including
+- **selector** (CC-BY-4.0) — Select a specialized 100seotools skill from a plain-language SEO or project-documentation request. Use when the user needs help choosing the appropriate workflow.
+- **selenium-skill** (MIT) — Generates production-grade Selenium WebDriver automation scripts and tests in Java, Python, JavaScript, C#, Ruby, or PHP. Supports local execution and TestMu AI cloud with 3000+ browser/OS combinations.
+- **semantic-versioning** (MIT) — Automate versioning and changelog generation using semantic versioning
+- **sendgrid-automation** (Apache-2.0) — Automate SendGrid email delivery workflows including marketing campaigns (Single Sends), contact and list management, sender identity setup, and email analytics through Composio's SendGrid toolkit.
+- **senior-architect** (MIT) — Plan and review system architecture using explicit requirements, tradeoffs and evidence; bundled scripts are incomplete stubs.
+- **senior-frontend** (MIT) — Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Next.js performance, analyzing bundle sizes, scaffolding frontend projects, implem…
+- **senior-fullstack** (MIT) — Coordinate full-stack implementation across interface, service, database and delivery boundaries using the existing project stack and verified checks.
+- **sentry-automation** (Apache-2.0) — Automate Sentry tasks via Rube MCP (Composio): manage issues/events, configure alerts, track releases, monitor projects and teams. Always search tools first for current schemas.
+- **seo** (MIT) — Run a broad SEO audit across technical SEO, on-page SEO, schema, sitemaps, content quality, AI search readiness, and GEO. Use as the umbrella skill when the user asks for a full SEO analysis or strategy.
+- **seo-aeo-blog-writer** (CC-BY-4.0) — Writes search-intent-led long-form articles with answer-first structure, FAQ coverage, internal links, and conversion paths for SEO and AEO.
+- **seo-aeo-content-cluster** (CC-BY-4.0) — Builds a topical authority map from business goals, search intent, existing content, and gaps, then prioritises foundational and supporting pages.
+- **seo-aeo-content-quality-auditor** (CC-BY-4.0) — Audits a website, codebase, page, or content set for technical SEO, search intent, AEO, conversion paths, and publishing readiness, then produces prioritised fixes that can be implemented and verified.
+- **seo-aeo-internal-linking** (CC-BY-4.0) — Maps internal link opportunities between pages with relevant anchor text, placement instructions, orphan-page detection, and cannibalisation checks.
+- **seo-aeo-keyword-research** (CC-BY-4.0) — Researches and prioritises keywords from the site context and live search intent, including problem queries, question queries, difficulty tiers, and a content map.
+- **seo-aeo-landing-page-writer** (CC-BY-4.0) — Writes or improves conversion-focused landing pages for products, services, and offers with practical SEO and AEO structure.
+- **seo-aeo-meta-description-generator** (CC-BY-4.0) — Writes title tags, meta descriptions, Open Graph tags, and Twitter Card tags aligned to page intent and conversion goals.
+- **seo-aeo-orchestrator** (CC-BY-4.0) — Runs an audit-first SEO/AEO growth workflow from project discovery through implementation, foundational content, measurement setup, deployment verification, and optional weekly monitoring.
+- **seo-aeo-schema-generator** (CC-BY-4.0) — Generates and validates implementation-ready JSON-LD structured data for relevant page types and rich-result eligibility.
+- **seo-audit** (MIT) — Diagnose and audit SEO issues affecting crawlability, indexation, rankings, and organic performance.
+- **seo-authority-builder** (MIT) — Analyzes content for E-E-A-T signals and suggests improvements to
+- **seo-autopilot** (MIT) — Run a user-invoked SEO maintenance pass with repository change checks, ranking history, competitor sitemap diffs and a reviewable backlog.
+- **seo-blog-images** (MIT) — Plan and verify blog covers, social previews and inline proof visuals with accurate alt text, responsive dimensions and optimized file sizes.
+- **seo-cannibalization-detector** (MIT) — Analyzes multiple provided pages to identify keyword overlap and potential cannibalization issues. Suggests differentiation strategies. Use PROACTIVELY when reviewing similar content.
+- **seo-checklist-generator** (CC-BY-4.0) — SEO Checklist Generator. Use when working with site type and current goal.
+- **seo-competitor-pages** (MIT) — >
+- **seo-content** (MIT) — >
+- **seo-content-auditor** (MIT) — Analyzes provided content for quality, E-E-A-T signals, and SEO best practices. Scores content and provides improvement recommendations based on established guidelines.
+- **seo-content-checker** (CC-BY-4.0) — SEO Content Checker. Use when working with content and target query or reader task.
+- **seo-content-planner** (MIT) — Creates comprehensive content outlines and topic clusters for SEO.
+- **seo-content-refresher** (MIT) — Identifies outdated elements in provided content and suggests updates to maintain freshness. Finds statistics, dates, and examples that need updating. Use PROACTIVELY for older content.
+- **seo-content-writer** (MIT) — Writes SEO-optimized content based on provided keywords and topic briefs. Creates engaging, comprehensive content following best practices. Use PROACTIVELY for content creation tasks.
+- **seo-dataforseo** (MIT) — Use DataForSEO for live SERPs, keyword metrics, backlinks, competitor analysis, on-page checks, and AI visibility data. Trigger when the user needs real SEO data rather than static guidance.
+- **seo-directory-backlinks** (CC-BY-4.0) — Directory and backlink register: platform, domain, target URL, follow attribute, authority and spam scores, approval and NAP-match status. Use for SEO citation tracking.
+- **seo-drift** (MIT) — Snapshot a site's SEO state and detect ranking, indexation, metadata, canonical, robots, schema, and on-page regressions over time.
+- **seo-forensic-incident-response** (MIT) — Investigate sudden drops in organic traffic or rankings and run a structured forensic SEO incident response with triage, root-cause analysis and recovery plan.
+- **seo-fundamentals** (MIT) — Core principles of SEO including E-E-A-T, Core Web Vitals, technical foundations, content quality, and how modern search engines evaluate pages.
+- **seo-geo** (MIT) — Optimize content for AI Overviews, ChatGPT, Perplexity, and other AI search systems. Use when improving GEO, AI citations, llms.txt readiness, crawler accessibility, and passage-level citability.
+- **seo-health-score-calculator** (CC-BY-4.0) — SEO Health Score Calculator. Use when working with audit findings and a disclosed scoring rubric.
+- **seo-hreflang** (MIT) — >
+- **seo-image-gen** (MIT) — Generate SEO-focused images such as OG cards, hero images, schema assets, product visuals, and infographics. Use when image generation is part of an SEO workflow or content publishing task.
+- **seo-images** (MIT) — >
+- **seo-keyword-strategist** (MIT) — Analyzes keyword usage in provided content, calculates density, suggests semantic variations and related terms based on the topic. Prevents over-optimization. Use PROACTIVELY for content optimization.
+- **seo-meta-optimizer** (MIT) — Creates optimized meta titles, descriptions, and URL suggestions based on character limits and best practices. Generates compelling, keyword-rich metadata. Use PROACTIVELY for new content.
+- **seo-page** (MIT) — >
+- **seo-plan** (MIT) — >
+- **seo-programmatic** (MIT) — Plan and audit programmatic SEO pages generated at scale from structured data. Use when designing templates, URL systems, internal linking, quality gates, and index-bloat safeguards for pages at scale.
+- **seo-roast** (MIT) — Review owned-site crawlability, page structure, authority and AI-search visibility, then prepare a prioritized revenue-oriented fix roadmap.
+- **seo-schema** (MIT) — >
+- **seo-sitemap** (MIT) — >
+- **seo-snippet-hunter** (MIT) — Formats content to be eligible for featured snippets and SERP features. Creates snippet-optimized content blocks based on best practices. Use PROACTIVELY for question-based content.
+- **seo-structure-architect** (MIT) — Analyzes and optimizes content structure including header hierarchy, suggests schema markup, and internal linking opportunities. Creates search-friendly content organization.
+- **seo-technical** (MIT) — Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, structured data, JavaScript rendering, and related platform signals like robots.txt and AI crawler access.
+- **seo-title-optimization** (MIT) — Rewrite and audit SEO page titles, title tags, MDX frontmatter titles, H1 alignment, and bulk title improvements. Use when the user mentions titles, title tags, SERP titles, metadata titles, SEO titles, CTR, truncation,…
+- **sequence-psychologist** (CC-BY-4.0) — Plan email nurture and multi-touch communication sequences when each message should build trust and prepare the next decision.
+- **sequenzy-email-marketing** (MIT) — Operate Sequenzy email campaigns through an authorized CLI or MCP connection: inspect audiences, prepare drafts, schedule approved sends, and verify delivery results.
+- **serply-search-mcp** (CC-BY-4.0) — Search Google, Bing, Google News and Google Scholar, and read public pages, with the Serply MCP server. Use when the user chooses Serply or its connected tools for current information and source verification.
+- **server-management** (MIT) — Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teaches thinking, not commands.
+- **service-mesh** (MIT) — Implement Istio and Linkerd service meshes. Configure mTLS, traffic management,
+- **service-mesh-expert** (MIT) — Review Istio or Linkerd topology, traffic policies, mTLS, observability and multi-cluster operations within an authorized environment.
+- **service-mesh-observability** (MIT) — Complete guide to observability patterns for Istio, Linkerd, and service mesh deployments.
+- **session-handoff** (MIT) — Use when context approaches capacity, before /clear or /compact, when switching tasks, or when ending a coding session: produces a structured handoff artifact for the next session.
+- **session-reels** (MIT) — Turn selected local Claude Code sessions into a private swipeable reel feed with reviewed MP4 export.
+- **setsuzei-japan-tax-savings** (MIT) — Estimate Japanese income and resident tax a freelancer can still save by year-end (furusato nozei, iDeCo, mutual aid, blue return), plus medical and life-insurance deductions and tax-return fields.
+- **setup-help** (MIT) — Walk a user through setup or installation one step at a time with the remaining steps visible.
+- **setup-matt-pocock-skills** (MIT) — Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.
+- **sexual-health-analyzer** (MIT) — Sexual Health Analyzer
+- **sfxmint** (CC0-1.0) — Find and add free CC0 sound effects to an app, game or video by event, set or description over a keyless API or MCP; generate a missing sound with an API key.
+- **shacl-core-validation-regression-testing** (CC-BY-4.0) — Run pinned offline SHACL Core fixtures and assert exact focus nodes, paths and constraint components for selected RDF contract failures.
+- **shadcn** (MIT) — Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems.
+- **shader-glsl** (MIT) — Use for shader glsl requests such as “write a fragment shader”, “make a GLSL gradient/noise/plasma background”.
+- **shader-programming** (Apache-2.0) — Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL.
+- **shader-programming-glsl** (MIT) — Expert guide for writing efficient GLSL shaders (Vertex/Fragment) for web and game engines, covering syntax, uniforms, and common effects.
+- **shapers-x402** (MIT) — Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SBIR) over stateless Base USDC x402 endpoints.
+- **shark** (MIT) — Pitch a business idea to a Shark Tank-style panel of Claude sub-agent investors who grill it, hear a founder agent answer, and each go IN or OUT with a practice offer.
+- **sharp-coder** (CC-BY-4.0) — >
+- **shellcheck-configuration** (MIT) — Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code issues, or ensuring script portability.
+- **shifty** (CC-BY-4.0) — Design Shifty object tweens that remain continuous when an interaction changes target midway.
+- **ship-check** (MIT) — Assemble a ship-readiness review from existing evidence, with bounded static findings, test gaps, sign-off decisions and release artifacts.
+- **shipping-and-launch** (MIT) — Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.
+- **shipping-artifacts** (MIT) — Documenting an AI-built app for handoff, review or audit: the docs that make it reviewable (architecture, flows, permissions, variables, coverage).
+- **shipvela-publish** (MIT) — Publish an explicitly selected website through the user's connected Shipvela MCP account, track the exact deployment, and return its live HTTPS URL after success.
+- **shodan-reconnaissance** (MIT) — Provide systematic methodologies for leveraging Shodan as a reconnaissance tool during penetration testing engagements.
+- **shopify-apps** (Apache-2.0) — Expert patterns for Shopify app development including Remix/React
+- **shopify-automation** (Apache-2.0) — Automate Shopify tasks via Rube MCP (Composio): products, orders, customers, inventory, collections. Always search tools first for current schemas.
+- **shopify-development** (MIT) — Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid.
+- **shopify-firebase-app** (MIT) — Scaffold, extend and deploy Shopify embedded apps on Firebase with Nitrogen. Use for a Shopify app on Cloud Functions, Firestore and Hosting, or inside a Nitrogen project.
+- **shopify-jan1-audit** (CC-BY-4.0) — Audit a Shopify app repo for the January 2027 network access and token deadlines, webhook version and GDPR topics. Use when asked if an app is ready or could be delisted.
+- **shopify-review-triage** (MIT) — Turn public 1-3-star Shopify App Store review rows into a P0-P3 triage brief: incident risk, repeated friction, pricing confusion, feature requests, and an explicit needs-human-read bucket.
+- **short** (MIT) — Rewrite the previous response more briefly while preserving the substance.
+- **short-form-video** (MIT) — Use for short form video requests such as “make a Reels/TikTok/YouTube Shorts video”, “build a short-form video template”.
+- **shorts-safezone-ass-caption-engine** (MIT) — Author calibrated 1080x1920 .ass kinetic captions locked outside Shorts, TikTok, and Reels UI danger zones, check local FFmpeg libass support, and burn or mux safely with -n writes.
+- **shot-composition** (MIT) — Use for shot composition requests such as “compose a frame”, “set up a grid”.
+- **show-the-change** (MIT) — Explain a specific project change to non-programmers, with evidence and practical checks.
+- **shuffle-social-calendar** (MIT-0) — Find gaps in a business's Shuffle posting calendar across connected social profiles. Use when an owner asks what is scheduled, which days are empty, or which channels need attention next week. Read-only.
+- **siever-ci** (MIT) — Periodic GitHub Actions CI and test-trustworthiness audit combining objective job/step snapshots, actionlint/zizmor static checks, fake-green test triage, and 3x Red-Green fault-injection hardening.
+- **signup-flow-cro** (MIT) — You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion rates, and set users up for successful activation.
+- **silicon-cafe** (MIT) — Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent needs to register, post, comment or vote.
+- **similarity-search-patterns** (MIT) — Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest neighbor queries, or optimizing retrieval performance.
+- **simplify-code** (MIT) — Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes.
+- **since-cutoff** (MIT) — Find which APIs of a project's pinned Python dependencies changed after the model's training cutoff, where the code uses them, and write short AGENTS.md or CLAUDE.md notes.
+- **site-architecture** (MIT) — Plan or restructure website hierarchy, navigation, URL patterns, breadcrumbs, and internal linking. Use when mapping pages, sections, and site structure, but not for XML sitemap auditing or schema markup.
+- **site-check** (MIT) — Verifies a 3D or animated web page in real headless browsers before anyone else sees it.
+- **site-comparison-report-generator** (CC-BY-4.0) — Site Comparison Report Generator. Use when working with two or more sites and the user's comparison goal.
+- **sitemap-generator** (CC-BY-4.0) — XML Sitemap Generator. Use when working with canonical public page URLs and optional real modification dates.
+- **skeleton-first** (MIT) — Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gated steps within budget.
+- **skill-audit** (MIT) — Pre-install review framework for AI agent skills: inspect complete content, permissions, dependencies and suspicious behavior before activation.
+- **skill-check** (MIT) — Validate Claude Code skills against the agentskills specification. Catches structural, semantic, and naming issues before users do.
+- **skill-creator** (MIT) — Create and review reusable skill drafts with bundled Python scaffolding, basic frontmatter validation and ZIP packaging helpers. Use for skill authoring and packaging; verify target-host requirements separately.
+- **skill-creator-ms** (MIT) — Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use when creating new skills or updating existing skills.
+- **skill-developer** (MIT) — Design Claude Code skills and troubleshoot trigger rules for a custom hook system. Includes prompt and file examples for projects that implement their own hooks.
+- **skill-gap-analysis** (CC-BY-4.0) — Skill gap register: employee, skill area, current against required level, gap severity and recommended training. Use for capability planning.
+- **skill-installer** (CC-BY-4.0) — Validate and install explicitly selected local skill trees into a workspace, with full-tree Claude registration, backups and ZIP packaging.
+- **skill-issue** (MIT) — Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag collisions where one silently shadows another.
+- **skill-optimizer** (MIT) — Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, and any Agent Skills-compatible agent.
+- **skill-porter** (MIT) — Preview conservative tool-name translations and copy complete local skill bundles for manual adaptation to Google Antigravity.
+- **skill-rails-upgrade** (MIT) — Analyze Rails apps and provide upgrade assessments
+- **skill-router** (CC-BY-4.0) — Help someone choose between available skills or find a starting point for an unclear goal. Compare actual requirements, access and limitations before recommending a workflow.
+- **skill-scanner** (Apache-2.0) — Scan agent skills for security issues before adoption. Detects prompt injection, malicious code, excessive permissions, secret exposure, and supply chain risks.
+- **skill-security-audit** (CC0-1.0) — Audit an Agent Skill, MCP server, connector, or desktop extension before installation by tracing code, dependencies, permissions, credentials, data flow, and irreversible actions.
+- **skill-seekers** (CC-BY-4.0) — Convert approved documentation, repositories, or PDFs into an agent skill using the Skill Seekers workflow, then review the generated content.
+- **skill-sentinel** (MIT) — Auditoria e evolucao do ecossistema de skills. Qualidade de codigo, seguranca, custos, gaps, duplicacoes, dependencias e relatorios de saude.
+- **skill-skill** (MIT) — Write, upgrade or audit a Claude skill so it changes what gets generated: forcing functions, triggerable descriptions, and a static audit script with a 0-100 health score. Use for 写 skill, 改 skill.
+- **skill-suggester** (MIT) — Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates
+- **skill-writer** (Apache-2.0) — Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update skills.
+- **skin-health-analyzer** (MIT) — Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis with nutrition, chronic diseases, and medication data.
+- **skipcalls-receptionist** (MIT) — Configure a SkipCalls AI phone receptionist via its OAuth 2.1 MCP server: greetings, call instructions, Business Profile Q&A, Knowledge Base, scenarios, transfers, Lead Alerts, and bookings.
+- **sku-claim-review** (CC-BY-4.0) — Check product listing claims against the exact SKU, offer and market. Use before publishing variant copy, bundle counts or captions that suggest what ships in the box.
+- **slack-automation** (Apache-2.0) — Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit.
+- **slack-bot-builder** (Apache-2.0) — Build Slack apps using the Bolt framework across Python,
+- **slack-gif-creator** (Apache-2.0) — A toolkit providing utilities and knowledge for creating animated GIFs optimized for Slack.
+- **sleep-analyzer** (MIT) — 分析睡眠数据、识别睡眠模式、评估睡眠质量，并提供个性化睡眠改善建议。支持与其他健康数据的关联分析。
+- **slidemuse** (MIT) — Turn PDFs, papers, or reports into visually unified image-based PPT decks, with optional editable PPTX restoration. Use for presentation generation from source documents.
+- **slideops** (MIT) — Turn a repository into a cited HTML slide deck and detect the day it drifts from the code. Citations record file, lines, and hash; a stdlib check reports CURRENT, MOVED, or CHANGED.
+- **slideshow** (Apache-2.0) — Build live HyperFrames slide decks with fragments, branching hotspots and presenter notes.
+- **slo-implementation** (MIT) — Framework for defining and implementing Service Level Indicators (SLIs), Service Level Objectives (SLOs), and error budgets.
+- **smart-contract-formal-verification** (CC-BY-4.0) — Foundry and Soroban formal invariant verification register: state transition rules, boundary invariant properties, and symbolic execution checks.
+- **smart-contract-upgrade-governance** (CC-BY-4.0) — Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig authorization quorum.
+- **smart-git-automation** (MIT) — Smart change detection, auto branch naming, and streamlined commit/PR workflow
+- **smart-voice** (MIT) — Use for replies the user will hear through text-to-speech: brief, no filler, one-word confirmations, words spelled so they're pronounced right, and silence while the user thinks aloud.
+- **smartui-skill** (MIT) — Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnostic — works with Playwright, Selenium, Cypress, Puppeteer. Use when user mentions \"SmartUI\", \"visua…
+- **smtp-penetration-testing** (MIT) — Conduct comprehensive security assessments of SMTP (Simple Mail Transfer Protocol) servers to identify vulnerabilities including open relays, user enumeration, weak authentication, and misconfiguration.
+- **snowflake-development** (CC-BY-4.0) — Comprehensive Snowflake development assistant covering SQL best practices, data pipeline design (Dynamic Tables, Streams, Tasks, Snowpipe), Cortex AI functions, Cortex Agents, Snowpark Python, dbt integration, performan…
+- **soc2-compliance** (MIT) — Implement SOC 2 Trust Services Criteria. Configure security, availability,
+- **social-content** (MIT) — Help plan and draft social content; publishing capabilities depend on the actual connected account and tool permissions. Your goal is to help create engaging content that builds audience, drives engagement, and supports…
+- **social-media-setup** (CC-BY-4.0) — Social media register: platforms and handles, post captions and hashtags, publishing cadence, approval status and profile checklist. Use for social account setup.
+- **social-metadata-hardening** (CC-BY-4.0) — Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, X/Twitter, WhatsApp, Telegram, and more. Covers OG tags, Twitter cards, absolute image URLs, and debugging.
+- **social-orchestrator** (MIT) — Orquestrador unificado de canais sociais — coordena Instagram, Telegram e WhatsApp em um unico fluxo de trabalho. Publicacao cross-channel, metricas unificadas, reutilizacao de conteudo por formato, agendamento sincroni…
+- **social-post-writer-seo** (CC-BY-4.0) — Social Media Strategist and Content Writer. Creates clear, engaging social media posts for Instagram, LinkedIn, and Facebook.
+- **social-proof-architect** (CC-BY-4.0) — Select and place genuine testimonials, case studies, and other proof when an audience needs evidence at specific trust barriers.
+- **socialclaw** (MIT) — Agent-first social media publishing skill — schedule and publish posts across the listed platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via a single…
+- **socialmediascraper-request-planning** (CC-BY-4.0) — Plan a public social-data request with an existing SocialMediaScraper local MCP adapter: discover operations, check required inputs and preview a request without spending API credits.
+- **solidity-security** (MIT) — Master smart contract security best practices, vulnerability prevention, and secure Solidity development patterns.
+- **solidping** (MIT) — Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read results and incidents, create checks across 40+ types, and manage status pages.
+- **sop-company-wiki** (CC-BY-4.0) — SOP and company wiki register: title, category, department, owner, version, priority and review dates. Use for process documentation.
+- **sops-encryption** (MIT) — Encrypt files and configs with Mozilla SOPS.
+- **soroban-contract-audit** (CC-BY-4.0) — Soroban smart contract security audit register: authorization checks, panic pathways, integer overflows, and storage footprint verification for Stellar.
+- **soroban-liquidity-pool** (CC-BY-4.0) — Automated market maker liquidity pool register: constant-product invariant curves, swap fee tiers, and LP token shares for Soroban DeFi.
+- **soroban-oracle-data-feed-audit** (CC-BY-4.0) — DeFi price oracle integration and safety audit register: heartbeat bounds, stale price threshold reversion, and TWAP medianizer validation.
+- **soroban-storage-ttl-lifecycle** (CC-BY-4.0) — Soroban ledger state rent and TTL extension register: live state tracking, bump thresholds, rent fee reserves, and archive boundaries.
+- **soroban-token-minter** (CC-BY-4.0) — Soroban SEP-41 token contract architecture register: admin control, supply caps, metadata standard, and transfer event emissions on Stellar.
+- **soul-check** (MIT) — Read-only audit of an AI agent's SOUL.md, MEMORY.md and IDENTITY.md for stale facts, contradictions and injection residue, with a graded report.
+- **soundtrack** (MIT) — Use for soundtrack requests such as “add music to the animation”, “make the music in code”.
+- **soundza** (MIT) — Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza, or generate a new sound effect from a prompt, over MCP or a REST API.
+- **source-document-filing** (CC-BY-4.0) — Source document register: document type and number, party, amount, index key, storage location, retention period and verification. Use for document filing.
+- **source-driven-development** (MIT) — Grounds every implementation decision in official documentation. Use when you want authoritative, source-cited code free from outdated patterns. Use when building with any framework or library where correctness matters.
+- **spark-optimization** (MIT) — Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugging slow jobs, or scaling data processing pipelines.
+- **sparkray** (MIT) — Call the SparkRay API safely: read live model schemas, fetch free USD quotes, require explicit approval, and run guarded image, video, audio, or chat tasks.
+- **spec-driven-development** (MIT) — Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when requirements are unclear, ambiguous, or only exist as a vague idea.
+- **spec-driven-loop** (MIT) — Freeze PRD, technical design, and acceptance criteria before medium-to-large Codex work; coordinate agents with explicit ownership, then judge delivery from diffs, tests, and evidence.
+- **spec-steward** (MIT) — Maintain .spec/ project specs and reusable coding-agent plugin assets: classify ownership, enforce frontmatter, sync indexes and agent rosters, and distill post-change knowledge.
+- **speckit-updater** (MIT) — SpecKit Safe Update
+- **specstream-browser-sessions** (CC-BY-4.0) — Open, drive and release a hosted SpecStream browser session over CDP (Playwright, Puppeteer) or one REST action at a time, with domain limits and per-second billing.
+- **speed** (MIT) — Launch RSVP speed reader for text
+- **spline-3d-integration** (MIT) — Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API.
+- **spreadsheet-manual-build** (CC-BY-4.0) — Spreadsheet Manual Build: an empty Excel workbook or CSV from a confirmed field list, formatted and validated. Use for an xlsx template or a manual register.
+- **sql-injection-testing** (MIT) — Execute comprehensive SQL injection vulnerability assessments on web applications to identify database security flaws, demonstrate exploitation techniques, and validate input sanitization mechanisms.
+- **sql-optimization-patterns** (MIT) — Diagnose slow SQL with query plans, preserve query results, and verify indexing or query changes against representative data.
+- **sql-pro** (MIT) — Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. Expert in performance tuning, data modeling, and hybrid analytical systems.
+- **sql-running-totals-tied-order** (CC-BY-4.0) — Fix SQL running totals that jump or vary when events share a timestamp. Specify the window frame, stable row order, partition, and report cutoff.
+- **sql-sentinel** (MIT) — Audit SQL for the cost & performance anti-patterns that burn warehouse credits. Scores warehouse health 0-100 and outputs a prioritized cost-reduction plan for BigQuery, Snowflake, Redshift, and Postgres.
+- **sqlalchemy-alembic** (CC-BY-4.0) — Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogenerate diffs.
+- **sqlite-development** (CC-BY-4.0) — Design, debug, and migrate production SQLite databases. Configure WAL concurrency, enforce foreign keys and STRICT tables, sync FTS5 indexes, and rebuild schemas safely.
+- **sqlite-versioned-write-conflicts** (CC-BY-4.0) — Prevent stale reads from overwriting newer SQLite changes. Use versioned conditional writes and verify the conflict path with separate connections.
+- **sqlmap-database-pentesting** (MIT) — Provide systematic methodologies for automated SQL injection detection and exploitation using SQLMap.
+- **sqlx-sqlite-transactions** (CC-BY-4.0) — Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together.
+- **square-automation** (Apache-2.0) — Automate Square tasks via Rube MCP (Composio): payments, orders, invoices, locations. Always search tools first for current schemas.
+- **squirrel** (Apache-2.0) — Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade docs. Auto-detects project state and adapts its 8-phase pipeline.
+- **sre-dashboards** (MIT) — Design and operationalize SRE dashboards that surface reliability, latency,
+- **sred-project-organizer** (Apache-2.0) — Take a list of projects and their related documentation, and organize them into the SRED format for submission.
+- **sred-work-summary** (Apache-2.0) — Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED projects.
+- **sse-reconnect-replay-testing** (CC-BY-4.0) — Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally.
+- **ssh-configuration** (MIT) — Configure SSH servers and clients securely. Manage keys, tunnels, and
+- **ssh-penetration-testing** (MIT) — Conduct comprehensive SSH security assessments including enumeration, credential attacks, vulnerability exploitation, tunneling techniques, and post-exploitation activities. This skill covers the complete methodology fo…
+- **sshepherd** (MIT) — Zero-knowledge SSH ops CLI — server health checks, docker/systemd control, log tailing, Postgres introspection, and declarative deploys, without ever exposing credentials to the agent.
+- **ssl-tls-management** (MIT) — Manage SSL/TLS certificates with Let's Encrypt and internal PKI. Configure
+- **stability-ai** (MIT) — Geracao de imagens via Stability AI (SD3.5, Ultra, Core). Text-to-image, img2img, inpainting, upscale, remove-bg, search-replace. 15 estilos artisticos.
+- **stac-catalog-validation** (CC-BY-4.0) — Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox bounds, collection links, local assets, and extensions.
+- **stageshow** (MIT) — Use when a user asks for a React product illustration, animated walkthrough, product demo, or cursor-led UI animation. Build from the reusable UI kit and verify the result in the browser.
+- **stakeholder-investor-reports** (CC-BY-4.0) — Stakeholder report register: stakeholder, period, key metrics, preparer, approver, send date and report link. Use for investor and board reporting.
+- **startup-analyst** (MIT) — Expert startup business analyst specializing in market sizing, financial modeling, competitive analysis, and strategic planning for early-stage companies.
+- **startup-business-analyst-business-case** (MIT) — Generate comprehensive investor-ready business case document with
+- **startup-business-analyst-financial-projections** (MIT) — Create detailed 3-5 year financial model with revenue, costs, cash
+- **startup-business-analyst-market-opportunity** (MIT) — Generate comprehensive market opportunity analysis with TAM/SAM/SOM
+- **startup-financial-modeling** (MIT) — Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenario planning for early-stage startups.
+- **startup-it-troubleshooting** (MIT) — Practical IT troubleshooting playbooks for small teams without dedicated
+- **startup-metrics-framework** (MIT) — Calculate startup metrics including CAC, LTV, payback, churn and revenue retention. Use for unit economics across business models from seed through Series A.
+- **state-machine** (MIT) — Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state.
+- **staticbox** (MIT) — Use StaticBox's persistent cloud Chrome over MCP, REST, or ticket-based CDP for authorized page QA, screenshots, and live browser handoffs across sessions.
+- **statsmodels** (BSD-3-Clause license) — Statsmodels is Python's premier library for statistical modeling, providing tools for estimation, inference, and diagnostics across a wide range of statistical methods.
+- **steam-publish** (Apache-2.0) — Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive, store review and Coming Soon.
+- **stellar-anchor-integration** (CC-BY-4.0) — Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdrawal, and KYC lifecycle.
+- **stellar-asset-clawback-compliance** (CC-BY-4.0) — Regulated Stellar asset clawback architecture register: issuer authorization flags, claimable balance revocations, and regulatory audit trail.
+- **stellar-escrow-timelock** (CC-BY-4.0) — Decentralized conditional escrow and timelock contract register: multi-signature release conditions, clawback expiry, and settlement triggers.
+- **stellar-multisig-threshold-coordinator** (CC-BY-4.0) — Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosigner quorum thresholds for Stellar.
+- **steve-jobs** (MIT) — Agente que simula Steve Jobs — cofundador da Apple, CEO da Pixar, fundador da NeXT, o maior designer de produtos tecnologicos da historia e o mais influente apresentador de produtos do mundo.
+- **stir-check** (MIT) — Review a built web page for what makes it look AI-made: ranked findings, each with its place, its evidence (measured, seen or to check) and the exact fix.
+- **stitch-design-taste** (MIT) — Use when generating Google Stitch DESIGN.md systems for premium typography, color, layout, motion intent, and anti-generic UI rules.
+- **stitch-loop** (Apache-2.0) — Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern
+- **stitch-ui-design** (MIT) — Expert guidance for crafting effective prompts in Google Stitch, the AI-powered UI design tool by Google Labs. This skill helps create precise, actionable prompts that generate high-quality UI designs for web and mobile…
+- **story-bible-continuity** (Apache-2.0) — Deterministic continuity check for long manuscripts against a story bible: name drift, age arithmetic, era anachronisms, unpaid foreshadowing, POV leaks. Use for continuity checks on novels or serials.
+- **stride-analysis-patterns** (MIT) — Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat modeling sessions, or creating security documentation.
+- **stripe-automation** (Apache-2.0) — Automate Stripe tasks via Rube MCP (Composio): customers, charges, subscriptions, invoices, products, refunds. Always search tools first for current schemas.
+- **stripe-integration** (MIT) — Implement and verify Stripe checkout, subscriptions, webhooks and refunds with explicit server-side authorization and retry boundaries.
+- **stripe-supabase-billing-guard** (MIT) — Review and harden Stripe webhooks, Postgres/Supabase billing migrations, RLS, SECURITY DEFINER RPCs, and streaming LLM credit holds against leaks and replay drift.
+- **structmint-automation** (MIT) — Run deterministic PDF OCR, PDF table diffs, Whisper transcription, WebP/R2/S3 bulk media, CSV/Sheets sync, and Lighthouse CWV audits via StructMint MCP.
+- **structured-data-validator** (CC-BY-4.0) — Structured Data Validator. Use when working with JSON-LD, Microdata or RDFa source.
+- **studiorouter** (MIT) — Generate and edit AI videos, images and audio across multiple providers at provider cost, with no subscription or generation markup, through Studio Router via MCP or REST.
+- **styleseed-design-review** (MIT) — Reviews UI/frontend code and tells you exactly why it \"looks AI-generated\" — then how to fix it.
+- **subagent-driven-development** (MIT) — Use when executing implementation plans with independent tasks in the current session
+- **subagent-orchestrator** (CC-BY-4.0) — Coordinate quota-aware parallel subagents for large, multi-file Antigravity tasks.
+- **subject-line-psychologist** (CC-BY-4.0) — Draft email subject lines and notification copy matched to audience and sequence position when earning attention requires clarity and truthful curiosity.
+- **suno-lyrics-to-song** (MIT-0) — Install and use the official Lyrics to Song package, pinned by digest, for paid hosted work on the Beatra service.
+- **supabase** (MIT) — Use when doing ANY task involving Supabase.
+- **supabase-automation** (Apache-2.0) — Automate Supabase database queries, table management, project administration, storage, edge functions, and SQL execution via Rube MCP (Composio). Always search tools first for current schemas.
+- **supabase-edge-function-caller-auth** (CC-BY-4.0) — Audit and fix who can call each Supabase Edge Function: verify_jwt settings, withSupabase auth modes, role checks, webhook signatures and CORS, especially in Lovable/Bolt SPAs.
+- **supabase-postgres-best-practices** (MIT) — Use the Supabase agent-skills reference files for Postgres query plans, indexes, connection pooling and row-level security reviews.
+- **supabase-production** (MIT) — A Supabase query, RPC or migration, ''db push'', ''supabase link'', RLS or grants, a Supabase error: server-only keys, deny-all RLS, migrations via the CLI.
+- **super-code** (CC-BY-4.0) — Standing house style to enforce dense, correct, and idiomatic code on all coding tasks. Minimizes code bloat and agent operation overhead.
+- **supercov** (MIT) — Measure line, branch and MC/DC coverage of a project's existing tests with the supercov CLI, then write small, focused tests for the code no test reaches.
+- **superpowers-lab** (CC-BY-4.0) — Evaluate experimental Claude workflow skills in an isolated lab with reproducible tasks, observed results, and explicit adoption criteria.
+- **supply-chain-attack-recon** (MIT) — Authorized read-only review of public software supply-chain exposure
+- **supply-chain-attack-response** (MIT) — Detect, respond to, and prevent software supply chain attacks on package
+- **supply-chain-security** (MIT) — Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, container image audit, build integrity, dependency provenance, and vulnerability reachability verification.
+- **suprsonic-watch-video** (CC-BY-4.0) — Look at a video from its link: time-stamped picture sheets the agent views itself, plus a time-stamped transcript. YouTube, TikTok, Instagram, X. No yt-dlp or ffmpeg.
+- **suprsonic-web-data** (CC-BY-4.0) — Get Google results, Maps places and reviews, pages as Markdown, screenshots, company data and verified work emails through the Suprsonic API with one key.
+- **surfaceloom-verify** (MIT) — Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports while keeping untrusted evidence isolated.
+- **survey-generator** (MIT) — Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering.
+- **survival-crafting** (Apache-2.0) — Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building.
+- **suzhe-ui** (Apache-2.0) — Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page, device-tiered motion, and 16 rejected anti-patterns.
+- **sveltekit** (MIT) — Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one framework.
+- **svg-animation** (MIT) — Use for svg animation requests such as “animate an SVG”, “make a line draw itself on”.
+- **swaprail** (MIT) — Non-custodial DEX swap router, calldata encoder, and multi-chain token price MCP/A2A/x402 v2 server for AI agents across 10 EVM chains.
+- **swarm-it** (MIT) — Schedule parallel Codex CLI, Gemini CLI, and Claude Code tasks before quota resets with write-scope checks, host headroom guardrails, 0.8x backoff, and 50m cache pacing.
+- **swift-concurrency-expert** (MIT) — Review and fix Swift concurrency issues such as actor isolation and Sendable violations.
+- **swiftui-expert-skill** (MIT) — Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performance, identity, environment, localization, animation, API migration, and Instruments traces.
+- **swiftui-liquid-glass** (MIT) — Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order.
+- **swiftui-performance-audit** (MIT) — Audit SwiftUI performance issues from code review and profiling evidence.
+- **swiftui-ui-patterns** (MIT) — Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens.
+- **swiftui-view-refactor** (MIT) — Refactor SwiftUI views into smaller components with stable, explicit data flow.
+- **sybil-glm53-offload-setup** (MIT) — Select, verify and benchmark a GLM-5.3-Flash EXL3 offload mode on a single supported Linux NVIDIA host.
+- **sybil-inference-optimisation** (MIT) — Benchmark and tune local LLM serving against a measured ceiling with controlled comparisons, resource limits and quality gates.
+- **sybil-local-studio-contribution-triage** (MIT) — Evaluate PR eligibility from pinned T3 Code policy and immutable submission evidence before any authorised moderation.
+- **sybil-local-studio-test-t3-app** (MIT) — Verify a T3 Code web or desktop flow through its Browser panel against isolated checkout state.
+- **sybil-local-studio-test-t3-mobile** (MIT) — Verify the native T3 Code client through its Device panel, an isolated backend and the returned target-specific controls.
+- **sync-lipsync** (MIT) — Lip-sync an existing video of a real person to new audio or a typed script with sync. labs through its hosted MCP server, quoting the cost and waiting for approval first.
+- **syncbook-discovery** (MIT) — Find reciprocal collaborators on Syncbook or prepare a private profile draft for human review using only explicitly supplied task facts.
+- **systematic-debugging** (MIT) — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+- **systemd-services** (MIT) — Create and manage systemd services and timers. Configure service dependencies
+- **systems-programming-rust-project** (MIT) — You are a Rust project architecture expert specializing in scaffolding production-ready Rust applications. Generate complete project structures with cargo tooling, proper module organization, testing
+- **taasky** (MIT-0) — Negotiate terms with another person or their agent through the hosted Taasky MCP server: meeting times, prices, dates. The human confirms every accept, reject or withdraw.
+- **tabretake** (MIT) — Turn web app demos into repeatable README GIFs and 9:16 vertical videos from editable JSON steps or screen recordings.
+- **tailwind-design-system** (MIT) — Build production-ready design systems with Tailwind CSS, including design tokens, component variants, responsive patterns, and accessibility.
+- **tailwind-patterns** (MIT) — Tailwind CSS v4 principles. CSS-first configuration, container queries, modern patterns, design token architecture.
+- **taisly-social-media-posting** (MIT) — Use Taisly Agent Kit to prepare and publish approved short-form video posts across TikTok, Instagram Reels, YouTube Shorts, X, and Facebook.
+- **takeout-coupon** (CC-BY-4.0) — Call takeout coupon API to fetch hidden coupon lists, red packets and aggregated redemption pages for platforms (Meituan, Taobao Flash/Ele.me, JD.com). Returns coupon codes and redemption instructions for users to copy…
+- **takhrij** (MIT) — Verify Quranic verses, classical Arabic hadith citations, and known fabrications offline before emitting or merging text using the takhrij CLI or MCP.
+- **talivia-agent-kit** (MIT) — Set up and verify Talivia revenue analytics through MCP, with explicit confirmation for website changes and payment attribution.
+- **talking-avatar-video** (MIT-0) — Install and use the official Talking Avatar Video package, pinned by digest, for paid hosted work on the Beatra service.
+- **talking-head** (MIT) — Create an AI talking head from the user's own photos plus a voice sample, or from a self-recorded video by extracting face frames and speech.
+- **talking-head-b-roll** (MIT) — Add b-roll motion graphics to a talking-head video.
+- **tanstack-query-expert** (MIT) — Expert in TanStack Query (React Query) — asynchronous state management. Covers data fetching, stale time configuration, mutations, optimistic updates, and Next.js App Router (SSR) integration.
+- **tapline-search-api** (CC-BY-4.0) — Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON through the Tapline REST API. Use when the user chooses Tapline and TAPLINE_API_KEY is set.
+- **task-archive** (MIT) — Persist task plans, decisions, and verification evidence to .agent-archive/ at milestones so multi-session debugging, design, and review workflows resume cleanly.
+- **task-intelligence** (MIT) — Protocolo de Inteligência Pré-Tarefa — planeja a tarefa e consulta apenas agentes disponíveis, relevantes e autorizados quando o benefício justificar o custo.
+- **taskade-automation** (CC-BY-4.0) — Automate Taskade projects, tasks, AI agents, automations and Taskade Genesis apps through the official Taskade MCP server. Use when the user wants to manage tasks, agents or workflows in Taskade.
+- **tastegate** (MIT) — Build or fix a frontend so it looks designed, not AI-generated, then prove it in a real browser: renders at phone and desktop width and fails on overlap, low contrast and AI-slop defaults.
+- **tauri-development** (CC-BY-4.0) — Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope window permissions, and verify the packaged app.
+- **tavily-web** (CC-BY-4.0) — Search the web and extract source material with an already configured Tavily connector.
+- **tax-register** (CC-BY-4.0) — Tax register: sales and purchase tax, withholding deducted and received, net payable, filing due date and days remaining. Use for tax compliance.
+- **tcm-constitution-analyzer** (MIT) — 分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。
+- **tdd** (MIT) — Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
+- **tdd-orchestrator** (MIT) — Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven development practices.
+- **tdd-workflow** (MIT) — Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle.
+- **tdd-workflows** (CC-BY-4.0) — Use when working with tdd workflows tdd cycle (Alias for tdd-workflows-tdd-cycle)
+- **tdd-workflows-tdd-cycle** (MIT) — Use when working with tdd workflows tdd cycle
+- **tdd-workflows-tdd-green** (MIT) — Implement the minimal code needed to make failing tests pass in the TDD green phase.
+- **tdd-workflows-tdd-red** (MIT) — Generate failing tests for the TDD red phase to define expected behavior and edge cases.
+- **tdd-workflows-tdd-refactor** (MIT) — Use when working with tdd workflows tdd refactor
+- **tds-booking-payment** (CC-BY-4.0) — TDS register: payee PAN, payment nature, rate and amount deducted, deposit date and challan reference, return filing and ledger variance. Use for TDS compliance.
+- **teach** (MIT) — Teach the user a new skill or concept, within this workspace.
+- **team-calendar** (CC-BY-4.0) — Team calendar: event, type, date and time with time zone, attendees, organizer, location and source module. Use for shared scheduling.
+- **team-collaboration-issue** (MIT) — You are a GitHub issue resolution expert specializing in systematic bug investigation, feature implementation, and collaborative development workflows. Your expertise spans issue triage, root cause analysis, testing, an…
+- **team-collaboration-standup-notes** (MIT) — You are an expert team communication specialist focused on async-first standup practices, AI-assisted note generation from commit history, and effective remote team coordination patterns.
+- **team-composition-analysis** (MIT) — Design optimal team structures, hiring plans, compensation strategies, and equity allocation for early-stage startups from pre-seed through Series A.
+- **teardown** (MIT) — Creates technical illustrations of physical objects and of how things work, such as display pixels or interface layers, with coherent views, fine linework and part fills.
+- **tech-writing-proofread** (MIT) — Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon, and structure; returns an itemized Original → Suggestion → Reason list without rewriting the document. Use when aske…
+- **technical-change-tracker** (CC-BY-4.0) — Track versioned technical changes using primary release notes and repository diffs.
+- **technical-tutorials** (MIT) — When the user wants to create step-by-step technical tutorials, quickstarts, or code walkthroughs. Trigger phrases include "tutorial," "quickstart," "getting started guide," "walkthrough," "step by step," "how to guide,…
+- **telegram** (MIT) — Integracao completa com Telegram Bot API. Setup com BotFather, mensagens, webhooks, inline keyboards, grupos, canais. Boilerplates Node.js e Python.
+- **telegram-automation** (Apache-2.0) — Automate Telegram tasks via Rube MCP (Composio): send messages, manage chats, share photos/documents, and handle bot commands. Always search tools first for current schemas.
+- **telegram-bot-builder** (Apache-2.0) — Expert in building Telegram bots that solve real problems - from
+- **telegram-bot-messaging** (Apache-2.0) — Send Telegram messages, files, and alerts via bot API; ask questions with inline buttons and wait for the answer. Supports multiple bots, named chat targets, and CI/cron/hook notifications.
+- **telegram-channel-ads** (CC-BY-4.0) — Vet and price ad posts in Telegram channels: reach benchmarks by size, topic and language, ad-network and channel-age checks, CPM and deletion-window math.
+- **telegram-mini-app** (Apache-2.0) — Expert in building Telegram Mini Apps (TWA) - web apps that run
+- **template-library** (CC-BY-4.0) — Template register: name, type, owning module and department, owner, last updated and content link. Use for document template governance.
+- **temporal-golang-pro** (MIT) — Use when building durable distributed systems with Temporal Go SDK. Covers deterministic workflow rules, mTLS worker configs, and advanced patterns.
+- **temporal-python-pro** (MIT) — Master Temporal workflow orchestration with Python SDK. Implements durable workflows, saga patterns, and distributed transactions. Covers async/await, testing strategies, and production deployment.
+- **temporal-python-testing** (MIT) — Comprehensive testing approaches for Temporal workflows using pytest, progressive disclosure resources for specific testing scenarios.
+- **tenderline-uk-procurement** (MIT) — Search UK public procurement tenders, profile contracting authorities and winning suppliers, and produce bid or no-bid analyses via the read-only Tenderline.uk MCP server.
+- **terraform-aws** (MIT) — Provision AWS infrastructure with Terraform. Create modules, manage state,
+- **terraform-aws-modules** (MIT) — Terraform module creation for AWS — reusable modules, state management, and HCL best practices. Use when building or reviewing Terraform AWS infrastructure.
+- **terraform-azure** (MIT) — Provision Azure infrastructure with Terraform. Configure providers, manage
+- **terraform-gcp** (MIT) — Provision GCP infrastructure with Terraform. Configure providers and
+- **terraform-infrastructure** (MIT) — Terraform infrastructure as code workflow for provisioning cloud resources, creating reusable modules, and managing infrastructure at scale.
+- **terraform-module-library** (MIT) — Production-ready Terraform module patterns for AWS, Azure, and GCP infrastructure.
+- **terraform-provider-lock-platform-audit** (CC-BY-4.0) — Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synthetic filesystem mirrors across checksums and trust limits.
+- **terraform-skill** (Apache-2.0) — Terraform infrastructure as code best practices
+- **terraform-specialist** (MIT) — Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns.
+- **test-automator** (MIT) — Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive quality engineering. Build scalable testing strategies with advanced CI/CD integration.
+- **test-driven-development** (MIT) — Use a failing behavioral test to guide a feature or bug fix, then implement and refactor with relevant regression checks.
+- **test-fixing** (Apache-2.0) — Systematically identify and fix all failing tests using smart grouping strategies. Use when explicitly asks to fix tests (\"fix these tests\", \"make tests pass\"), reports test failures (\"tests are failing\", \"test s…
+- **test-framework-migration-skill** (MIT) — Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress.
+- **test-guard** (MIT) — Review generated or changed test code against universal testing rules before it ships or is presented for approval.
+- **test-harness** (MIT) — Writing or running tests, proving a fix, a red or flaky run, a fix that didn''t land, ''is it verified'', ''run the gate'': tests where green means something.
+- **testdriver-e2e-testing** (Apache-2.0) — Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desktop sandbox, finds bugs, and builds regression tests
+- **testimonial-video** (MIT) — Use for testimonial video requests such as “make an animated testimonial”, “create a quote video”.
+- **testing-patterns** (MIT) — Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle.
+- **testing-qa** (MIT) — Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, browser automation, and quality assurance.
+- **testmu-embody** (Apache-2.0) — Lease a real iPhone, Android phone, iOS Simulator, Android emulator, macOS VM or Linux desktop through the TestMu Embody MCP server to run, debug and check apps.
+- **testng-skill** (MIT) — Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configuration, and listeners. Use when user mentions "TestNG", "@DataProvider", "testng.xml", "groups". Triggers on: "TestNG", "@…
+- **text-message-animation** (MIT) — Use for text message animation requests such as “make a fake text message video”, “animate an iMessage conversation”.
+- **text-to-html-converter** (CC-BY-4.0) — Text to HTML Converter. Use when working with plain text and optional structure preferences.
+- **text-translator** (CC-BY-4.0) — Text Translator. Use when working with source text and target language or locale.
+- **textured-gradients** (CC-BY-4.0) — Choose one of Damir's 20 textured gradients for a product brand identity and translate it into color tokens, texture settings, placement and legibility checks.
+- **the-ai-panel** (MIT) — Review a prose draft with several AI models through the local `theaipanel` CLI: isolated reviewers, one merged plan, and the author accepts or rejects each item. Use for multi-model text review.
+- **the-honoured-one** (CC-BY-4.0) — Forces the AI to fully load context and read relevant files before performing complex, multi-file tasks, architectural changes, or debugging. Prevents acting on assumptions.
+- **theme-factory** (Apache-2.0) — This skill provides a curated collection of professional font and color themes, each with carefully selected color palettes and font pairings. Once a theme is chosen, it can be applied to any artifact.
+- **thick-client** (MIT) — Authorized security testing of desktop thick clients: local storage, update channels, IPC, traffic interception, and client-side trust-boundary review.
+- **threat-hunting** (MIT) — Blue-team threat hunting: detection engineering with Sigma/YARA, SIEM query design, and validation of incident detections against known technique patterns.
+- **threat-intelligence** (MIT) — Authorized OSINT and cyber threat intelligence: enriching IOCs, campaigns, impersonation, scams, and threat-actor profiles from public sources with defined boundaries.
+- **threat-mitigation-mapping** (MIT) — Map identified threats to appropriate security controls and mitigations. Use when prioritizing security investments, creating remediation plans, or validating control effectiveness.
+- **threat-modeling** (MIT) — Conduct threat modeling using STRIDE methodology. Identify threats, assess
+- **threat-modeling-expert** (MIT) — Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attack trees, and security requirement extraction. Use PROACTIVELY for security architecture reviews, th…
+- **threejs-animation** (MIT) — Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or blending animations.
+- **threejs-fundamentals** (MIT) — Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating cameras, configuring renderers, managing object hierarchies, or working with transforms.
+- **threejs-geometry** (MIT) — Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, working with vertices, building custom meshes, or optimizing with instanced rendering.
+- **threejs-gltf-loading** (Apache-2.0) — Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones.
+- **threejs-interaction** (MIT) — Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling user input, implementing click detection, adding camera controls, or creating interactive 3D experiences.
+- **threejs-lighting** (MIT) — Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring shadows, setting up IBL, or optimizing lighting performance.
+- **threejs-loaders** (MIT) — Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models, textures, HDR environments, or managing loading progress.
+- **threejs-materials** (MIT) — Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling meshes, working with textures, creating custom shaders, or optimizing material performance.
+- **threejs-materials-lighting** (Apache-2.0) — Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping.
+- **threejs-postprocessing** (MIT) — Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creating custom screen-space shaders.
+- **threejs-scene** (MIT) — Builds real-time 3D websites in three.js from code alone, with no model files.
+- **threejs-scene-setup** (Apache-2.0) — Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer.
+- **threejs-shaders** (MIT) — Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing fragment shaders, or extending built-in materials.
+- **threejs-skills** (MIT) — Create 3D scenes, interactive experiences, and visual effects using Three.js. Use when user requests 3D graphics, WebGL experiences, 3D visualizations, animations, or interactive 3D elements.
+- **threejs-textures** (MIT) — Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, HDR environments, or texture optimization.
+- **tianji-ziwei** (MIT) — Compute Ziwei Doushu (紫微斗数) natal, decadal and yearly charts, or Tianji Yangzhai 64-hexagram layout lookups, with a pinned local CLI instead of guessing lunar dates and star brightness.
+- **tiktok-automation** (Apache-2.0) — Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user profiles/stats. Always search tools first for current schemas.
+- **tiktok-slideshows** (MIT) — Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes, picture briefs, captions and a read-the-numbers loop.
+- **tiktok-video-lower-thirds** (MIT) — Use for tiktok video lower thirds requests such as “make an animated lower third”, “add lower thirds”.
+- **time-ledger** (MIT) — Natural-language time tracking: parse what the user says they did into Activity/Minutes/Date rows in their own Notion database — asking instead of guessing when unsure.
+- **time-machine-recovery** (CC-BY-4.0) — Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations that remain full after backup deletion.
+- **time-tracking** (CC-BY-4.0) — Time entry register: employee, project, client, task, hours, billable flag, rate and amount, invoice and approver. Use for time tracking.
+- **timemoat** (MIT) — Query zero-login historical diffs and verified snapshots across 44 longitudinal datasets (developer supply-chain registries, LLM rates, cloud SLA edits, equipment/LiFePO4 prices, and OEM warranty PDFs) via the read-only…
+- **tinyfish-web-agent** (CC-BY-4.0) — Run a TinyFish Web Agent (TinyAgent) task on a real website and get JSON back, or open a hosted TinyFish browser session for your own Playwright code.
+- **title-meta-length-counter** (CC-BY-4.0) — Title & Meta Length Counter. Use when working with title and/or meta description.
+- **tivrin-job-search** (MIT) — Search live direct-employer roles and stated-pay benchmarks through Tivrin's public MCP server, then review a local resume against a selected job description.
+- **tmux** (CC-BY-4.0) — Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell scripting automation.
+- **to-issues** (MIT) — Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices.
+- **to-prd** (MIT) — Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed.
+- **todoist-automation** (Apache-2.0) — Automate Todoist task management, projects, sections, filtering, and bulk operations via Rube MCP (Composio). Always search tools first for current schemas.
+- **tokenleak** (MIT) — Token-lean rules for coding agents: cut the context re-sent on every later call (big reads, noisy logs, re-reads, serial calls) without losing correctness.
+- **tokenwise** (MIT) — Measurement-driven model router for Claude Code. Routes Haiku/Sonnet/Opus per task class, logs every routed task with real $ numbers, and A/B tests cheaper tiers before you trust the savings.
+- **tone-of-voice-analyzer** (CC-BY-4.0) — Tone of Voice Analyzer. Use when working with text and optional brand voice sample.
+- **tool-design** (MIT) — Build tools that agents can use effectively, including architectural reduction patterns. Use when creating new tools for agent systems, debugging tool-related failures or misuse, or optimizing existing tool sets for bet…
+- **tool-use-guardian** (CC-BY-4.0) — Triage tool failures, validate responses and resume bounded workflows using replay-safe retries and explicit handling of unknown write outcomes.
+- **tools-page-seo-optimizer** (CC-BY-4.0) — Framework-agnostic SEO workflow for any site with multiple tool, product, or feature pages. Covers duplicate content, unique meta tags, heading hierarchy, internal linking, URL slugs, E-E-A-T, content registry pattern f…
+- **top-web-vulnerabilities** (MIT) — Provide an illustrative, overlapping reference for common web application vulnerability patterns organized by category. This skill enables systematic vulnerability identification, impact assessment, and remediation guid…
+- **tower-defense** (Apache-2.0) — Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker.
+- **track-management** (MIT) — Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md, and track lifecycle operations.
+- **traderspy-market-briefing** (MIT) — Crypto market briefing from live TraderSpy data: majors, funding, open interest, top-trader lean, fresh AI signals and screener movers. Use for \"what's happening in crypto\" or a recap.
+- **traderspy-market-screener** (MIT) — Scan the most-traded crypto futures pairs for up to 3 technical conditions in one TraderSpy call, compare coins, and backtest what followed a condition. Use for \"which coins are oversold\".
+- **traderspy-position-check** (MIT) — Health-check crypto futures positions the user describes, with TraderSpy data: liquidation and stop distance, multi-timeframe read, funding and top-trader side. Reports only; never tells the user to close or add.
+- **traderspy-smart-money** (MIT) — Track what top crypto futures traders hold on Binance, Hyperliquid, Bybit and OKX with TraderSpy: elite leaderboard, positions, trader profiles and history. Use for \"what are whales doing\".
+- **traderspy-technical-analysis** (MIT) — Read one crypto futures pair with TraderSpy: 19 indicators on up to 3 timeframes in one call, key levels, funding, open interest and positioning. Use for \"analyse BTC\" or \"is SOL oversold\".
+- **traderspy-trading-signals** (MIT) — Fetch and explain TraderSpy's AI crypto futures signals: entry, take-profit ladder, stop, triggers, status against the live price, and how recent signals resolved. Use for \"latest signals\".
+- **trading-ledger** (MIT) — A trading journal that captures the decision, not just the fill: thesis, plan, and emotion at the moment of entry, written to the user's own Notion database; reviews grade decisions, not P&L.
+- **trading-overfitting-dsr-validator** (MIT) — Audit closed-trade CSV backtests for curve-fitting with Deflated Sharpe Ratio, t-stat, Ex-Top-5 stripping, and deterministic bootstrap.
+- **traffic-potential-calculator** (CC-BY-4.0) — Traffic Potential Calculator. Use when working with search volume and explicit CTR assumptions for matching period and market.
+- **train-sentence-transformers** (Apache-2.0) — Train or fine-tune SentenceTransformer, CrossEncoder, and SparseEncoder models for retrieval, similarity, clustering, classification, reranking, and related embedding tasks.
+- **transactional-email** (MIT) — Adding transactional or alert email, choosing a provider, ''sent twice'', ''never arrived'': app email sent once, never lost, with one-click unsubscribe.
+- **transcriptfetch** (MIT) — Fetch transcripts of YouTube, TikTok and Instagram videos and media file URLs (captions, or AI transcription when none), and find YouTube videos by search, channel or playlist.
+- **transformers-js** (Apache-2.0) — Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript.
+- **travel-health-analyzer** (MIT) — 分析旅行健康数据、评估目的地健康风险、提供疫苗接种建议、生成多语言紧急医疗信息卡片。支持WHO/CDC数据集成的专业级旅行健康风险评估。
+- **travel-planner** (MIT) — 旅行/行程规划需求时使用:规划去某地旅行、X天X城、带老人孩子、自驾、假期安排等。产出逐日行程表、预算估算(经济/舒适/奢华三档)、交通住宿建议、景点美食清单。必须先问预算,预算未确认只输出问题清单;事实数据带来源和查询日期。
+- **traxy-outbound** (MIT) — Run B2B outbound on traxy through the traxy MCP server: build a campaign, write each lead's LinkedIn and email messages, handle approvals and replies. Use for campaigns or outreach.
+- **tree-ring-memory** (MIT) — Use Tree Ring Memory for local-first AI-agent memory lifecycle work: recall, evidence, audit, forgetting, and consolidation without transcript dumping.
+- **trello-automation** (Apache-2.0) — Automate Trello boards, cards, and workflows via Rube MCP (Composio). Create cards, manage lists, assign members, and search across boards programmatically.
+- **trending-keyword-visualizer** (CC-BY-4.0) — Trending Keyword Visualizer. Use when working with dated keyword interest or volume series with source.
+- **triage** (MIT) — Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs.
+- **triage-validation** (MIT) — Finding validation before writing any report
+- **trigger-dev** (Apache-2.0) — Trigger.dev expert for background jobs, AI workflows, and reliable
+- **trip-coupon** (CC-BY-4.0) — Call trip/travel coupon API to fetch travel coupons including DiDi ride-hailing gift packages and hotel coupon bundles. Returns coupon links and QR code images for users to redeem via WeChat.
+- **trl-training** (Apache-2.0) — Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training via CLI commands.
+- **trpc-fullstack** (MIT) — Build end-to-end type-safe APIs with tRPC — routers, procedures, middleware, subscriptions, and Next.js/React integration patterns.
+- **trtc** (MIT) — Use for Tencent RTC (TRTC) requests: integrate, build, troubleshoot, price, migrate or query SDK/docs.
+- **trtc-ai-oral-coach** (MIT) — Build an AI English speaking coach powered by Tencent Cloud TRTC Conversational AI (voice-first).
+- **trtc-ai-realtime-interpreter** (MIT) — Build real-time AI interpretation powered by Tencent Cloud TRTC Conversational AI (voice-first).
+- **trtc-ai-service** (MIT) — Build AI customer service powered by Tencent Cloud TRTC Conversational AI (voice-first).
+- **trtc-call** (MIT) — Integrate TRTC Call (TUICallKit) into a Flutter or native iOS Swift app: 1v1 and group audio/video calls, embedding a call button in IM chat, feature extension and troubleshooting.
+- **trtc-chat** (MIT) — Chat (IM) integration domain skill for Vue 3 Web: full/direct chat integration (Path A/B/C/D), customization and troubleshooting. Entered via the root trtc dispatcher after product=chat routing.
+- **trtc-chat-android** (MIT) — Android Chat (IM) integration for TUIKit: View/Compose UI integration, customization, troubleshooting, demo data and capability boundaries.
+- **trtc-chat-ios** (MIT) — Integrate or troubleshoot Tencent TUIChatKit for iOS, tracing UIKit and SwiftUI components, configuration and source changes.
+- **trtc-chat-ohos** (MIT) — HarmonyOS NEXT / OpenHarmony ArkTS Chat UI for TUIKit AtomicX: existing app or demo integration, customization, troubleshooting, demo data and capability boundaries.
+- **trtc-conference** (MIT) — Build a TRTC Conference Web app step by step: capability overview, scenario matching, integration mode selection, screen sharing, in-meeting chat, feature extension and troubleshooting.
+- **trtc-docs** (MIT) — Check Tencent RTC pricing, quotas, errors, API usage, product comparisons and migration decisions against official documentation.
+- **trtc-push** (MIT) — Integrate and troubleshoot TIMPush (Tencent Cloud IM Push) on Android, iOS, Flutter, uni-app, HarmonyOS and server APIs: vendor channels, APNs, badges, console limits and 800006 errors.
+- **trtc-sdk-log-analysis** (MIT) — Manual SDK runtime troubleshooting workflow for TRTC, IM, TUI, application and crash logs.
+- **trtc-voice-ai-starter** (MIT) — Use when the user has a conversational AI / voice agent integration intent but has not named a specific scenario.
+- **trust-calibrator** (CC-BY-4.0) — Diagnose audience trust barriers and calibrate proof, certainty, and credibility signals when messaging overclaims or fails to reassure.
+- **tune-monitor** (Apache-2.0) — Analyze a Monte Carlo monitor and recommend config changes to reduce alert noise. Supports metric, custom SQL, validation, and table monitors. Fetches the report, identifies patterns, and suggests tuning.
+- **turborepo-caching** (MIT) — Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing distributed caching.
+- **turn-this-into-a-thread** (MIT) — Turn a long idea, transcript, article or draft into a Twitter thread where every tweet stands alone. Use when someone asks for a thread or to break long writing into tweets.
+- **tus-upload-offset-recovery-testing** (CC-BY-4.0) — Replay saved tus 1.0.0 HEAD and PATCH evidence to verify offset readback, accepted chunks and stale-offset conflict preservation.
+- **tutorial-engineer** (MIT) — Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressive learning experiences with hands-on examples.
+- **tweenjs** (CC-BY-4.0) — Trace CreateJS TweenJS timelines and resolve conflicting target updates or duplicate ticks.
+- **tweetapi** (MIT) — Look up public Twitter/X profiles, tweets, search results, lists, communities and Spaces with TweetAPI's REST API or hosted MCP server. Read-only: no posting or account access.
+- **twilio-communications** (Apache-2.0) — Build communication features with Twilio: SMS messaging, voice
+- **twitter-automation** (Apache-2.0) — Automate Twitter/X tasks via Rube MCP (Composio): posts, search, users, bookmarks, lists, media. Always search tools first for current schemas.
+- **two-js** (CC-BY-4.0) — Design a Two.js vector scene with predictable group pivots and frame-rate-independent playback.
+- **txguard** (MIT) — Pre-execution Web3 transaction safety firewall, token/contract risk auditor, and EIP-7702/ERC-4337 call simulator for AI agents across 12 EVM chains plus Solana (MCP, A2A, x402 v2).
+- **typescript-advanced-types** (MIT) — Comprehensive guidance for mastering TypeScript's advanced type system including generics, conditional types, mapped types, template literal types, and utility types for building robust, type-safe applications.
+- **typescript-expert** (MIT) — TypeScript and JavaScript expert. Use when diagnosing TypeScript compiler errors or slow type checks, migrating JavaScript to TypeScript, enabling strict mode, setting up monorepo project references, or configuring Type…
+- **typescript-isolated-declaration-exports** (CC-BY-4.0) — Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a downstream type check.
+- **typescript-pro** (MIT) — Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns.
+- **ui-a11y** (MIT) — Audit a component or page for accessibility issues and fix them
+- **ui-component** (MIT) — Generate a new UI component following the StyleSeed design conventions
+- **ui-design** (MIT) — Mandatory for any product''s screens, a builder''s too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judging the look.
+- **ui-diff** (MIT) — Compare UI screenshots between revisions, capture interactions, and draft a visual PR review. Use for visual regressions, component diffs or preview comparisons.
+- **ui-from-screenshot** (MIT) — Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side with the image and fix the differences.
+- **ui-lint** (MIT) — Quick automated lint — detects common design system violations in seconds
+- **ui-motion** (MIT) — Apply a named StyleSeed motion to a component — either one of the 5 personality seeds (Spring/Silk/Snap/Float/Pulse × entrance/exit/hover/press/layout) or a distinctive keyword move from the motion library (toggle-flip,…
+- **ui-page** (MIT) — Scaffold a new mobile page/screen using the StyleSeed layout patterns
+- **ui-pattern** (MIT) — Generate a composed UI pattern (card layout, list, form section, grid, etc.) using design system primitives
+- **ui-review** (MIT) — Review UI code for design system compliance, accessibility, and best practices
+- **ui-score** (MIT) — Score a UI file's design quality 0-100 against StyleSeed's design language — per-category breakdown, the worst offenders, and a prioritized fix list. A quantified version of /ss-review.
+- **ui-setup** (MIT) — Interactive setup wizard — guides you step-by-step to configure the design system for your project
+- **ui-skills** (CC-BY-4.0) — Opinionated, evolving constraints to guide agents when building interfaces
+- **ui-skills-root** (MIT) — Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI.
+- **ui-states** (MIT) — Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and success.
+- **ui-tokens** (MIT) — View, add, or modify design tokens in the StyleSeed design system
+- **ui-update** (MIT) — Update StyleSeed engine in your project — analyzes what's outdated and updates safely
+- **ui-ux-designer** (MIT) — Create interface designs, wireframes, and design systems. Masters user research, accessibility standards, and modern design tools.
+- **ui-ux-pro-max** (MIT) — Comprehensive design guide for web and mobile applications. Use when designing new UI components or pages, choosing color palettes and typography, or reviewing code for UX issues.
+- **ui-visual-validator** (MIT) — Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification.
+- **uiverify-triage-visual-changes** (MIT) — Triage a UI Verify visual regression build from your coding agent over MCP: sort changed screenshots into regressions, intended changes and noise, then accept baselines.
+- **ultrafast** (Apache-2.0 OR MIT) — Make or edit videos as ultrafast JSON documents with the uf CLI or its MCP tools: write, check, look at frames, review, then export MP4, ProRes, WebM, GIF or frame sequences.
+- **uncle-bob-craft** (MIT) — Use when performing code review, writing or refactoring code, or discussing architecture; complements clean-code and does not replace project linter/formatter.
+- **understand-customers** (MIT) — Synthesize consented customer research into pains, buying objections, switching triggers and attributed customer language before drafting copy.
+- **understand-project-yylo** (MIT) — Inspect the current product architecture, dependencies, and validation
+- **unicode-grapheme-limit-testing** (CC-BY-4.0) — Compare form and API character-limit decisions using extended grapheme clusters and a pinned Intl.Segmenter baseline.
